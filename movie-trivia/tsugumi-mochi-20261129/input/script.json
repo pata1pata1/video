@@ -1,0 +1,550 @@
+{
+  "id": "tsugumi-mochi-20261129",
+  "pattern": "pattern-02",
+  "title": "お餅の事故は三が日に多い｜家族で守る5つの食べ方",
+  "titleTop": "お正月のお餅",
+  "titleMain": "事故は三が日に多い",
+  "titleSub": "家族で守る5つの食べ方",
+  "program": "つぐみの開運チャンネル",
+  "asOf": "2026年11月29日時点",
+  "voice": {
+    "speaker": 31,
+    "speakerName": "義奏 カナ",
+    "engine": "sbv2",
+    "model": "Kana-Giso",
+    "length": 0.83,
+    "credit": ""
+  },
+  "bgm": {
+    "file": "bgm/tsugumi-calm-pad-long.wav",
+    "belowVoiceDb": 20
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "pronunciation": {
+    "三が日": "さんがにち",
+    "雑煮": "ぞうに",
+    "お雑煮": "おぞうに",
+    "窒息": "ちっそく",
+    "背部叩打法": "はいぶこうだほう",
+    "肩甲骨": "けんこうこつ",
+    "唾液": "だえき",
+    "咳": "せき",
+    "東京消防庁": "とうきょうしょうぼうちょう",
+    "消費者庁": "しょうひしゃちょう",
+    "国民生活センター": "こくみんせいかつセンター",
+    "80歳代": "はちじゅっさいだい",
+    "65歳以上": "ろくじゅうごさいいじょう",
+    "9割以上": "きゅうわりいじょう",
+    "4割": "よんわり",
+    "2割": "にわり",
+    "338人": "さんびゃくさんじゅうはちにん",
+    "135人": "ひゃくさんじゅうごにん",
+    "42人": "よんじゅうににん",
+    "119番": "ひゃくじゅうきゅうばん",
+    "心肺蘇生": "しんぱいそせい",
+    "一口": "ひとくち",
+    "鏡餅": "かがみもち",
+    "管内": "かんない"
+  },
+  "media": {
+    "kagami1": {
+      "query": "（Commons：鏡餅）"
+    },
+    "kagami2": {
+      "query": "（Commons：鏡餅）"
+    },
+    "zoni1": {
+      "query": "（Commons：雑煮）"
+    },
+    "zoni2": {
+      "query": "（Commons：雑煮）"
+    },
+    "zoni3": {
+      "query": "（Commons：雑煮）"
+    },
+    "isobe": {
+      "query": "（Commons：磯辺餅）"
+    },
+    "mochi1": {
+      "query": "（Commons：焼き餅）"
+    },
+    "kiri": {
+      "query": "（Commons：切り餅）"
+    },
+    "tea": {
+      "query": "（Commons：緑茶）"
+    },
+    "sunrise1": {
+      "query": "（Commons：初日の出）"
+    },
+    "sunrise2": {
+      "query": "（Commons：初日の出）"
+    },
+    "card_death": {
+      "query": "（自作：数字）"
+    },
+    "card_n338": {
+      "query": "（自作：数字）"
+    },
+    "card_elderly": {
+      "query": "（自作：数字）"
+    },
+    "card_month": {
+      "query": "（自作：数字）"
+    },
+    "card_small": {
+      "query": "（自作）"
+    },
+    "card_chew": {
+      "query": "（自作）"
+    },
+    "card_nogulp": {
+      "query": "（自作）"
+    },
+    "card_sign": {
+      "query": "（自作：図）"
+    },
+    "card_call": {
+      "query": "（自作）"
+    },
+    "card_cough": {
+      "query": "（自作）"
+    },
+    "card_back": {
+      "query": "（自作：図）"
+    },
+    "lanterns": {
+      "query": "japanese shrine lanterns night"
+    },
+    "moon": {
+      "query": "full moon night clouds"
+    },
+    "stars": {
+      "query": "starry night sky timelapse"
+    },
+    "mist": {
+      "query": "misty forest morning light"
+    }
+  },
+  "roster": [],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "kind": "hook",
+          "factIds": [
+            "death-jan"
+          ],
+          "visual": {
+            "footage": "kagami2",
+            "headline": {
+              "title": "お餅の事故は三が日に多い"
+            }
+          },
+          "text": "お餅の死亡事故。消費者庁によると、その4割は1月に起きています。"
+        },
+        {
+          "id": "o2",
+          "kind": "fact",
+          "factIds": [
+            "death-jan"
+          ],
+          "visual": {
+            "footage": "card_death"
+          },
+          "text": "しかも2割は、お正月の三が日。同じ消費者庁のまとめです。"
+        },
+        {
+          "id": "o3",
+          "kind": "fact",
+          "factIds": [
+            "season"
+          ],
+          "visual": {
+            "footage": "zoni1"
+          },
+          "text": "東京消防庁によると、餅などをのどに詰まらせる事故は、毎年12月から1月にかけて多くなります。"
+        },
+        {
+          "id": "o4",
+          "kind": "fact",
+          "factIds": [
+            "n338"
+          ],
+          "visual": {
+            "footage": "card_n338"
+          },
+          "text": "東京消防庁の管内では、5年間で338人が救急搬送されました。"
+        },
+        {
+          "id": "o5",
+          "kind": "fact",
+          "factIds": [
+            "elderly"
+          ],
+          "visual": {
+            "footage": "card_elderly"
+          },
+          "text": "東京消防庁によると、その9割以上が65歳以上で、一番多いのは80歳代です。"
+        },
+        {
+          "id": "o6",
+          "kind": "fact",
+          "factIds": [
+            "month"
+          ],
+          "visual": {
+            "footage": "card_month"
+          },
+          "text": "東京消防庁の数字では、1月が135人、12月が42人。この2か月で、半数を超えます。"
+        },
+        {
+          "id": "o7",
+          "kind": "fact",
+          "factIds": [
+            "why"
+          ],
+          "visual": {
+            "footage": "mochi1"
+          },
+          "text": "国民生活センターによると、年齢を重ねると、かむ力や飲み込む力が弱くなります。"
+        },
+        {
+          "id": "o8",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "sunrise1"
+          },
+          "text": "家族みんなで、5つの食べ方をチェックしてみてください。4つ目は、良かれと思ってやりがちなことです。"
+        },
+        {
+          "id": "o9",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "lanterns"
+          },
+          "notice": true,
+          "text": "東京消防庁と消費者庁の呼びかけをもとにしたお話で、医療の代わりにはなりません。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "小さく切る",
+      "lines": [
+        {
+          "id": "c1a",
+          "kind": "fact",
+          "factIds": [
+            "cut"
+          ],
+          "visual": {
+            "footage": "kiri",
+            "headline": {
+              "title": "① 小さく切る"
+            }
+          },
+          "text": "一つ目。お餅は小さく切って、食べやすい大きさにしましょう。"
+        },
+        {
+          "id": "c1b",
+          "kind": "fact",
+          "factIds": [
+            "cut"
+          ],
+          "visual": {
+            "footage": "zoni2"
+          },
+          "text": "お雑煮に入れるお餅も、小さく切っておきましょう。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "一口は少なめに",
+      "lines": [
+        {
+          "id": "c2a",
+          "kind": "fact",
+          "factIds": [
+            "small-bite"
+          ],
+          "visual": {
+            "footage": "isobe",
+            "headline": {
+              "title": "② 一口は少なめに"
+            }
+          },
+          "text": "二つ目。一口の量は、無理なく食べられる量にします。"
+        },
+        {
+          "id": "c2b",
+          "kind": "fact",
+          "factIds": [
+            "small-bite",
+            "watch"
+          ],
+          "visual": {
+            "footage": "card_small"
+          },
+          "text": "一度にたくさん口に入れず、少しずつ食べましょう。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "ゆっくり噛む",
+      "lines": [
+        {
+          "id": "c3a",
+          "kind": "fact",
+          "factIds": [
+            "chew"
+          ],
+          "visual": {
+            "footage": "zoni3",
+            "headline": {
+              "title": "③ ゆっくり噛む"
+            }
+          },
+          "text": "三つ目。急いで飲み込まず、ゆっくり、よく噛みましょう。"
+        },
+        {
+          "id": "c3b",
+          "kind": "fact",
+          "factIds": [
+            "chew"
+          ],
+          "visual": {
+            "footage": "card_chew"
+          },
+          "text": "国民生活センターは、唾液とよく混ぜ合わせてから飲み込むよう呼びかけています。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "流し込まない",
+      "lines": [
+        {
+          "id": "c4a",
+          "kind": "fact",
+          "factIds": [
+            "wet"
+          ],
+          "visual": {
+            "footage": "tea",
+            "headline": {
+              "title": "④ 流し込まない"
+            }
+          },
+          "text": "四つ目。食べる前に、お茶や汁物でのどを潤しておくのは大切です。"
+        },
+        {
+          "id": "c4b",
+          "kind": "fact",
+          "factIds": [
+            "nogulp"
+          ],
+          "visual": {
+            "footage": "card_nogulp"
+          },
+          "text": "ただし消費者庁は、よく噛まないうちにお茶などで流し込むのは危険だとしています。"
+        },
+        {
+          "id": "c4c",
+          "kind": "fact",
+          "factIds": [
+            "wet",
+            "nogulp"
+          ],
+          "visual": {
+            "footage": "zoni1"
+          },
+          "text": "潤すのは食べる前に。消費者庁の呼びかけどおり、噛んでいる途中に流し込まないようにしましょう。"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "chapter",
+      "number": 5,
+      "heading": "そばで見守る",
+      "lines": [
+        {
+          "id": "c5a",
+          "kind": "fact",
+          "factIds": [
+            "watch"
+          ],
+          "visual": {
+            "footage": "kagami1",
+            "headline": {
+              "title": "⑤ そばで見守る"
+            }
+          },
+          "text": "五つ目。高齢の家族や小さな子どもと食べるときは、そばで様子を見守りましょう。"
+        },
+        {
+          "id": "c5b",
+          "kind": "fact",
+          "factIds": [
+            "watch"
+          ],
+          "visual": {
+            "footage": "lanterns"
+          },
+          "text": "少しずつ口に入れているか、しっかり噛んでいるか。気にかけてあげてください。"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "kind": "chapter",
+      "number": 6,
+      "heading": "もしもの時は",
+      "lines": [
+        {
+          "id": "c6a",
+          "kind": "fact",
+          "factIds": [
+            "choke-sign"
+          ],
+          "visual": {
+            "footage": "card_sign",
+            "headline": {
+              "title": "もしもの時は"
+            }
+          },
+          "text": "もしもの時のために。両手でのどをつかむしぐさは、窒息を知らせる世界共通のサインです。"
+        },
+        {
+          "id": "c6b",
+          "kind": "fact",
+          "factIds": [
+            "choke-sign"
+          ],
+          "visual": {
+            "footage": "mist"
+          },
+          "text": "声が出ない、顔色が急に真っ青になった。そんなときも、窒息が疑われます。"
+        },
+        {
+          "id": "c6c",
+          "kind": "fact",
+          "factIds": [
+            "call"
+          ],
+          "visual": {
+            "footage": "card_call"
+          },
+          "text": "まず大きな声で助けを呼び、119番通報とAEDを頼みます。"
+        },
+        {
+          "id": "c6d",
+          "kind": "fact",
+          "factIds": [
+            "cough"
+          ],
+          "visual": {
+            "footage": "card_cough"
+          },
+          "text": "咳ができるなら、できる限り咳をさせます。"
+        },
+        {
+          "id": "c6e",
+          "kind": "fact",
+          "factIds": [
+            "back-blow"
+          ],
+          "visual": {
+            "footage": "card_back"
+          },
+          "text": "咳もできないときは、背中側から、手のひらの付け根で、肩甲骨の間を何度か強く叩きます。背部叩打法といいます。"
+        },
+        {
+          "id": "c6f",
+          "kind": "fact",
+          "factIds": [
+            "cpr",
+            "learn"
+          ],
+          "visual": {
+            "footage": "moon"
+          },
+          "text": "反応がなくなったら、ただちに心肺蘇生を。東京消防庁は、公式のYouTubeでも手当ての方法を紹介しています。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e1",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "sunrise2"
+          },
+          "text": "新しい年を、家族みんなで笑顔で迎えられますように。お正月の前に、保存して見返してくださいね。"
+        },
+        {
+          "id": "e2",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "stars"
+          },
+          "text": "あなたの家のお雑煮には、どんなお餅が入っていますか？"
+        },
+        {
+          "id": "e3",
+          "kind": "closing",
+          "factIds": [],
+          "text": "高評価とチャンネル登録も、よろしくお願いします。"
+        }
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "A",
+      "layout": "mystic",
+      "photo": "kagami2",
+      "ribbon": "お正月",
+      "lines": [
+        "お餅の事故"
+      ],
+      "accent": "三が日に多い",
+      "question": "家族で5つチェック"
+    },
+    {
+      "id": "B",
+      "layout": "mystic",
+      "photo": "tea",
+      "ribbon": "消費者庁",
+      "lines": [
+        "流し込みは危険"
+      ],
+      "accent": "お茶とお餅",
+      "question": "正しい食べ方は？"
+    }
+  ]
+}

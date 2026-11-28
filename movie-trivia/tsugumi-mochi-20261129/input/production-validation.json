@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-11-28T21:16:04.304Z",
+  "requestId": "pr-tsugumi-mochi-20261129-main-202611282105",
+  "scriptSha256": "7883ef6d79e906abb8426393665eecce45d106c95ac060401ffa7789858ff152",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}
