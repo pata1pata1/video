@@ -6,12 +6,17 @@
 import type React from "react";
 import { AbsoluteFill, Composition, Img, staticFile } from "remotion";
 import { Subtitle, type SubtitlePreset } from "./Subtitle.tsx";
+import { resolvePreset } from "./presetMath.ts";
 
 type StillProps = { frame: string; text: string; preset: SubtitlePreset; width: number; height: number };
 
 const SubtitleStill: React.FC<StillProps> = ({ frame, text, preset, width, height }) => (
   <AbsoluteFill style={{ backgroundColor: "#000" }}>
     <Img src={staticFile(frame)} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+    {preset.band?.enabled ? (
+      // The band as the render draws it (src/burn.ts: ffmpeg drawbox under the subtitles).
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, height: resolvePreset(preset, width, height).bandHeight, background: preset.band.color, opacity: preset.band.opacity }} />
+    ) : null}
     <Subtitle text={text} preset={preset} width={width} height={height} />
   </AbsoluteFill>
 );

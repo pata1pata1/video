@@ -18,7 +18,7 @@ import type { ProjectPaths } from "./paths.ts";
 import { readJson, readJsonIfExists } from "./project.ts";
 import { bundleCompositions, measureTextEm, renderStillPng } from "./render.ts";
 import { effectiveCues, layoutCues, loadPreset, presetForSpeaker, loadSubtitleEdits, type SubtitleDraft, type SubtitlePreset } from "./subtitles.ts";
-import { resolvePreset } from "../remotion/presetMath.ts";
+import { bandFilter, resolvePreset } from "../remotion/presetMath.ts";
 
 export type BurnCue = { id: string; start: number; end: number; lines: string[]; speaker?: string };
 
@@ -226,7 +226,9 @@ export async function burnRange(
     // Brightness first (the picture only, not the subtitles): luma scaled up from black (limited range 16–235).
     const brightness = loadSettings(paths).render.brightness;
     if (!(brightness > 0 && brightness <= 3)) throw new UserError(`settings.json の render.brightness（${brightness}）は 0〜3 の数で指定してください。`);
-    const pre = brightness === 1 ? [] : [`[0:v]lutyuv=y='clip(16+(val-16)*${brightness},16,235)'[b0]`];
+    // Then the band (subtitle-style.json band), under the subtitles, for the whole range.
+    const picture = [brightness === 1 ? null : `lutyuv=y='clip(16+(val-16)*${brightness},16,235)'`, bandFilter(plan.preset, plan.width, plan.height)].filter(Boolean);
+    const pre = picture.length ? [`[0:v]${picture.join(",")}[b0]`] : [];
     const base = pre.length ? "b0" : "0:v";
     const tr = plan.preset.transition ?? {};
     const fadeIn = tr.fadeInSeconds ?? 0;

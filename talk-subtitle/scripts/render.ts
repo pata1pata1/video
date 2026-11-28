@@ -7,6 +7,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { approvedBurnCues, burnWhole, loudnormFilter, prepareRenderAudio } from "../src/burn.ts";
+import { bandFilter } from "../remotion/presetMath.ts";
 import { fmtTime, parseArgs, runCli, UserError } from "../src/cli.ts";
 import { audioLagMs, decodedFrameTimestamps, frameTimestamps, grayFrame, monoFloat, outToSrc, readWav16, type Timemap } from "../src/cut.ts";
 import { probeMedia, runTool } from "../src/engine.ts";
@@ -162,10 +163,13 @@ await runCli(async () => {
         "-vf", `${pre ? `${pre},` : ""}crop=iw:ih*0.4:0:ih*0.6,scale=480:108,format=gray`, "-f", "rawvideo", raw]);
       return fs.readFileSync(raw);
     };
+    // With a band (subtitle-style.json band) the reference gets the same band, so only the subtitle differs.
+    const bandRef = bandFilter(plan.preset, plan.width, plan.height);
+    const subRefFilter = [refFilter, bandRef].filter(Boolean).join(",") || undefined;
     for (const c of plan.cues) {
       const t = (c.start + c.end) / 2;
       const x = await band(partial, t);
-      const y = await band(paths.cutFinal, t, refFilter);
+      const y = await band(paths.cutFinal, t, subRefFilter);
       let changed = 0;
       for (let i = 0; i < x.length; i++) if (Math.abs(x[i] - y[i]) > 48) changed++;
       subtitleChecks.push({ id: c.id, t: Math.round(t * 1000) / 1000, diff: changed });

@@ -222,6 +222,7 @@ npm run decide -- --project=<id> --accept-term=t1 --reject-term=t2 --term-text=t
 - サイズ・位置は**画面の短辺に対する比率**で持つ（解像度が違っても同じ preset が使える）
 - フォント・サイズ・色・位置・縁取り・背景・改行（1行の最大文字数・行数・分割位置）・強調表示を設定で変えられる
 - 案件ごとの上書きは `input/subtitle-style.json`。実際の動画で調整して良かったものを `_shared/subtitle-presets/pattern-01.json` として固定する
+- **画面下の黒い帯**（2026-11-29、v1127）：`"band": { "enabled": true, "color": "#000000", "opacity": 1, "heightRatio": 0.12 }`（高さは短辺に対する比率）。字幕が無い間も全編に出す（点滅させない）。字幕は帯の縦の中央に置く（`position.marginRatio` は使わない）。書き出しは明るさの後に ffmpeg の `drawbox`（`remotion/presetMath.ts` の `bandFilter`）、静止画は Remotion で同じ高さを描く。render の「字幕が見えるか」の検査は、cut.mp4 側にも同じ帯を描いてから比べる
 
 ## 9. 今後拡張するときの方針
 
