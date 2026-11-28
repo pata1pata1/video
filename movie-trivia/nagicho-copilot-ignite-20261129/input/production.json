@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "nagicho-copilot-ignite-20261129",
+  "key": "main",
+  "requestId": "pr-nagicho-copilot-ignite-20261129-main-202611282150",
+  "requestPath": "campaigns/nagicho-copilot-ignite-20261129/production/video-main.json",
+  "productionId": "nagicho-copilot-ignite-20261129",
+  "pattern": "pattern-04",
+  "importedAt": "2026-11-28T21:52:25.433Z"
+}

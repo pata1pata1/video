@@ -1,0 +1,696 @@
+{
+  "id": "nagicho-copilot-ignite-20261129",
+  "pattern": "pattern-04",
+  "title": "WordもExcelもCopilotの中に｜Microsoftの新しいCopilot 5つ",
+  "titleTop": "Microsoft Ignite 2026",
+  "titleMain": "新しい Copilot 5つ",
+  "titleSub": "今使える機能と12月に来る機能",
+  "program": "なぎちょAI",
+  "asOf": "2026年11月29日確認",
+  "voice": {
+    "speaker": 11,
+    "speakerName": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "length": 0.77,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）"
+  },
+  "bgm": {
+    "file": "bgm/nagicho-calm-pad-01.wav",
+    "belowVoiceDb": 22
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "pronunciation": {
+    "Microsoft 365": "マイクロソフト サンロクゴ",
+    "Microsoft": "マイクロソフト",
+    "Ignite": "イグナイト",
+    "Copilot Code": "コパイロット コード",
+    "Copilot Notebooks": "コパイロット ノートブックス",
+    "Copilot Workspaces": "コパイロット ワークスペーシズ",
+    "Copilot": "コパイロット",
+    "Office": "オフィス",
+    "Word": "ワード",
+    "Excel": "エクセル",
+    "PowerPoint": "パワーポイント",
+    "OneDrive": "ワンドライブ",
+    "Autopilot": "オートパイロット",
+    "Workspaces": "ワークスペーシズ",
+    "Today": "トゥデイ",
+    "Home": "ホーム",
+    "Auto": "オート",
+    "Chat": "チャット",
+    "Cowork": "コワーク",
+    "Teams": "チームズ",
+    "GitHub": "ギットハブ",
+    "Frontier": "フロンティア",
+    "Salesforce": "セールスフォース",
+    "Windows": "ウィンドウズ",
+    "iOS": "アイオーエス",
+    "Android": "アンドロイド",
+    "Web": "ウェブ",
+    "OS": "オーエス",
+    "ID": "アイディー",
+    "AI": "エーアイ",
+    "日本で": "にほんで"
+  },
+  "products": [
+    {
+      "id": "home",
+      "maker": "Microsoft",
+      "name": "Home と Auto",
+      "short": "Home",
+      "tag": "入口とモデルの自動選択",
+      "color": "#5B9BFF"
+    },
+    {
+      "id": "office",
+      "maker": "Microsoft",
+      "name": "Office in Copilot",
+      "short": "Office",
+      "tag": "Word・Excel・PowerPoint",
+      "color": "#E8825A"
+    },
+    {
+      "id": "code",
+      "maker": "Microsoft",
+      "name": "Copilot Code",
+      "short": "Code",
+      "tag": "言葉でアプリを作る",
+      "color": "#19C39C"
+    },
+    {
+      "id": "autopilot",
+      "maker": "Microsoft",
+      "name": "Autopilot",
+      "short": "Autopilot",
+      "tag": "仕事を進めるエージェント",
+      "color": "#C77DFF"
+    },
+    {
+      "id": "workspaces",
+      "maker": "Microsoft",
+      "name": "Workspaces と Today",
+      "short": "Workspaces",
+      "tag": "チームの作業場所",
+      "color": "#F2C14E"
+    }
+  ],
+  "media": {
+    "office": {
+      "query": "modern office people working computers"
+    },
+    "typing": {
+      "query": "typing on laptop keyboard closeup"
+    },
+    "docs": {
+      "query": "spreadsheet on laptop screen office"
+    },
+    "dashboard": {
+      "query": "business dashboard charts on screen"
+    },
+    "team": {
+      "query": "team meeting office collaboration"
+    },
+    "phone": {
+      "query": "person checking smartphone notifications morning"
+    },
+    "server": {
+      "query": "data center server lights"
+    },
+    "city": {
+      "query": "city night skyline timelapse"
+    }
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "kind": "hook",
+          "factIds": [
+            "office"
+          ],
+          "text": "WordもExcelも、Copilotの中で使えるようになりました。",
+          "visual": {
+            "footage": "docs",
+            "headline": {
+              "title": "Word も Excel も Copilot の中に"
+            }
+          },
+          "caption": "Word も Excel も\nCopilot の中で\n使えるようになりました。"
+        },
+        {
+          "id": "o2",
+          "kind": "fact",
+          "factIds": [
+            "os"
+          ],
+          "text": "Microsoftは11月17日のIgniteで、Copilotを仕事の新しいOSと呼びました。",
+          "visual": {
+            "footage": "office",
+            "headline": {
+              "title": "Copilot は「仕事の新しい OS」",
+              "sub": "Ignite 2026・11月17日"
+            }
+          },
+          "caption": "Microsoft は11月17日の Ignite で\nCopilot を\n仕事の新しい OS と呼びました。"
+        },
+        {
+          "id": "o3",
+          "kind": "transition",
+          "factIds": [],
+          "text": "新しいCopilotの中身を5つ、今すぐ使えるものと、まだ先のものに分けて見ていきます。",
+          "visual": {
+            "footage": "typing",
+            "headline": {
+              "title": "新しい Copilot 5つ",
+              "sub": "今使える？ まだ先？"
+            }
+          },
+          "caption": "新しい Copilot の中身を5つ\n今すぐ使えるものと\nまだ先のものに分けて\n見ていきます。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "Home と Auto",
+      "lines": [
+        {
+          "id": "c1a",
+          "kind": "fact",
+          "factIds": [
+            "home"
+          ],
+          "text": "1つ目は、HomeとAutoです。",
+          "visual": {
+            "footage": "typing",
+            "product": "home",
+            "focus": "home"
+          },
+          "caption": "1つ目は Home と Auto です。"
+        },
+        {
+          "id": "c1b",
+          "kind": "fact",
+          "factIds": [
+            "home"
+          ],
+          "text": "Homeは、Copilotアプリの入り口です。ふつうの会話と、手間のかかる作業の依頼を、ここから始めます。",
+          "visual": {
+            "footage": "typing",
+            "headline": {
+              "title": "会話も作業の依頼も Home から"
+            }
+          },
+          "caption": "Home は\nCopilot アプリの入り口です。\nふつうの会話と\n手間のかかる作業の依頼を\nここから始めます。"
+        },
+        {
+          "id": "c1c",
+          "kind": "fact",
+          "factIds": [
+            "home"
+          ],
+          "text": "Autoは、頼んだ内容に合わせて、使うモデルと考える深さを自動で選びます。",
+          "visual": {
+            "footage": "server",
+            "headline": {
+              "title": "Auto：モデルを自動で選ぶ"
+            }
+          },
+          "caption": "Auto は\n頼んだ内容に合わせて\n使うモデルと考える深さを\n自動で選びます。"
+        },
+        {
+          "id": "c1d",
+          "kind": "fact",
+          "factIds": [
+            "home"
+          ],
+          "text": "Homeは、世界で順番に届き始めています。",
+          "visual": {
+            "footage": "city",
+            "headline": {
+              "title": "世界で順次提供"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "Office in Copilot",
+      "lines": [
+        {
+          "id": "c2a",
+          "kind": "fact",
+          "factIds": [
+            "office"
+          ],
+          "text": "2つ目は、Office in Copilotです。",
+          "visual": {
+            "footage": "docs",
+            "product": "office",
+            "focus": "office"
+          },
+          "caption": "2つ目は Office in Copilot です。"
+        },
+        {
+          "id": "c2b",
+          "kind": "fact",
+          "factIds": [
+            "office"
+          ],
+          "text": "Word、Excel、PowerPointを、Copilotアプリの中で開けます。",
+          "visual": {
+            "footage": "docs",
+            "headline": {
+              "title": "Word・Excel・PowerPoint"
+            }
+          },
+          "caption": "Word、Excel、PowerPoint を\nCopilot アプリの中で\n開けます。"
+        },
+        {
+          "id": "c2c",
+          "kind": "fact",
+          "factIds": [
+            "office"
+          ],
+          "text": "会話からそのまま、文書や表、スライドを作り、みんなで一緒に直せます。",
+          "visual": {
+            "footage": "team",
+            "headline": {
+              "title": "会話から文書・表・スライドへ"
+            }
+          },
+          "caption": "会話からそのまま\n文書や表、スライドを作り\nみんなで一緒に直せます。"
+        },
+        {
+          "id": "c2d",
+          "kind": "fact",
+          "factIds": [
+            "office"
+          ],
+          "text": "ファイルはOneDriveに保存され、会社の権限の設定もそのまま引き継がれます。",
+          "visual": {
+            "footage": "office"
+          },
+          "caption": "ファイルは OneDrive に保存され\n会社の権限の設定も\nそのまま引き継がれます。"
+        },
+        {
+          "id": "c2e",
+          "kind": "fact",
+          "factIds": [
+            "office"
+          ],
+          "text": "これは、すでに一般提供が始まっています。",
+          "visual": {
+            "spec": {
+              "label": "Office in Copilot",
+              "value": "一般提供",
+              "unit": "",
+              "note": "Microsoft の発表（11月17日）",
+              "product": "office"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "Copilot Code",
+      "lines": [
+        {
+          "id": "c3a",
+          "kind": "fact",
+          "factIds": [
+            "code"
+          ],
+          "text": "3つ目は、Copilot Codeです。",
+          "visual": {
+            "footage": "dashboard",
+            "product": "code",
+            "focus": "code"
+          },
+          "caption": "3つ目は Copilot Code です。"
+        },
+        {
+          "id": "c3b",
+          "kind": "fact",
+          "factIds": [
+            "code"
+          ],
+          "text": "作りたいものを言葉で説明するだけで、ダッシュボードや管理表、アプリを作れます。",
+          "visual": {
+            "footage": "dashboard",
+            "headline": {
+              "title": "言葉で説明してアプリを作る"
+            }
+          },
+          "caption": "作りたいものを\n言葉で説明するだけで\nダッシュボードや管理表\nアプリを作れます。"
+        },
+        {
+          "id": "c3c",
+          "kind": "fact",
+          "factIds": [
+            "code"
+          ],
+          "text": "中身は、GitHub Copilotと同じエージェントの技術です。",
+          "visual": {
+            "footage": "typing"
+          },
+          "caption": "中身は GitHub Copilot と同じ\nエージェントの技術です。"
+        },
+        {
+          "id": "c3d",
+          "kind": "fact",
+          "factIds": [
+            "code-avail"
+          ],
+          "text": "今は先行プログラムのFrontierで、Windows、Web、スマホで使えます。",
+          "visual": {
+            "footage": "phone",
+            "headline": {
+              "title": "今は先行プログラム（Frontier）"
+            }
+          },
+          "caption": "今は先行プログラムの Frontier で\nWindows、Web、スマホで\n使えます。"
+        },
+        {
+          "id": "c3e",
+          "kind": "fact",
+          "factIds": [
+            "code-avail"
+          ],
+          "text": "誰でも使える一般提供は、12月の予定です。",
+          "visual": {
+            "spec": {
+              "label": "Copilot Code の一般提供",
+              "value": "12",
+              "unit": "月の予定",
+              "note": "Microsoft の発表（11月17日）",
+              "product": "code"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "Autopilot",
+      "lines": [
+        {
+          "id": "c4a",
+          "kind": "fact",
+          "factIds": [
+            "autopilot"
+          ],
+          "text": "4つ目は、Autopilotです。",
+          "visual": {
+            "footage": "office",
+            "product": "autopilot",
+            "focus": "autopilot"
+          },
+          "caption": "4つ目は Autopilot です。"
+        },
+        {
+          "id": "c4b",
+          "kind": "fact",
+          "factIds": [
+            "autopilot"
+          ],
+          "text": "一人ひとりに付く、長い時間動き続けるエージェントです。",
+          "visual": {
+            "footage": "office",
+            "headline": {
+              "title": "長い時間動き続けるエージェント"
+            }
+          },
+          "caption": "一人ひとりに付く\n長い時間動き続ける\nエージェントです。"
+        },
+        {
+          "id": "c4c",
+          "kind": "fact",
+          "factIds": [
+            "autopilot"
+          ],
+          "text": "毎回指示しなくても、やりとりの続きや、繰り返しの仕事を進めます。",
+          "visual": {
+            "footage": "typing",
+            "headline": {
+              "title": "指示を待たずに仕事を進める"
+            }
+          },
+          "caption": "毎回指示しなくても\nやりとりの続きや\n繰り返しの仕事を進めます。"
+        },
+        {
+          "id": "c4d",
+          "kind": "fact",
+          "factIds": [
+            "autopilot-teams"
+          ],
+          "text": "同僚は、Teamsでその人のAutopilotを呼んで、情報や作業を頼めます。",
+          "visual": {
+            "footage": "team",
+            "headline": {
+              "title": "Teams で同僚も頼める"
+            }
+          },
+          "caption": "同僚は Teams で\nその人の Autopilot を呼んで\n情報や作業を頼めます。"
+        },
+        {
+          "id": "c4e",
+          "kind": "fact",
+          "factIds": [
+            "autopilot-teams"
+          ],
+          "text": "動きはAutopilot自身のIDに記録され、管理者が確認できます。",
+          "visual": {
+            "footage": "server"
+          },
+          "caption": "動きは Autopilot 自身の ID に\n記録され\n管理者が確認できます。"
+        },
+        {
+          "id": "c4f",
+          "kind": "fact",
+          "factIds": [
+            "autopilot-avail"
+          ],
+          "text": "これも、先行プログラムから順番に届けられます。",
+          "visual": {
+            "footage": "city",
+            "headline": {
+              "title": "先行プログラムから順次"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "chapter",
+      "number": 5,
+      "heading": "Workspaces と Today",
+      "lines": [
+        {
+          "id": "c5a",
+          "kind": "fact",
+          "factIds": [
+            "workspaces"
+          ],
+          "text": "5つ目は、WorkspacesとTodayです。",
+          "visual": {
+            "footage": "team",
+            "product": "workspaces",
+            "focus": "workspaces"
+          },
+          "caption": "5つ目は Workspaces と Today です。"
+        },
+        {
+          "id": "c5b",
+          "kind": "fact",
+          "factIds": [
+            "workspaces"
+          ],
+          "text": "Workspacesは、Copilot Notebooksの後継で、チームとCopilotが同じ場所で作業します。",
+          "visual": {
+            "footage": "team",
+            "headline": {
+              "title": "チームと Copilot の作業場所"
+            }
+          },
+          "caption": "Workspaces は\nCopilot Notebooks の後継で\nチームと Copilot が\n同じ場所で作業します。"
+        },
+        {
+          "id": "c5c",
+          "kind": "fact",
+          "factIds": [
+            "workspaces"
+          ],
+          "text": "何が変わったか、何が残っているか、次に何をするかを、まとめてくれます。",
+          "visual": {
+            "footage": "docs"
+          },
+          "caption": "何が変わったか\n何が残っているか\n次に何をするかを\nまとめてくれます。"
+        },
+        {
+          "id": "c5d",
+          "kind": "fact",
+          "factIds": [
+            "today"
+          ],
+          "text": "Todayは、メールや予定、チャットから、その日の優先事項をまとめる新機能です。",
+          "visual": {
+            "footage": "phone",
+            "headline": {
+              "title": "Today：今日の優先事項"
+            }
+          },
+          "caption": "Today は\nメールや予定、チャットから\nその日の優先事項をまとめる\n新機能です。"
+        },
+        {
+          "id": "c5e",
+          "kind": "fact",
+          "factIds": [
+            "workspaces",
+            "today"
+          ],
+          "text": "どちらも、先行プログラムからです。",
+          "visual": {
+            "footage": "phone"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e1",
+          "kind": "closing",
+          "factIds": [
+            "home",
+            "office",
+            "code-avail",
+            "autopilot-avail",
+            "workspaces"
+          ],
+          "text": "まとめると、今使えるのはOfficeで、Codeは12月の予定、AutopilotとWorkspacesは先行プログラムからです。",
+          "visual": {
+            "focus": "",
+            "compare": {
+              "title": "新しい Copilot 5つ",
+              "columns": [
+                "home",
+                "office",
+                "code",
+                "autopilot",
+                "workspaces"
+              ],
+              "rows": [
+                {
+                  "label": "提供",
+                  "cells": [
+                    "順次提供",
+                    "一般提供",
+                    "12月予定",
+                    "先行",
+                    "先行"
+                  ]
+                }
+              ],
+              "note": "Microsoft の公式発表（11月29日確認）",
+              "highlight": 1
+            }
+          },
+          "caption": "まとめると\n今使えるのは Office で\nCode は12月の予定\nAutopilot と Workspaces は\n先行プログラムからです。"
+        },
+        {
+          "id": "e2",
+          "kind": "closing",
+          "factIds": [
+            "asof"
+          ],
+          "text": "日本で使える時期と料金は、まだ発表されていません。",
+          "visual": {
+            "footage": "city",
+            "headline": {
+              "title": "日本の時期・料金は未発表"
+            }
+          }
+        },
+        {
+          "id": "e3",
+          "kind": "closing",
+          "factIds": [],
+          "text": "あなたが一番気になるのは、どれですか？",
+          "visual": {
+            "footage": "city",
+            "headline": {
+              "title": "一番気になるのは？"
+            }
+          }
+        },
+        {
+          "id": "e4",
+          "kind": "closing",
+          "factIds": [],
+          "text": "コメントで教えてください。",
+          "visual": {
+            "footage": "city"
+          }
+        },
+        {
+          "id": "e5",
+          "kind": "closing",
+          "factIds": [],
+          "text": "高評価とチャンネル登録も、よろしくお願いします。",
+          "visual": {
+            "footage": "city"
+          }
+        }
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "A",
+      "layout": "versus",
+      "photo": "docs",
+      "products": [
+        "office",
+        "code",
+        "autopilot"
+      ],
+      "ribbon": "Microsoft Copilot",
+      "lines": [
+        "Ignite 2026 の新機能"
+      ],
+      "accent": "Word も Excel も中に",
+      "question": "今使える？まだ先？"
+    },
+    {
+      "id": "B",
+      "layout": "split",
+      "photo": "dashboard",
+      "ribbon": "Copilot",
+      "lines": [
+        "言葉でアプリを作る"
+      ],
+      "accent": "12月に来る",
+      "question": "新しい Copilot 5つ"
+    }
+  ]
+}

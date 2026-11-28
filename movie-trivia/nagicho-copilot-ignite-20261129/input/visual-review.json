@@ -1,0 +1,15 @@
+{
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-11-28T22:13:06Z",
+  "mp4Sha256": "0da7d8411c2146b045fc39d175997a289cbb5ffe6e1b1a871daa530b323429bf",
+  "visualStrength": 66,
+  "notes": [
+    "冒頭0秒はノートパソコンで表計算を操作する実写＋見出し「Word も Excel も Copilot の中に」。話題（Office が Copilot の中に）と画が一致する",
+    "右上の製品ナビ（Home・Office・Code・Autopilot・Workspaces）が章ごとに切り替わり、今どの機能の話か分かる",
+    "数字カード（Copilot Code の一般提供 12月の予定）と締めの比較表（提供の状況）は Remotion で直接描いた大きな文字。資料の縮小はない",
+    "映像はすべて Pexels のイメージ（オフィス・タイピング・表計算・グラフ・会議・スマホ・ケーブル・夜景）。Copilot の実際の画面は作っていない（右上に「映像はイメージです」）",
+    "会議の俯瞰（team）と夜景（city）が3回ずつ出てやや単調。実物の製品画面がないぶん、映像の強さは中程度",
+    "人物は Pexels のモデルのみで、実在の人物・氏名は出さない"
+  ],
+  "documents": {}
+}
