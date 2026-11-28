@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-ooharae-20261129",
+  "key": "main",
+  "requestId": "pr-tsugumi-ooharae-20261129-main-202611281533",
+  "requestPath": "campaigns/tsugumi-ooharae-20261129/production/video-main.json",
+  "productionId": "tsugumi-ooharae-20261129",
+  "pattern": "pattern-02",
+  "importedAt": "2026-11-28T15:42:45.624Z"
+}

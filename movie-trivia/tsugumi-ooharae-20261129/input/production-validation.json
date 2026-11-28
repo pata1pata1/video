@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-11-28T15:55:04.343Z",
+  "requestId": "pr-tsugumi-ooharae-20261129-main-202611281533",
+  "scriptSha256": "a58c5741b2e6c360179c56941c42ee0be4655f8d8a05114534e8759cfb306f60",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

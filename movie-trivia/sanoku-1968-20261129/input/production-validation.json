@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-11-28T15:51:40.884Z",
+  "requestId": "pr-sanoku-1968-20261129-main-202611281522",
+  "scriptSha256": "7ee779f1b63e81be45747f2d4a814a9e0041d121ee8110835cc6eed5ea71383d",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

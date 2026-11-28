@@ -1,0 +1,536 @@
+{
+  "id": "sanoku-1968-20261129",
+  "pattern": "pattern-03",
+  "title": "3億円事件 白バイ警官は偽物だった｜輸送車ごと消えた朝",
+  "titleTop": "1968年12月10日 東京・府中",
+  "titleMain": "3億円事件",
+  "titleSub": "白バイの警官は偽物だった",
+  "program": "ニュースMT",
+  "asOf": "2026年11月29日時点",
+  "voice": {
+    "speaker": 13,
+    "speakerName": "霧咲 縁",
+    "engine": "sbv2",
+    "model": "Yukari-Kirisaki-SBV2",
+    "length": 0.78,
+    "credit": ""
+  },
+  "bgm": {
+    "file": "bgm/news-dark-pad-01.wav",
+    "belowVoiceDb": 20
+  },
+  "subtitle": {
+    "chunk": true,
+    "maxRowChars": 20,
+    "fontSize": 72
+  },
+  "pronunciation": {
+    "府中": "ふちゅう",
+    "白バイ": "しろばい",
+    "行員": "こういん",
+    "公訴時効": "こうそじこう",
+    "輸送車": "ゆそうしゃ",
+    "文春": "ぶんしゅん",
+    "別冊宝島": "べっさつたからじま",
+    "日本信託銀行": "にほんしんたくぎんこう",
+    "延べ": "のべ",
+    "3億円事件": "さんおくえんじけん",
+    "3億円": "さんおくえん",
+    "東芝": "とうしば",
+    "一斉に": "いっせいに"
+  },
+  "media": {
+    "wall1": {
+      "query": "（Commons：府中刑務所の塀沿いの道 2012）"
+    },
+    "wall2": {
+      "query": "（Commons：府中刑務所の塀沿いの道 2012）"
+    },
+    "prison2025": {
+      "query": "（Commons：府中刑務所 2025）"
+    },
+    "air1989": {
+      "query": "（Commons：府中刑務所の空中写真 1989・国土交通省）"
+    },
+    "toshiba": {
+      "query": "（Commons：東芝府中工場の南門 2009）"
+    },
+    "bike1": {
+      "query": "（Commons：白バイ・イメージ）"
+    },
+    "bike2": {
+      "query": "（Commons：白バイ・イメージ）"
+    },
+    "cedric": {
+      "query": "（Commons：1961年の乗用車・イメージ）"
+    },
+    "rain": {
+      "query": "rain on road wet asphalt morning"
+    },
+    "smoke": {
+      "query": "smoke under car road"
+    },
+    "money": {
+      "query": "japanese yen banknotes stack"
+    },
+    "files": {
+      "query": "old documents files desk dark"
+    },
+    "clock": {
+      "query": "old clock ticking dark"
+    },
+    "night-road": {
+      "query": "empty road night dark"
+    }
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "kind": "hook",
+          "factIds": [
+            "fakebike",
+            "drove"
+          ],
+          "visual": {
+            "footage": "wall1",
+            "words": [
+              "偽の白バイ"
+            ]
+          },
+          "text": "白バイの警官は、本物ではありませんでした。"
+        },
+        {
+          "id": "o2",
+          "kind": "fact",
+          "factIds": [
+            "money",
+            "drove"
+          ],
+          "visual": {
+            "title": true,
+            "footage": "wall2"
+          },
+          "text": "約3億円は、現金輸送車ごと、朝の道から消えました。"
+        },
+        {
+          "id": "o3",
+          "kind": "fact",
+          "factIds": [
+            "limit",
+            "unknown"
+          ],
+          "notice": true,
+          "visual": {
+            "stat": {
+              "value": "1975",
+              "unit": "年",
+              "label": "公訴時効が成立"
+            },
+            "footage": "prison2025"
+          },
+          "text": "男は捕まらないまま、1975年に時効を迎えました。今も誰なのかは分かっておらず、この動画でも特定の人を名指ししません。"
+        },
+        {
+          "id": "o4",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "night-road",
+            "words": [
+              "なぜ",
+              "だまされた"
+            ]
+          },
+          "text": "行員たちは、なぜ、だまされたのか。あの朝からたどります。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "雨の朝の府中",
+      "footage": "air1989",
+      "lines": [
+        {
+          "id": "c1a",
+          "kind": "fact",
+          "factIds": [
+            "what"
+          ],
+          "text": "1968年12月10日、午前9時20分ごろ。東京都府中市です。"
+        },
+        {
+          "id": "c1b",
+          "kind": "fact",
+          "factIds": [
+            "rain"
+          ],
+          "visual": {
+            "footage": "rain"
+          },
+          "text": "その日は、冷たい雨の降る朝でした。"
+        },
+        {
+          "id": "c1c",
+          "kind": "fact",
+          "factIds": [
+            "what"
+          ],
+          "visual": {
+            "footage": "air1989",
+            "words": [
+              "府中刑務所"
+            ]
+          },
+          "text": "現場は、府中刑務所の北側の道路。高い塀が続く道です。"
+        },
+        {
+          "id": "c1d",
+          "kind": "fact",
+          "factIds": [
+            "money"
+          ],
+          "visual": {
+            "footage": "toshiba",
+            "words": [
+              "冬のボーナス"
+            ]
+          },
+          "text": "日本信託銀行の現金輸送車には、東芝府中工場の冬のボーナスが積まれていました。"
+        },
+        {
+          "id": "c1e",
+          "kind": "fact",
+          "factIds": [
+            "money"
+          ],
+          "visual": {
+            "stat": {
+              "value": "2億9430万",
+              "unit": "円",
+              "label": "ジュラルミンケース3つ"
+            },
+            "footage": "money"
+          },
+          "text": "文春によると、金額は2億9430万7500円。ジュラルミンケース3つ分です。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "爆弾がある",
+      "footage": "bike1",
+      "lines": [
+        {
+          "id": "c2a",
+          "kind": "fact",
+          "factIds": [
+            "what"
+          ],
+          "text": "輸送車の前に現れたのは、白バイに乗った警官でした。"
+        },
+        {
+          "id": "c2b",
+          "kind": "fact",
+          "factIds": [
+            "bomb"
+          ],
+          "visual": {
+            "footage": "bike2",
+            "words": [
+              "爆弾"
+            ]
+          },
+          "text": "警官は、乗っていた行員4人に告げます。この車に、爆弾が仕掛けられているおそれがある、と。"
+        },
+        {
+          "id": "c2c",
+          "kind": "fact",
+          "factIds": [
+            "bomb"
+          ],
+          "visual": {
+            "footage": "smoke",
+            "words": [
+              "煙"
+            ]
+          },
+          "text": "警官が車の下にもぐって調べていると、やがて車の下から煙が上がりました。"
+        },
+        {
+          "id": "c2d",
+          "kind": "fact",
+          "factIds": [
+            "drove"
+          ],
+          "visual": {
+            "footage": "cedric"
+          },
+          "text": "行員たちが車から離れた、その隙に。警官は輸送車に乗り込み、そのまま走り去りました。"
+        },
+        {
+          "id": "c2e",
+          "kind": "fact",
+          "factIds": [
+            "fakebike"
+          ],
+          "visual": {
+            "footage": "bike1",
+            "words": [
+              "市販のバイク",
+              "白く塗った"
+            ]
+          },
+          "text": "現場に残された白バイは、市販のオートバイを白く塗った偽物でした。"
+        },
+        {
+          "id": "c2f",
+          "kind": "fact",
+          "factIds": [
+            "call"
+          ],
+          "visual": {
+            "stat": {
+              "value": "約10",
+              "unit": "分後",
+              "label": "だまされたと気づいてから110番"
+            },
+            "footage": "clock"
+          },
+          "text": "文春によると、行員がだまされたと気づいて110番したのは、約10分後でした。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "翌日のボーナス",
+      "footage": "toshiba",
+      "lines": [
+        {
+          "id": "c3a",
+          "kind": "transition",
+          "factIds": [],
+          "text": "では、ボーナスを待っていた従業員はどうなったのか。"
+        },
+        {
+          "id": "c3b",
+          "kind": "fact",
+          "factIds": [
+            "bonus"
+          ],
+          "visual": {
+            "footage": "money",
+            "words": [
+              "翌日",
+              "同じ額"
+            ]
+          },
+          "text": "文春によると、ほかの銀行の協力で、翌日には同じ額が用意され、ボーナスは支給されました。"
+        },
+        {
+          "id": "c3c",
+          "kind": "fact",
+          "factIds": [
+            "insurance"
+          ],
+          "visual": {
+            "stat": {
+              "value": "5",
+              "unit": "分前",
+              "label": "運送保険に加入"
+            },
+            "footage": "files"
+          },
+          "text": "同じく文春によると、銀行は輸送が始まるわずか5分前に、運送保険に入っていました。保険料は1万6000円でした。"
+        },
+        {
+          "id": "c3d",
+          "kind": "fact",
+          "factIds": [
+            "insurance"
+          ],
+          "visual": {
+            "footage": "files",
+            "words": [
+              "再保険"
+            ]
+          },
+          "text": "文春によると、その保険は、国内外の保険会社に再保険されていました。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "延べ17万人の捜査",
+      "footage": "files",
+      "lines": [
+        {
+          "id": "c4a",
+          "kind": "transition",
+          "factIds": [],
+          "text": "警察は、空前の規模で捜査を進めます。"
+        },
+        {
+          "id": "c4b",
+          "kind": "fact",
+          "factIds": [
+            "scale"
+          ],
+          "visual": {
+            "stat": {
+              "value": "17万",
+              "unit": "人",
+              "label": "捜査員（延べ）"
+            },
+            "footage": "files"
+          },
+          "text": "文春オンライン、別冊宝島によると、捜査員は延べ17万人あまり。"
+        },
+        {
+          "id": "c4c",
+          "kind": "fact",
+          "factIds": [
+            "scale"
+          ],
+          "visual": {
+            "stat": {
+              "value": "11万7950",
+              "unit": "人",
+              "label": "捜査の対象になった人"
+            },
+            "footage": "night-road"
+          },
+          "text": "文春の記事では、捜査の対象になった人は、11万7950人にのぼったとされています。"
+        },
+        {
+          "id": "c4d",
+          "kind": "fact",
+          "factIds": [
+            "scale"
+          ],
+          "visual": {
+            "stat": {
+              "value": "9億7200万",
+              "unit": "円",
+              "label": "捜査費"
+            },
+            "footage": "money"
+          },
+          "text": "かかった捜査費は、文春によると9億7200万円です。"
+        },
+        {
+          "id": "c4e",
+          "kind": "fact",
+          "factIds": [
+            "wrongarrest"
+          ],
+          "visual": {
+            "footage": "wall2",
+            "words": [
+              "別の容疑",
+              "翌日に釈放"
+            ]
+          },
+          "text": "文春によると、1969年12月には、新聞が重要参考人と報じた26歳の運転手が、別の容疑で逮捕されました。しかしアリバイが認められ、翌日に釈放されています。"
+        },
+        {
+          "id": "c4f",
+          "kind": "fact",
+          "factIds": [
+            "limit"
+          ],
+          "visual": {
+            "stat": {
+              "value": "1975",
+              "unit": "年12月10日",
+              "label": "公訴時効"
+            },
+            "footage": "clock"
+          },
+          "text": "そして1975年12月10日。事件から7年で、公訴時効が成立しました。"
+        },
+        {
+          "id": "c4g",
+          "kind": "fact",
+          "factIds": [
+            "civil"
+          ],
+          "visual": {
+            "footage": "prison2025",
+            "words": [
+              "民事の時効"
+            ]
+          },
+          "text": "文春によると、1988年12月10日には、20年の民事の時効も過ぎています。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e1",
+          "kind": "unknown",
+          "factIds": [
+            "unknown"
+          ],
+          "visual": {
+            "footage": "wall1"
+          },
+          "text": "偽の白バイ1台と、たった数分の嘘。誰がやったのか、ひとりだったのか、何人もいたのかは、58年たった今も分かっていません。"
+        },
+        {
+          "id": "e2",
+          "kind": "closing",
+          "factIds": [],
+          "text": "あなたは、この事件をどう考えますか？コメントで教えてください。"
+        },
+        {
+          "id": "e3",
+          "kind": "closing",
+          "factIds": [],
+          "text": "高評価とチャンネル登録も、よろしくお願いします。"
+        }
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "A",
+      "photo": "bike1",
+      "ribbon": "未解決",
+      "lines": [
+        "白バイは偽物"
+      ],
+      "accent": "3億円",
+      "small": "1968年 東京・府中"
+    },
+    {
+      "id": "B",
+      "photo": "wall1",
+      "ribbon": "3億円事件",
+      "lines": [
+        "輸送車ごと",
+        "消えた"
+      ],
+      "accent": "時効",
+      "badge": {
+        "top": "捜査員 延べ",
+        "big": "17万",
+        "bottom": "人"
+      }
+    }
+  ]
+}

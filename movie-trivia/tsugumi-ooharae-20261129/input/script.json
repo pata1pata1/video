@@ -1,0 +1,475 @@
+{
+  "id": "tsugumi-ooharae-20261129",
+  "pattern": "pattern-02",
+  "title": "てるてる坊主のルーツは大晦日に｜年越の大祓と形代の作法",
+  "titleTop": "12月31日 年越の大祓",
+  "titleMain": "形代で半年分を祓う",
+  "titleSub": "紙の人形に名前と年齢を",
+  "program": "つぐみの開運チャンネル",
+  "asOf": "2026年11月29日時点",
+  "voice": {
+    "speaker": 31,
+    "speakerName": "義奏 カナ",
+    "engine": "sbv2",
+    "model": "Kana-Giso",
+    "length": 0.83,
+    "credit": ""
+  },
+  "bgm": {
+    "file": "bgm/tsugumi-calm-pad-long.wav",
+    "belowVoiceDb": 20
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "pronunciation": {
+    "大祓": "おおはらえ",
+    "年越の大祓": "としこしのおおはらえ",
+    "夏越の大祓": "なごしのおおはらえ",
+    "形代": "かたしろ",
+    "撫物": "なでもの",
+    "穢れ": "けがれ",
+    "茅の輪": "ちのわ",
+    "大祓詞": "おおはらえことば",
+    "延喜式": "えんぎしき",
+    "天武天皇": "てんむてんのう",
+    "賢所": "かしこどころ",
+    "応仁の乱": "おうにんのらん",
+    "律令": "りつりょう",
+    "流し雛": "ながしびな",
+    "我が身": "わがみ",
+    "水無月": "みなづき",
+    "千歳": "ちとせ",
+    "東京大神宮": "とうきょうだいじんぐう",
+    "明治神宮": "めいじじんぐう",
+    "國學院大學": "こくがくいんだいがく",
+    "大晦日": "おおみそか"
+  },
+  "media": {
+    "naiku1": {
+      "query": "（Commons：伊勢神宮内宮の年越の大祓）"
+    },
+    "naiku2": {
+      "query": "（Commons：伊勢神宮内宮の年越の大祓）"
+    },
+    "shiwasu": {
+      "query": "（Commons：師走の大祓）"
+    },
+    "hie": {
+      "query": "（Commons：日枝神社の年越の茅の輪）"
+    },
+    "kashiwa": {
+      "query": "（Commons：柏神社の茅の輪 12月）"
+    },
+    "chinowa1": {
+      "query": "（Commons：茅の輪）"
+    },
+    "chinowa2": {
+      "query": "（Commons：茅の輪くぐり）"
+    },
+    "miyake": {
+      "query": "（Commons：三宅八幡宮の茅の輪）"
+    },
+    "flag": {
+      "query": "（Commons：夏越大祓の旗）"
+    },
+    "card_katashiro": {
+      "query": "（自作：形代）"
+    },
+    "card_step1": {
+      "query": "（自作：作法1）"
+    },
+    "card_step2": {
+      "query": "（自作：作法2）"
+    },
+    "card_step3": {
+      "query": "（自作：作法3）"
+    },
+    "card_mail": {
+      "query": "（自作：郵送）"
+    },
+    "lanterns": {
+      "query": "japanese shrine lanterns night"
+    },
+    "moon": {
+      "query": "full moon night clouds"
+    },
+    "mist": {
+      "query": "misty forest morning light"
+    },
+    "stars": {
+      "query": "starry night sky timelapse"
+    },
+    "river": {
+      "query": "river flowing calm"
+    },
+    "letter": {
+      "query": "envelope letter mail"
+    }
+  },
+  "roster": [],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "kind": "hook",
+          "factIds": [
+            "teru"
+          ],
+          "visual": {
+            "footage": "naiku1",
+            "headline": {
+              "title": "てるてる坊主のルーツ？"
+            }
+          },
+          "text": "てるてる坊主のルーツは、大晦日の神社にあるといわれているんです。"
+        },
+        {
+          "id": "o2",
+          "kind": "fact",
+          "factIds": [
+            "teru",
+            "katashiro"
+          ],
+          "visual": {
+            "footage": "card_katashiro"
+          },
+          "text": "明治神宮によると、流し雛やてるてる坊主は、形代という紙の人形から来たともいわれます。"
+        },
+        {
+          "id": "o3",
+          "kind": "fact",
+          "factIds": [
+            "when"
+          ],
+          "visual": {
+            "footage": "naiku2"
+          },
+          "text": "その形代を使うのが、12月31日の年越の大祓です。"
+        },
+        {
+          "id": "o4",
+          "kind": "transition",
+          "factIds": [],
+          "notice": true,
+          "visual": {
+            "footage": "lanterns"
+          },
+          "text": "神社に伝わる行事として、作法とその意味を5つにまとめました。やり方は神社ごとに違うので、目安として聞いてくださいね。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "大祓とは",
+      "lines": [
+        {
+          "id": "c1a",
+          "kind": "fact",
+          "factIds": [
+            "what"
+          ],
+          "visual": {
+            "footage": "shiwasu",
+            "headline": {
+              "title": "① 大祓とは"
+            }
+          },
+          "text": "一つ目。大祓は、知らず知らずのうちに犯した罪や穢れを祓う行事です。"
+        },
+        {
+          "id": "c1b",
+          "kind": "fact",
+          "factIds": [
+            "when"
+          ],
+          "visual": {
+            "footage": "flag"
+          },
+          "text": "毎年6月と12月の末日に、全国の神社で行われます。"
+        },
+        {
+          "id": "c1c",
+          "kind": "fact",
+          "factIds": [
+            "when"
+          ],
+          "visual": {
+            "footage": "moon"
+          },
+          "text": "6月は夏越の大祓、12月は年越の大祓とも呼ばれます。半年ごとに、心と体を整える節目なんですね。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "形代の作法",
+      "lines": [
+        {
+          "id": "c2a",
+          "kind": "fact",
+          "factIds": [
+            "katashiro"
+          ],
+          "visual": {
+            "footage": "card_katashiro",
+            "headline": {
+              "title": "② 形代の作法"
+            }
+          },
+          "text": "二つ目は、形代の使い方です。形代は、紙を人の形に切り抜いたもので、撫物とも呼ばれます。"
+        },
+        {
+          "id": "c2b",
+          "kind": "fact",
+          "factIds": [
+            "steps"
+          ],
+          "visual": {
+            "footage": "card_step1"
+          },
+          "text": "まず、形代に自分の名前と年齢を書きます。"
+        },
+        {
+          "id": "c2c",
+          "kind": "fact",
+          "factIds": [
+            "steps"
+          ],
+          "visual": {
+            "footage": "card_step2"
+          },
+          "text": "次に、その形代で、自分の身体を撫でます。"
+        },
+        {
+          "id": "c2d",
+          "kind": "fact",
+          "factIds": [
+            "steps"
+          ],
+          "visual": {
+            "footage": "card_step3"
+          },
+          "text": "そして最後に、形代に息を吹きかけます。"
+        },
+        {
+          "id": "c2e",
+          "kind": "fact",
+          "factIds": [
+            "transfer"
+          ],
+          "visual": {
+            "footage": "mist"
+          },
+          "text": "こうして自分の罪や穢れを形代に移し、我が身の代わりに清めてもらうとされています。"
+        },
+        {
+          "id": "c2f",
+          "kind": "fact",
+          "factIds": [
+            "river"
+          ],
+          "visual": {
+            "footage": "river"
+          },
+          "text": "明治神宮の説明では、形代は海や川などに流されます。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "茅の輪",
+      "lines": [
+        {
+          "id": "c3a",
+          "kind": "fact",
+          "factIds": [
+            "chinowa"
+          ],
+          "visual": {
+            "footage": "chinowa2",
+            "headline": {
+              "title": "③ 茅の輪"
+            }
+          },
+          "text": "三つ目は、茅の輪です。6月の夏越の大祓では、茅で作った大きな輪をくぐる、茅の輪くぐりを行う神社もあります。"
+        },
+        {
+          "id": "c3b",
+          "kind": "fact",
+          "factIds": [
+            "uta"
+          ],
+          "visual": {
+            "footage": "miyake"
+          },
+          "text": "明治神宮によると、くぐるときは、水無月の夏越の祓する人は千歳のいのちのぶといふなり、と唱えます。"
+        },
+        {
+          "id": "c3c",
+          "kind": "fact",
+          "factIds": [
+            "differ"
+          ],
+          "visual": {
+            "footage": "hie"
+          },
+          "text": "12月にも茅の輪を置く神社がありますが、置くかどうかは神社によって違います。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "古くからの行事",
+      "lines": [
+        {
+          "id": "c4a",
+          "kind": "fact",
+          "factIds": [
+            "tenmu"
+          ],
+          "visual": {
+            "footage": "mist",
+            "headline": {
+              "title": "④ 古くからの行事"
+            }
+          },
+          "text": "四つ目は、その歴史です。國學院大學によると、大祓は天武天皇の時代から確かめられ、奈良時代の律令に定められました。"
+        },
+        {
+          "id": "c4b",
+          "kind": "fact",
+          "factIds": [
+            "engishiki",
+            "norito"
+          ],
+          "visual": {
+            "footage": "naiku1"
+          },
+          "text": "平安時代の延喜式にも、6月と12月の大祓が記され、儀式では大祓詞が読まれます。"
+        },
+        {
+          "id": "c4c",
+          "kind": "fact",
+          "factIds": [
+            "revival"
+          ],
+          "visual": {
+            "footage": "stars"
+          },
+          "text": "明治神宮によると、応仁の乱の後、およそ400年途絶えましたが、明治5年に全国の神社で行うよう布告されました。"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "chapter",
+      "number": 5,
+      "heading": "遠くても",
+      "lines": [
+        {
+          "id": "c5a",
+          "kind": "fact",
+          "factIds": [
+            "tokyodaijingu"
+          ],
+          "visual": {
+            "footage": "card_mail",
+            "headline": {
+              "title": "⑤ 遠くても"
+            }
+          },
+          "text": "五つ目。東京大神宮では、12月31日の15時に年越の大祓を行い、形代は境内で配っています。"
+        },
+        {
+          "id": "c5b",
+          "kind": "fact",
+          "factIds": [
+            "tokyodaijingu"
+          ],
+          "visual": {
+            "footage": "letter"
+          },
+          "text": "東京大神宮は、遠くに住んでいる人には、形代を郵送しているそうです。"
+        },
+        {
+          "id": "c5c",
+          "kind": "fact",
+          "factIds": [
+            "differ"
+          ],
+          "visual": {
+            "footage": "kashiwa"
+          },
+          "text": "時間や受け取り方、納め方は神社によって違うので、お近くの神社の案内を確かめてみてください。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e1",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "moon"
+          },
+          "text": "大晦日に、紙の人形へそっと息を吹きかけて、半年をしめくくる。忘れないように、保存しておいてくださいね。"
+        },
+        {
+          "id": "e2",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "stars"
+          },
+          "text": "あなたは、今年の大晦日をどんなふうに過ごしますか？"
+        },
+        {
+          "id": "e3",
+          "kind": "closing",
+          "factIds": [],
+          "text": "高評価とチャンネル登録も、よろしくお願いします。"
+        }
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "A",
+      "layout": "mystic",
+      "photo": "naiku1",
+      "ribbon": "12月31日",
+      "lines": [
+        "年越の大祓"
+      ],
+      "accent": "形代の作法",
+      "question": "てるてる坊主のルーツ？"
+    },
+    {
+      "id": "B",
+      "layout": "mystic",
+      "photo": "hie",
+      "ribbon": "大晦日",
+      "lines": [
+        "半年分を祓う"
+      ],
+      "accent": "紙の人形",
+      "question": "名前と年齢を書いて"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "sanoku-1968-20261129",
+  "key": "main",
+  "requestId": "pr-sanoku-1968-20261129-main-202611281522",
+  "requestPath": "campaigns/sanoku-1968-20261129/production/video-main.json",
+  "productionId": "sanoku-1968-20261129",
+  "pattern": "pattern-03",
+  "importedAt": "2026-11-28T15:23:06.821Z"
+}
