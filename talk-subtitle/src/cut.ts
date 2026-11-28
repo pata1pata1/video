@@ -313,12 +313,23 @@ function cutAudio(src: Pcm16, segments: KeepSegment[]): Pcm16 {
 
 // ---------------------------------------------------------------- video
 
+/**
+ * a+b+c+… as a balanced tree of parentheses. ffmpeg's expression parser nests one level per "+"
+ * in a flat chain and stops at about 100 terms (2026-11-29, v1127: 270 kept segments → "Error while
+ * parsing expression … Cannot allocate memory"). A balanced tree is about log2(n) deep.
+ */
+export function balancedSum(terms: string[]): string {
+  if (terms.length <= 1) return terms[0] ?? "0";
+  const m = terms.length >> 1;
+  return `(${balancedSum(terms.slice(0, m))}+${balancedSum(terms.slice(m))})`;
+}
+
 export function filterScript(segments: KeepSegment[], quality: CutQuality, minFrameGap: number): string {
   // Tolerance well inside one frame. Boundaries are printed with 6 decimals while ffmpeg
   // compares exact rational times, so q must never be 0 (that let a removed frame in).
   if (!(minFrameGap > 0.004)) throw new Error(`フレーム間隔の最小値が不正です（${minFrameGap}）`);
   const q = Math.max(0.002, minFrameGap / 4).toFixed(6);
-  const select = segments.map((s) => `gte(t,${s.srcStart}-${q})*lt(t,${s.srcEnd}-${q})`).join("+");
+  const select = balancedSum(segments.map((s) => `gte(t,${s.srcStart}-${q})*lt(t,${s.srcEnd}-${q})`));
   // Removed time before segment k = srcStart_k - outStart_k; add the increments as step functions.
   let prevShift = 0;
   const steps: string[] = [];
@@ -327,7 +338,7 @@ export function filterScript(segments: KeepSegment[], quality: CutQuality, minFr
     if (shift - prevShift > 1e-9) steps.push(`gte(T,${s.srcStart}-${q})*${r6(shift - prevShift)}`);
     prevShift = shift;
   }
-  const setpts = steps.length ? `PTS-(${steps.join("+")})/TB` : "PTS";
+  const setpts = steps.length ? `PTS-(${balancedSum(steps)})/TB` : "PTS";
   const scale = quality === "preview" ? ",scale='if(gt(iw,ih),-2,540)':'if(gt(iw,ih),540,-2)'" : "";
   return `[0:v]select='${select}',setpts='${setpts}'${scale},format=yuv420p[v]`;
 }
