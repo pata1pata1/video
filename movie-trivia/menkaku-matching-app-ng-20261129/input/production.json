@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "menkaku-matching-app-ng-20261129",
+  "key": "main",
+  "requestId": "pr-menkaku-matching-app-ng-20261129-main-202611282220",
+  "requestPath": "campaigns/menkaku-matching-app-ng-20261129/production/video-main.json",
+  "productionId": "menkaku-matching-app-ng-20261129",
+  "pattern": "pattern-02",
+  "importedAt": "2026-11-28T22:22:17.625Z"
+}

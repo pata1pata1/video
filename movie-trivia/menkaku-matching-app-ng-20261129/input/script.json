@@ -1,0 +1,422 @@
+{
+  "id": "menkaku-matching-app-ng-20261129",
+  "pattern": "pattern-02",
+  "title": "マッチングアプリで女性が引く男のNG5つ｜初デートは昼が81%",
+  "titleTop": "マッチングアプリ",
+  "titleMain": "女性が引く男のNG5つ",
+  "titleSub": "メッセージと初デートの誘い方",
+  "program": "メンズ覚醒クラブ",
+  "asOf": "2026年11月29日時点",
+  "voice": {
+    "speaker": 31,
+    "speakerName": "雪代 香乃",
+    "engine": "sbv2",
+    "model": "Kano-Yukishiro",
+    "length": 0.85,
+    "credit": ""
+  },
+  "bgm": {
+    "file": "bgm/nagicho-calm-pad-01.wav",
+    "belowVoiceDb": 20
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "pronunciation": {
+    "こども家庭庁": "こどもかていちょう",
+    "国立社会保障・人口問題研究所": "こくりつしゃかいほしょう、じんこうもんだいけんきゅうじょ",
+    "神奈川県": "かながわけん",
+    "タメ口": "ためぐち",
+    "25.1%": "にじゅうごてんいちパーセント",
+    "13.6%": "じゅうさんてんろくパーセント",
+    "80.5%": "はちじゅってんごパーセント",
+    "44.8%": "よんじゅうよんてんはちパーセント",
+    "49.5%": "よんじゅうきゅうてんごパーセント",
+    "81%": "はちじゅういちパーセント",
+    "44%": "よんじゅうよんパーセント",
+    "5%": "ごパーセント",
+    "20%": "にじゅっパーセント",
+    "19.8%": "じゅうきゅうてんはちパーセント",
+    "145人": "ひゃくよんじゅうごにん",
+    "127人": "ひゃくにじゅうななにん",
+    "123人": "ひゃくにじゅうさんにん",
+    "152人": "ひゃくごじゅうににん",
+    "128人": "ひゃくにじゅうはちにん",
+    "134人": "ひゃくさんじゅうよにん",
+    "110人": "ひゃくじゅうにん",
+    "80人": "はちじゅうにん",
+    "226人": "にひゃくにじゅうろくにん",
+    "200人": "にひゃくにん",
+    "4人に1人": "よにんにひとり",
+    "40歳未満": "よんじゅっさいみまん",
+    "1〜2週間": "いちにしゅうかん",
+    "2〜3行": "にさんぎょう",
+    "最寄り駅": "もよりえき",
+    "愚痴": "ぐち",
+    "初デート": "はつデート"
+  },
+  "media": {
+    "night_city": {
+      "query": "tokyo night city lights street"
+    },
+    "phone_night": {
+      "query": "man hand holding smartphone night"
+    },
+    "typing": {
+      "query": "typing message on smartphone close up hands"
+    },
+    "bar": {
+      "query": "cocktail bar counter night drinks"
+    },
+    "lounge": {
+      "query": "hotel lounge evening warm lights"
+    },
+    "cafe": {
+      "query": "cafe table coffee daylight"
+    },
+    "cafe2": {
+      "query": "cafe window sunlight coffee cup"
+    },
+    "street_day": {
+      "query": "city street daytime walking people from behind"
+    },
+    "skyline": {
+      "query": "city skyline night aerial"
+    },
+    "watch": {
+      "query": "man wristwatch suit close up"
+    },
+    "card_25": {
+      "query": "（自作：数字）"
+    },
+    "card_bad_msg": {
+      "query": "（自作：吹き出し）"
+    },
+    "card_good_msg": {
+      "query": "（自作：吹き出し）"
+    },
+    "card_tame": {
+      "query": "（自作：吹き出し）"
+    },
+    "card_noq": {
+      "query": "（自作：吹き出し）"
+    },
+    "card_topics": {
+      "query": "（自作：数字）"
+    },
+    "card_81": {
+      "query": "（自作：数字）"
+    },
+    "card_place": {
+      "query": "（自作：数字）"
+    }
+  },
+  "roster": [],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "kind": "hook",
+          "factIds": [
+            "kodomo25"
+          ],
+          "visual": {
+            "footage": "card_25",
+            "headline": {
+              "title": "結婚の25.1%はアプリ"
+            }
+          },
+          "text": "40歳未満で結婚した人の25.1%は、マッチングアプリで出会っています。こども家庭庁の調査です。"
+        },
+        {
+          "id": "o2",
+          "kind": "fact",
+          "factIds": [
+            "survey"
+          ],
+          "notice": true,
+          "visual": {
+            "footage": "lounge"
+          },
+          "text": "数字は、神奈川県が公開した利用者アンケートです。回答者の多くは女性なので、傾向として聞いてください。"
+        },
+        {
+          "id": "o3",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "phone_night"
+          },
+          "text": "女性に引かれやすいNGを5つ。いくつ当てはまるか、数えてください。最後が一番大事です。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "最初のメッセージが短すぎる",
+      "lines": [
+        {
+          "id": "c1a",
+          "kind": "fact",
+          "factIds": [
+            "worry"
+          ],
+          "visual": {
+            "footage": "typing",
+            "headline": {
+              "title": "① 最初のメッセージが短すぎる"
+            }
+          },
+          "text": "一つ目。最初のメッセージが短すぎること。最初の一通に悩んだ人は、80.5%もいます。"
+        },
+        {
+          "id": "c1b",
+          "kind": "fact",
+          "factIds": [
+            "short"
+          ],
+          "visual": {
+            "footage": "card_bad_msg"
+          },
+          "text": "第一印象が良くないメッセージで一番多かったのが、こんにちは、だけのような短すぎる文。145人が選びました。"
+        },
+        {
+          "id": "c1c",
+          "kind": "fact",
+          "factIds": [
+            "good"
+          ],
+          "visual": {
+            "footage": "card_good_msg"
+          },
+          "text": "逆に好印象だったのは、マッチングのお礼が152人。プロフィールを読んだと分かる質問が128人です。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "いきなりタメ口",
+      "lines": [
+        {
+          "id": "c2a",
+          "kind": "fact",
+          "factIds": [
+            "tameguchi"
+          ],
+          "visual": {
+            "footage": "card_tame",
+            "headline": {
+              "title": "② いきなりタメ口"
+            }
+          },
+          "text": "二つ目。いきなりのタメ口です。印象が良くないという回答は127人で、二番目に多い結果でした。"
+        },
+        {
+          "id": "c2b",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "bar"
+          },
+          "text": "親しみのつもりでも、まだ会ったことのない相手には、軽く見られていると感じさせてしまいます。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "質問で終わらない",
+      "lines": [
+        {
+          "id": "c3a",
+          "kind": "fact",
+          "factIds": [
+            "noquestion"
+          ],
+          "visual": {
+            "footage": "card_noq",
+            "headline": {
+              "title": "③ 質問で終わらない"
+            }
+          },
+          "text": "三つ目。質問がなく、返しにくいメッセージ。マッチングありがとう、よろしく、で終わる文に、123人が良くない印象を持っていました。"
+        },
+        {
+          "id": "c3b",
+          "kind": "fact",
+          "factIds": [
+            "good",
+            "long"
+          ],
+          "visual": {
+            "footage": "phone_night"
+          },
+          "text": "好印象なのは、2〜3行で、質問で終わる文。ただし長文も、52人が良くない印象と答えています。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "避けたい話題",
+      "lines": [
+        {
+          "id": "c4a",
+          "kind": "fact",
+          "factIds": [
+            "topics"
+          ],
+          "visual": {
+            "footage": "card_topics",
+            "headline": {
+              "title": "④ 避けたい話題を出す"
+            }
+          },
+          "text": "四つ目。避けたい話題です。一番多かったのは、ネガティブな話や愚痴で134人。宗教や政治が110人でした。"
+        },
+        {
+          "id": "c4b",
+          "kind": "fact",
+          "factIds": [
+            "topics"
+          ],
+          "visual": {
+            "footage": "skyline"
+          },
+          "text": "意外なのが、最寄り駅はどこですか、という質問。個人情報に踏み込みすぎる話題として、80人が挙げています。"
+        },
+        {
+          "id": "c4c",
+          "kind": "fact",
+          "factIds": [
+            "topics"
+          ],
+          "visual": {
+            "footage": "watch"
+          },
+          "text": "お金や収入、容姿や体型の話も、それぞれ72人。早い段階では、聞かないほうが安心です。"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "chapter",
+      "number": 5,
+      "heading": "夜や個室に誘う",
+      "lines": [
+        {
+          "id": "c5a",
+          "kind": "fact",
+          "factIds": [
+            "daytime"
+          ],
+          "visual": {
+            "footage": "card_81",
+            "headline": {
+              "title": "⑤ 初デートを夜や個室に誘う"
+            }
+          },
+          "text": "そして最後、一番大事な五つ目。初デートを夜に誘うこと。好印象な時間帯は、日中が81%。夜は、わずか5%でした。"
+        },
+        {
+          "id": "c5b",
+          "kind": "fact",
+          "factIds": [
+            "badplace"
+          ],
+          "visual": {
+            "footage": "card_place"
+          },
+          "text": "相手の家や自宅の近くは20%、個室や閉じた空間は19.8%が、印象が良くないと答えています。"
+        },
+        {
+          "id": "c5c",
+          "kind": "fact",
+          "factIds": [
+            "cafe",
+            "weeks"
+          ],
+          "visual": {
+            "footage": "cafe"
+          },
+          "text": "おすすめは、昼のカフェランチで44%が一番人気。マッチングから1〜2週間で会う人が、49.5%と多い結果でした。"
+        },
+        {
+          "id": "c5d",
+          "kind": "fact",
+          "factIds": [
+            "timing"
+          ],
+          "visual": {
+            "footage": "cafe2"
+          },
+          "text": "誘うタイミングは、相手の返信のペースを見ながら、が44.8%。共通の話題から自然に、が39%です。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e1",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "street_day"
+          },
+          "text": "5つに共通するのは、相手が安心できるかどうか。それが、大人の男の余裕です。"
+        },
+        {
+          "id": "e2",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "night_city"
+          },
+          "text": "あなたは、いくつ当てはまりましたか？ コメントで教えてください。次のメッセージの前に、保存して見返してくださいね。"
+        },
+        {
+          "id": "e3",
+          "kind": "closing",
+          "factIds": [],
+          "text": "高評価とチャンネル登録も、よろしくお願いします。"
+        }
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "A",
+      "layout": "split",
+      "photo": "phone_night",
+      "ribbon": "マッチングアプリ",
+      "lines": [
+        "女性が引く"
+      ],
+      "accent": "NG5つ",
+      "question": "初デートは昼が81%"
+    },
+    {
+      "id": "B",
+      "layout": "split",
+      "photo": "bar",
+      "ribbon": "初デート",
+      "lines": [
+        "夜が好印象は"
+      ],
+      "accent": "5%",
+      "question": "昼は81%（利用者アンケート）"
+    }
+  ]
+}

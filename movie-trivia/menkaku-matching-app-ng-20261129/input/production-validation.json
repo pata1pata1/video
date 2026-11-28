@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-11-28T22:48:14.573Z",
+  "requestId": "pr-menkaku-matching-app-ng-20261129-main-202611282220",
+  "scriptSha256": "a508bea7b871ec234d1ed6cdb1fc53edc2115eea4f72822e8da126ae0c7db038",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "maxAttempts": 3,
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 92,
+    "scores": {
+      "visualStrength": 84,
+      "hookQuality": 75,
+      "visualPacing": 100,
+      "onScreenTextLoad": 100,
+      "duration": 100,
+      "narrationPacing": 89,
+      "audioQuality": 100,
+      "structure": 100
+    },
+    "escalation": null
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-11-28T22:47:38.387Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 93,
+      "scores": {
+        "visualStrength": 100,
+        "hookQuality": 75,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 89,
+        "audioQuality": 100,
+        "structure": 80
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 75,
+          "findings": [
+            "冒頭が 48 秒（pattern の目安 15 秒の 1.5 倍まで）"
+          ],
+          "fixes": [
+            "冒頭 3 秒はこの出来事の一番強い映像・写真と結論の1文。タイトル画面・イメージ映像・「今回は〜」で始めない"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 100,
+          "findings": [],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "measured",
+            "realFootageRatio": 1,
+            "eventRatio": 0.4006107035289345,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 89,
+          "findings": [
+            "ナレーションが遅い（5.1 字/秒、5.5〜9）"
+          ],
+          "fixes": [
+            "文を短く区切る・pattern の voice.json の速さに合わせる"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 80,
+          "findings": [
+            "注意書きの最初が 39 秒（30 秒以内に1回は言う）"
+          ],
+          "fixes": [
+            "pattern の構成（opening・chapter × N・ending）・注意書きの位置・タイトルの長さ・サムネイルをそろえる"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "measured",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "5bd29d2257a7e503859881b8338ade9dbb39523cbba6507c0564685ff58cb3d8",
+      "escalation": null
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-11-28T22:57:57.187Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 92,
+      "scores": {
+        "visualStrength": 84,
+        "hookQuality": 75,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 89,
+        "audioQuality": 100,
+        "structure": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 75,
+          "findings": [
+            "冒頭が 27 秒（pattern の目安 15 秒の 1.5 倍まで）"
+          ],
+          "fixes": [
+            "冒頭 3 秒はこの出来事の一番強い映像・写真と結論の1文。タイトル画面・イメージ映像・「今回は〜」で始めない"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 84,
+          "findings": [
+            "目視：冒頭0秒は「25.1% マッチングアプリ」の大きな数字カード＋見出し「結婚の25.1%はアプリ」。結論の数字から入り、2文目の後にホテルのラウンジ・夜のスマホの映像に切り替わる",
+            "目視：題材が行動（メッセージ・誘い方）なので実物の主役の映像はなく、Pexels のイメージ映像（夜のスマホを打つ手・バーのカクテル・ラウンジ・カフェ・腕時計とノートPC・夜の新宿の通り・コートの男性の後ろ姿）と自作カードで構成。人の顔ははっきり写っていない",
+            "目視：NG①〜③は自作の吹き出しカード（実在のアプリの画面に見せない）と回答数、④⑤は横棒グラフのカード。カードは pattern-02 で少し縮小されるが本文 32px 前後以上で読める。資料の縮小はない",
+            "目視：夜の街・バー・ラウンジ・黒と金の配色で大人の落ち着いた世界観。露骨な画はない",
+            "目視：同じ夜のスマホの映像が3回、夜の新宿の映像が2回出る"
+          ],
+          "fixes": [
+            "この出来事そのものの映像・公式素材・報道写真（権利と出典を確認）を探す。イメージ映像と図だけで構成しない"
+          ],
+          "evidence": {
+            "judgmentSource": "measured+claude-review",
+            "realFootageRatio": 1,
+            "eventRatio": 0.4433037824652379,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 89,
+          "findings": [
+            "ナレーションが遅い（5.1 字/秒、5.5〜9）"
+          ],
+          "fixes": [
+            "文を短く区切る・pattern の voice.json の速さに合わせる"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "冒頭0秒は「25.1% マッチングアプリ」の大きな数字カード＋見出し「結婚の25.1%はアプリ」。結論の数字から入り、2文目の後にホテルのラウンジ・夜のスマホの映像に切り替わる",
+        "題材が行動（メッセージ・誘い方）なので実物の主役の映像はなく、Pexels のイメージ映像（夜のスマホを打つ手・バーのカクテル・ラウンジ・カフェ・腕時計とノートPC・夜の新宿の通り・コートの男性の後ろ姿）と自作カードで構成。人の顔ははっきり写っていない",
+        "NG①〜③は自作の吹き出しカード（実在のアプリの画面に見せない）と回答数、④⑤は横棒グラフのカード。カードは pattern-02 で少し縮小されるが本文 32px 前後以上で読める。資料の縮小はない",
+        "夜の街・バー・ラウンジ・黒と金の配色で大人の落ち着いた世界観。露骨な画はない",
+        "同じ夜のスマホの映像が3回、夜の新宿の映像が2回出る"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "measured+claude-review",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "7a0caf5f494a53afc6fca507d5cee461153e89a0320daec7338fc1a23cbece3e",
+      "escalation": null
+    }
+  ]
+}
