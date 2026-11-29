@@ -253,6 +253,23 @@
       "note": "暴露系インフルエンサー",
       "source": "user-instruction",
       "addedAt": "2026-11-22T21:16:26.760Z"
+    },
+    {
+      "id": "other-a2331953",
+      "surface": "美アース",
+      "readings": [
+        "びあーす"
+      ],
+      "readingConfirmed": true,
+      "kind": "other",
+      "aliases": [],
+      "misrecognitions": [
+        "ビアース"
+      ],
+      "contextHints": [],
+      "matchPolicy": "auto",
+      "source": "user-instruction",
+      "addedAt": "2026-11-28T20:15:54.349Z"
     }
   ]
 }
