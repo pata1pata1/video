@@ -12,7 +12,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { UserError } from "./cli.ts";
 import { frameTimestamps } from "./cut.ts";
-import { loadSettings } from "./config.ts";
+import { loadSettings, mosaicFilter } from "./config.ts";
 import { burnOverlayGraph, concatMedia, encodeAacLoudnorm, extractAudio, limitPeaksTowardLoudness, loudnormApplyFilter, measureLoudness, mixVoiceWithBgm, muxVideoAudio } from "./engine.ts";
 import type { ProjectPaths } from "./paths.ts";
 import { readJson, readJsonIfExists } from "./project.ts";
@@ -227,7 +227,8 @@ export async function burnRange(
     const brightness = loadSettings(paths).render.brightness;
     if (!(brightness > 0 && brightness <= 3)) throw new UserError(`settings.json の render.brightness（${brightness}）は 0〜3 の数で指定してください。`);
     // Then the band (subtitle-style.json band), under the subtitles, for the whole range.
-    const picture = [brightness === 1 ? null : `lutyuv=y='clip(16+(val-16)*${brightness},16,235)'`, bandFilter(plan.preset, plan.width, plan.height)].filter(Boolean);
+    // The fixed-area mosaics (settings.json render.mosaic) between them.
+    const picture = [brightness === 1 ? null : `lutyuv=y='clip(16+(val-16)*${brightness},16,235)'`, mosaicFilter(loadSettings(paths).render.mosaic), bandFilter(plan.preset, plan.width, plan.height)].filter(Boolean);
     const pre = picture.length ? [`[0:v]${picture.join(",")}[b0]`] : [];
     const base = pre.length ? "b0" : "0:v";
     const tr = plan.preset.transition ?? {};

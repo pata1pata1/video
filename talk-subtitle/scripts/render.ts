@@ -13,7 +13,7 @@ import { audioLagMs, decodedFrameTimestamps, frameTimestamps, grayFrame, monoFlo
 import { probeMedia, runTool } from "../src/engine.ts";
 import { assertSourceUnchanged, assertWritable, loadProject, sha256File, writeJsonAtomic } from "../src/project.ts";
 import { checkCutInputs } from "../src/subtitles.ts";
-import { loadSettings } from "../src/config.ts";
+import { loadSettings, mosaicFilter } from "../src/config.ts";
 
 const TARGET_LUFS = -14;
 const TARGET_TP = -1.5;
@@ -136,7 +136,8 @@ await runCli(async () => {
     }
     // cut.mp4 frames get the render's brightness first, so they are compared like with like.
     const bright = loadSettings(paths).render.brightness;
-    const refFilter = bright === 1 ? undefined : `lutyuv=y='clip(16+(val-16)*${bright},16,235)'`;
+    // The same mosaics too (settings.json render.mosaic), so only the subtitles differ.
+    const refFilter = [bright === 1 ? null : `lutyuv=y='clip(16+(val-16)*${bright},16,235)'`, mosaicFilter(loadSettings(paths).render.mosaic)].filter(Boolean).join(",") || undefined;
     // Frames: the final frame should match cut.mp4 at the same time better than ±6 frames (upper part, above the subtitles).
     const top = (f: Float64Array) => f.subarray(0, 64 * 22);
     const madTop = (x: Float64Array, y: Float64Array) => {

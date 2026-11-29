@@ -136,8 +136,27 @@ export const DEFAULT_SETTINGS = {
     bgmBelowVoiceDb: 20,
     /** Every subtitle is shown this many seconds later (start and end alike; negative = earlier). */
     subtitleDelaySeconds: 0,
+    /**
+     * Fixed-area mosaics (2026-11-29, v1127: the speaker's face). Pixels of cut.mp4 (upright); each
+     * area is scaled down to blocks of `block` px and back up, for the whole video. Drawn after the
+     * brightness and before the subtitle band / subtitles.
+     */
+    mosaic: [] as { x: number; y: number; w: number; h: number; block: number }[],
   },
 };
+
+/** ffmpeg filter for the fixed-area mosaics (one input → one output; null = none). */
+export function mosaicFilter(areas: Settings["render"]["mosaic"]): string | null {
+  if (!areas?.length) return null;
+  const parts: string[] = [];
+  areas.forEach((a, i) => {
+    if (![a.x, a.y, a.w, a.h, a.block].every((v) => Number.isFinite(v) && v >= 0) || a.w < 2 || a.h < 2 || a.block < 2) throw new Error(`settings.json の render.mosaic[${i}] が正しくありません（x, y, w, h, block は数。w・h・block は 2 以上）。`);
+    const w = Math.round(a.w / 2) * 2, h = Math.round(a.h / 2) * 2;
+    const sw = Math.max(1, Math.round(w / a.block)), sh = Math.max(1, Math.round(h / a.block));
+    parts.push(`split[mz${i}a][mz${i}b];[mz${i}b]crop=${w}:${h}:${Math.round(a.x)}:${Math.round(a.y)},scale=${sw}:${sh}:flags=area,scale=${w}:${h}:flags=neighbor[mz${i}c];[mz${i}a][mz${i}c]overlay=${Math.round(a.x)}:${Math.round(a.y)}`);
+  });
+  return parts.join(",");
+}
 
 export type Settings = typeof DEFAULT_SETTINGS;
 
