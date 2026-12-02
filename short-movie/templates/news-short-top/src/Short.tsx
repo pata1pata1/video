@@ -1,7 +1,7 @@
 import { loadFont } from "@remotion/google-fonts/NotoSansJP";
 import { useMemo } from "react";
 import { AbsoluteFill, Easing, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { CAPTION_CENTER, CAPTION_MAX_FONT, CAPTION_MAX_WIDTH, HEIGHT, MAX_ZOOM, PANEL, VIDEO_BAND_BOX, VIDEO_PANEL, WIDTH } from "./layout";
+import { CAPTION_CENTER, CAPTION_MAX_FONT, CAPTION_MAX_WIDTH, FULL_FRAME, HEIGHT, MAX_ZOOM, PANEL, TOP_SHADE, VIDEO_BAND_BOX, VIDEO_PANEL, WIDTH } from "./layout";
 
 const { fontFamily } = loadFont("normal", { weights: ["900"] });
 
@@ -22,6 +22,8 @@ type Motion = { zoom: [number, number]; panX: [number, number] };
 type Clip = { from?: number; to?: number; still?: string; x?: number; zoom?: [number, number]; origin?: [number, number] };
 type Video = { src: string; width: number; height: number };
 type Options = {
+  /** "full": pictures and footage fill the screen, captions sit on the picture (no band / panel border). Default: the framed look. */
+  frame?: "panel" | "full";
   panel?: typeof PANEL;
   motion?: Record<string, Motion>;
   captionColor?: string;
@@ -63,7 +65,7 @@ const ORIGIN_Y = 85; // % of the panel: keeps the footer near its place
 // zooms / pans (clipped to the panel), so the image's headlines and footer never leave it.
 const ShotView: React.FC<{ shot: Shot; index: number; options: Options }> = ({ shot, index, options }) => {
   const frame = useCurrentFrame();
-  const panel = options.panel ?? PANEL;
+  const panel = options.frame === "full" ? FULL_FRAME : (options.panel ?? PANEL);
   const len = shot.to - shot.from;
   const m = options.motion?.[shot.image] ?? DEFAULT_MOTIONS[index % DEFAULT_MOTIONS.length];
   const p = interpolate(frame, [0, len + FADE], [0, 1], { extrapolateRight: "clamp" });
@@ -134,9 +136,9 @@ const ClipView: React.FC<{ shot: Shot; index: number; options: Options }> = ({ s
 // Stock footage / photo card (`sm.mjs footage`): the caption band and the panel border are drawn here (as in video
 // panel mode) and the footage covers the panel, moving with a slow zoom. A clip shorter than the shot is slowed down
 // (to 0.5x at most); script.json footage.<key>.start (s) skips the clip's start.
-const FootageView: React.FC<{ shot: Shot; index: number; footage: Footage; start: number }> = ({ shot, index, footage, start }) => {
+const FootageView: React.FC<{ shot: Shot; index: number; footage: Footage; start: number; full?: boolean }> = ({ shot, index, footage, start, full }) => {
   const frame = useCurrentFrame();
-  const p = VIDEO_PANEL;
+  const p = full ? FULL_FRAME : VIDEO_PANEL;
   const len = shot.to - shot.from + FADE;
   const zoom = index % 2 ? [MAX_ZOOM, 1.0] : [1.0, MAX_ZOOM];
   const scale = interpolate(frame, [0, len], zoom, { extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
@@ -146,7 +148,7 @@ const FootageView: React.FC<{ shot: Shot; index: number; footage: Footage; start
   const style = { position: "absolute" as const, width: p.width, height: p.height, objectFit: "cover" as const, transform: `scale(${scale})` };
   return (
     <AbsoluteFill style={{ opacity, backgroundColor: "#050a18" }}>
-      <div style={{ position: "absolute", ...VIDEO_BAND_BOX, borderRadius: 18, border: "2px solid rgba(90,150,255,0.45)", background: "linear-gradient(180deg,#0b1630,#081022)" }} />
+      {full ? null : <div style={{ position: "absolute", ...VIDEO_BAND_BOX, borderRadius: 18, border: "2px solid rgba(90,150,255,0.45)", background: "linear-gradient(180deg,#0b1630,#081022)" }} />}
       <div style={{ position: "absolute", ...p, overflow: "hidden", backgroundColor: "#000" }}>
         {footage.kind === "video" ? (
           <OffthreadVideo src={staticFile(footage.src)} muted trimBefore={f(start)} playbackRate={playbackRate} style={style} />
@@ -154,7 +156,7 @@ const FootageView: React.FC<{ shot: Shot; index: number; footage: Footage; start
           <Img src={staticFile(footage.src)} style={style} />
         )}
       </div>
-      <div style={{ position: "absolute", left: p.left - 3, top: p.top - 3, width: p.width, height: p.height, border: "3px solid rgba(90,150,255,0.55)", borderRadius: 6 }} />
+      {full ? null : <div style={{ position: "absolute", left: p.left - 3, top: p.top - 3, width: p.width, height: p.height, border: "3px solid rgba(90,150,255,0.55)", borderRadius: 6 }} />}
     </AbsoluteFill>
   );
 };
@@ -225,7 +227,7 @@ export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
       {shots.map((s, i) => (
         <Sequence key={`${s.image}-${i}`} from={s.from} durationInFrames={s.to - s.from + (i < shots.length - 1 ? FADE : 0)}>
           {footage?.[s.image] ? (
-            <FootageView shot={s} index={i} footage={footage[s.image]} start={footageStart(script, s.image)} />
+            <FootageView shot={s} index={i} footage={footage[s.image]} start={footageStart(script, s.image)} full={options.frame === "full"} />
           ) : options.clips ? (
             <ClipView shot={s} index={i} options={options} />
           ) : (
@@ -234,6 +236,9 @@ export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
         </Sequence>
       ))}
       {options.clips ? <VideoFrame options={options} /> : null}
+      {options.frame === "full" ? (
+        <div style={{ position: "absolute", left: 0, top: 0, width: WIDTH, height: TOP_SHADE.height, background: `linear-gradient(180deg,rgba(0,0,0,${TOP_SHADE.from}),rgba(0,0,0,0))` }} />
+      ) : null}
       {cards.map((c, i) => (
         <Sequence key={i} from={f(c.start)} durationInFrames={(i < cards.length - 1 ? f(c.end) : totalFrames) - f(c.start)}>
           <Telop text={c.text} color={color} />

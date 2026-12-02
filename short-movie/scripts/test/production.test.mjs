@@ -224,6 +224,12 @@ test("画像の安全方針：登録のない画像・禁止の種類・事件�
   assert.ok(checkVisuals(s, { images: [{ file, category: "knife-closeup" }] }, r).some((x) => x.includes("刃物")));
   assert.ok(checkVisuals(s, { images: [{ file, category: "stock-photo" }] }, r).some((x) => x.includes("使える種類ではない")));
   assert.ok(checkVisuals(s, { images: [{ file, category: "map-overview", showsIncidentLocation: true }] }, r).some((x) => x.includes("地点を示さない")));
+  // 公人の肖像（2026-12-02）：役職・出典・利用条件がそろえば事件でも使える。SNS の写真・容疑者の写真の種類は止める
+  const portrait = { file, category: "official-portrait", personRole: "前市長", source: "https://example.jp/news/1", license: "press-user-responsibility" };
+  assert.ok(!checkVisuals(s, { images: [portrait] }, r).some((x) => x.includes(file)));
+  assert.ok(checkVisuals(s, { images: [{ ...portrait, source: "" }] }, r).some((x) => x.includes("source")));
+  assert.ok(checkVisuals(s, { images: [{ ...portrait, source: "https://x.com/a/status/1" }] }, r).some((x) => x.includes("SNS")));
+  assert.ok(checkVisuals(s, { images: [{ file, category: "real-suspect-photo" }] }, r).some((x) => x.includes("容疑者")));
 });
 
 test("content-ops へ返す結果 JSON（productionId・パス・尺・検証・状態）", { skip }, async () => {

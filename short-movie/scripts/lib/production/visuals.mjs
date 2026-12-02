@@ -16,6 +16,16 @@ export const SAFE_CATEGORIES = {
   "chapter-title": "章タイトル",
 };
 
+/**
+ * 公人の肖像（2026-12-02、ユーザー承認 content-ops proposals/news-mt-20261202-shorts-fullscreen-and-official-photos.md）。
+ * 事件の題材でも、職務上の公人（首長・議員・閣僚・幹部公務員・上場企業の役員・著名人）で報道が実名で伝えている人なら使える。
+ * 出どころは公式の写真・利用条件のはっきりした写真・報道機関の写真（ユーザーが権利の責任を引き受けた）。SNS から拾った写真は使わない。
+ * 一般人・未成年・被害者は今までどおり使わない（real-suspect-photo などの禁止は変えない）。
+ * visuals.json に personRole（役職）・source（出典 URL）・license（利用条件、報道写真は "press-user-responsibility"）を書く。
+ */
+export const PORTRAIT_CATEGORY = "official-portrait";
+const PORTRAIT_FIELDS = ["personRole", "source", "license"];
+
 /** 使ってはいけない画像の種類（登録しても止める）。 */
 export const PROHIBITED_CATEGORIES = {
   "victim-like-person": "被害者を想起させる女性の人物写真",
@@ -74,7 +84,10 @@ export function checkVisuals(script, visuals, r) {
         continue;
       }
       if (v.category in PROHIBITED_CATEGORIES) issues.push(`${c.image}：使ってはいけない種類（${PROHIBITED_CATEGORIES[/** @type {keyof typeof PROHIBITED_CATEGORIES} */ (v.category)]}）`);
-      else if (crime && !(v.category in SAFE_CATEGORIES)) issues.push(`${c.image}：事件のニュースで使える種類ではない（${v.category}）`);
+      else if (v.category === PORTRAIT_CATEGORY) {
+        for (const k of PORTRAIT_FIELDS) if (!String(v[k] ?? "").trim()) issues.push(`${c.image}：公人の肖像には ${k} を書く（役職・出典 URL・利用条件）`);
+        if (/\b(?:twitter|x|instagram|facebook|tiktok)\.com\//i.test(String(v.source ?? ""))) issues.push(`${c.image}：SNS から拾った写真は使わない（${v.source}）`);
+      } else if (crime && !(v.category in SAFE_CATEGORIES)) issues.push(`${c.image}：事件のニュースで使える種類ではない（${v.category}）`);
       if (v.category === "map-overview" && v.showsIncidentLocation !== false) issues.push(`${c.image}：地図は事件現場の地点を示さない（showsIncidentLocation: false）`);
     }
   }

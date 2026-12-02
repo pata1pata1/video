@@ -29,3 +29,11 @@ export const MAX_ZOOM = 1.04;
  */
 export const VIDEO_BAND_BOX = { left: 44, top: 45, width: 992, height: 250 };
 export const VIDEO_PANEL = { left: 107, top: 330, width: 866, height: 1545 };
+
+/**
+ * 全画面型（script.json "frame": "full"、2026-12-02 ユーザー承認）：写真・映像を画面いっぱいに出し、字幕は画の上に直接重ねる。
+ * 字幕帯・パネルの枠は描かない。字幕が読めるよう画面の上だけを暗くする（TOP_SHADE）。画像のカードは写真を全面に置いた
+ * 1080x1920 で作り、見出しは中ほど〜下1/3（y 700〜1600）。1650px より下は YouTube のタイトルが重なるので何も置かない。
+ */
+export const FULL_FRAME = { left: 0, top: 0, width: WIDTH, height: HEIGHT };
+export const TOP_SHADE = { height: 440, from: 0.6 };
