@@ -1,7 +1,7 @@
 import { loadFont } from "@remotion/google-fonts/NotoSansJP";
 import { useMemo } from "react";
 import { AbsoluteFill, Easing, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { CAPTION_CENTER, CAPTION_MAX_FONT, CAPTION_MAX_WIDTH, FULL_FRAME, HEIGHT, MAX_ZOOM, PANEL, TOP_SHADE, VIDEO_BAND_BOX, VIDEO_PANEL, WIDTH } from "./layout";
+import { CAPTION_CENTER, CAPTION_CENTER_MID, CAPTION_MAX_FONT, CAPTION_MAX_WIDTH, CAPTION_MID_MAX_FONT, CAPTION_MID_MAX_WIDTH, FULL_FRAME, MID_SHADE, HEIGHT, MAX_ZOOM, PANEL, TOP_SHADE, VIDEO_BAND_BOX, VIDEO_PANEL, WIDTH } from "./layout";
 
 const { fontFamily } = loadFont("normal", { weights: ["900"] });
 
@@ -27,6 +27,8 @@ type Options = {
   panel?: typeof PANEL;
   motion?: Record<string, Motion>;
   captionColor?: string;
+  /** "center": big captions in the middle of the screen (sets 01 and 02, 2026-12-03). Default: the top band. */
+  caption?: "top" | "center";
   video?: Video;
   clips?: Record<string, Clip>;
   footer?: string;
@@ -180,8 +182,9 @@ const VideoFrame: React.FC<{ options: Options }> = ({ options }) => {
 // Always at the same place (CAPTION_CENTER), at most 2 lines, never moved per image.
 // rough text width in em: half-width characters are narrower
 const ems = (line: string) => [...line].reduce((w, ch) => w + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
-const Telop: React.FC<{ text: string; color: string }> = ({ text, color }) => {
-  const fontSize = Math.min(CAPTION_MAX_FONT, Math.floor(CAPTION_MAX_WIDTH / Math.max(...text.split("\n").map(ems))));
+const Telop: React.FC<{ text: string; color: string; mid?: boolean }> = ({ text, color, mid }) => {
+  const center = mid ? CAPTION_CENTER_MID : CAPTION_CENTER;
+  const fontSize = Math.min(mid ? CAPTION_MID_MAX_FONT : CAPTION_MAX_FONT, Math.floor((mid ? CAPTION_MID_MAX_WIDTH : CAPTION_MAX_WIDTH) / Math.max(...text.split("\n").map(ems))));
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame, fps, config: { damping: 14, stiffness: 260, mass: 0.6 } });
@@ -193,8 +196,8 @@ const Telop: React.FC<{ text: string; color: string }> = ({ text, color }) => {
       <div
         style={{
           position: "absolute",
-          left: CAPTION_CENTER.x - boxWidth / 2,
-          top: CAPTION_CENTER.y,
+          left: center.x - boxWidth / 2,
+          top: center.y,
           transform: `translateY(-50%) scale(${scale})`,
           opacity,
           width: boxWidth,
@@ -222,6 +225,7 @@ export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
   const totalFrames = totalFramesOf(timeline);
   const shots = useMemo(() => shotsOf(cards, totalFrames), [cards, totalFrames]);
   const color = options.captionColor ?? "#c8102e";
+  const mid = options.caption === "center";
   return (
     <AbsoluteFill style={{ backgroundColor: "#050a18" }}>
       {shots.map((s, i) => (
@@ -236,12 +240,14 @@ export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
         </Sequence>
       ))}
       {options.clips ? <VideoFrame options={options} /> : null}
-      {options.frame === "full" ? (
+      {mid ? (
+        <div style={{ position: "absolute", left: 0, top: MID_SHADE.top, width: WIDTH, height: MID_SHADE.height, background: `linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,${MID_SHADE.from}) 30%,rgba(0,0,0,${MID_SHADE.from}) 70%,rgba(0,0,0,0))` }} />
+      ) : options.frame === "full" ? (
         <div style={{ position: "absolute", left: 0, top: 0, width: WIDTH, height: TOP_SHADE.height, background: `linear-gradient(180deg,rgba(0,0,0,${TOP_SHADE.from}),rgba(0,0,0,0))` }} />
       ) : null}
       {cards.map((c, i) => (
         <Sequence key={i} from={f(c.start)} durationInFrames={(i < cards.length - 1 ? f(c.end) : totalFrames) - f(c.start)}>
-          <Telop text={c.text} color={color} />
+          <Telop text={c.text} color={color} mid={mid} />
         </Sequence>
       ))}
     </AbsoluteFill>
