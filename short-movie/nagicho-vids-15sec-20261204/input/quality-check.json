@@ -1,0 +1,1242 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-04T09:21:02.778Z",
+      "rulesVersion": "quality-v2",
+      "gate": "fail",
+      "overallQuality": 72,
+      "scores": {
+        "hookQuality": 70,
+        "visualPacing": 97,
+        "visualVariety": 100,
+        "onScreenTextLoad": 95,
+        "subtitleReadability": 100,
+        "narrationPacing": 91,
+        "audioQuality": 100,
+        "informationDensity": 100,
+        "visualStrength": 43,
+        "retentionRisk": 100
+      },
+      "blocking": [
+        "visualStrength 43 < 50（重要項目）"
+      ],
+      "metrics": {
+        "hookQuality": {
+          "score": 70,
+          "findings": [
+            "最初の画面が 4.0 秒間変わらない（3秒以内に画を変える）",
+            "冒頭に続きを見たくなる仕掛け（問い・意外性）がない"
+          ],
+          "fixes": [
+            "冒頭3秒の中で画面を1回以上変える（数字・キーワードのカット）",
+            "冒頭に問いか意外な一点を入れる（報道にある事実の範囲で）"
+          ]
+        },
+        "visualPacing": {
+          "score": 97,
+          "findings": [
+            "画面の切り替えが平均 4.4 秒に1回（目安 4 秒以内）",
+            "同じ画面が最長 6.0 秒続く（edit.mp4。目安 6 秒以内）"
+          ],
+          "fixes": [
+            "1文ごと（2〜4秒）に画を変える。同じ画像を続けるならズーム先・切り抜きを変えて別カットにする"
+          ]
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 95,
+          "findings": [
+            "c3.jpg：ナレーションの文をそのまま画面に出している（「15秒のAI動画」）"
+          ],
+          "fixes": [
+            "画面は短いキーワード・数字・見出しだけ（例：ナレーション「警視庁は39歳の男を逮捕しました」→ 画面「39歳の男を逮捕」）。説明・出典・注記はナレーションか概要欄へ"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 91,
+          "findings": [
+            "ナレーションが遅い（5.9 字/秒。目安 6.5〜8.5）"
+          ],
+          "fixes": [
+            "尺を40〜55秒に絞る（事実を厳選）。出典の明示は必要な文だけにまとめ、言い回しを短くする（例：「捜査関係者によると」）。声の速さは 1.2〜1.3 を試す"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 43,
+          "findings": [
+            "Shorts のフィードで止まって見たくなる画がない（Claude の目視）",
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "冒頭の画が実物ではない",
+            "似た平らな画面が 0〜3 秒に続く（フレームの測定）",
+            "映像の強さで overallQuality を 72 点までに抑えた（重み付きの平均 84）"
+          ],
+          "fixes": [
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す",
+            "冒頭1〜3秒には一番強い画（実物・公式素材）を置く"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.55,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 1,
+              "measured": 19,
+              "maxDiff": 0.075
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 0,
+                "to": 3,
+                "frames": 4
+              },
+              {
+                "from": 28,
+                "to": 30.5,
+                "frames": 2
+              },
+              {
+                "from": 40.5,
+                "to": 43.53,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.161,
+                "colors": 228,
+                "flat": 0.591,
+                "contrast": 0.305,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 1,
+                "edge": 0.162,
+                "colors": 236,
+                "flat": 0.588,
+                "contrast": 0.306,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 2,
+                "edge": 0.164,
+                "colors": 235,
+                "flat": 0.588,
+                "contrast": 0.308,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 3,
+                "edge": 0.163,
+                "colors": 226,
+                "flat": 0.592,
+                "contrast": 0.309,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 5,
+                "edge": 0.264,
+                "colors": 300,
+                "flat": 0.406,
+                "contrast": 0.317,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 8,
+                "edge": 0.244,
+                "colors": 306,
+                "flat": 0.43,
+                "contrast": 0.306,
+                "photoLike": true,
+                "motion": 0.004
+              },
+              {
+                "t": 10.5,
+                "edge": 0.225,
+                "colors": 284,
+                "flat": 0.507,
+                "contrast": 0.311,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 13,
+                "edge": 0.228,
+                "colors": 295,
+                "flat": 0.509,
+                "contrast": 0.315,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 15.5,
+                "edge": 0.292,
+                "colors": 276,
+                "flat": 0.418,
+                "contrast": 0.401,
+                "photoLike": true,
+                "motion": 0.013
+              },
+              {
+                "t": 18,
+                "edge": 0.27,
+                "colors": 218,
+                "flat": 0.37,
+                "contrast": 0.464,
+                "photoLike": true,
+                "motion": 0.027
+              },
+              {
+                "t": 20.5,
+                "edge": 0.256,
+                "colors": 212,
+                "flat": 0.347,
+                "contrast": 0.473,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 23,
+                "edge": 0.243,
+                "colors": 282,
+                "flat": 0.537,
+                "contrast": 0.525,
+                "photoLike": true,
+                "motion": 0.075
+              },
+              {
+                "t": 25.5,
+                "edge": 0.214,
+                "colors": 277,
+                "flat": 0.602,
+                "contrast": 0.488,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 28,
+                "edge": 0.23,
+                "colors": 275,
+                "flat": 0.66,
+                "contrast": 0.374,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 30.5,
+                "edge": 0.231,
+                "colors": 274,
+                "flat": 0.657,
+                "contrast": 0.376,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 33,
+                "edge": 0.236,
+                "colors": 138,
+                "flat": 0.417,
+                "contrast": 0.429,
+                "photoLike": true,
+                "motion": 0.046
+              },
+              {
+                "t": 35.5,
+                "edge": 0.235,
+                "colors": 128,
+                "flat": 0.39,
+                "contrast": 0.407,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 38,
+                "edge": 0.24,
+                "colors": 202,
+                "flat": 0.455,
+                "contrast": 0.402,
+                "photoLike": true,
+                "motion": 0.004
+              },
+              {
+                "t": 40.5,
+                "edge": 0.222,
+                "colors": 329,
+                "flat": 0.604,
+                "contrast": 0.478,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 43.53,
+                "edge": 0.217,
+                "colors": 312,
+                "flat": 0.616,
+                "contrast": 0.471,
+                "photoLike": false,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "20秒前後：撮影現場のモニターに映る話す人物（『話す人物も自然に』と合う）",
+            "weakestFrame": "0〜3秒：暗くぼけた動画編集の画面。『AI動画が無料』の文字は大きいが、画そのものに止まる理由が弱い",
+            "strengths": [
+              "番号つき3項目（15秒・月3本無料・透かし）が大きな文字で音なしでも分かる",
+              "動画編集・スマホ撮影・撮影現場と、題材に合う実写の映像",
+              "日本で使える時期は分からないと正直に伝えている"
+            ],
+            "weaknesses": [
+              "冒頭の画が暗くぼけていて弱い",
+              "実際の Vids の画面は使っていない（イメージ映像）",
+              "同じ映像の1コマのカードが続く場面がある"
+            ],
+            "visualImpactAssessment": "無料で AI 動画という自分ごとの約束は強いが、冒頭の画の力は弱め"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "使っていないので使ったようには言っていない",
+        "映像はすべて Pexels のイメージで、画面にイメージと表示している"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.55,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 1,
+          "measured": 19,
+          "maxDiff": 0.075
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 0,
+            "to": 3,
+            "frames": 4
+          },
+          {
+            "from": 28,
+            "to": 30.5,
+            "frames": 2
+          },
+          {
+            "from": 40.5,
+            "to": 43.53,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.161,
+            "colors": 228,
+            "flat": 0.591,
+            "contrast": 0.305,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 1,
+            "edge": 0.162,
+            "colors": 236,
+            "flat": 0.588,
+            "contrast": 0.306,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 2,
+            "edge": 0.164,
+            "colors": 235,
+            "flat": 0.588,
+            "contrast": 0.308,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 3,
+            "edge": 0.163,
+            "colors": 226,
+            "flat": 0.592,
+            "contrast": 0.309,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 5,
+            "edge": 0.264,
+            "colors": 300,
+            "flat": 0.406,
+            "contrast": 0.317,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 8,
+            "edge": 0.244,
+            "colors": 306,
+            "flat": 0.43,
+            "contrast": 0.306,
+            "photoLike": true,
+            "motion": 0.004
+          },
+          {
+            "t": 10.5,
+            "edge": 0.225,
+            "colors": 284,
+            "flat": 0.507,
+            "contrast": 0.311,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 13,
+            "edge": 0.228,
+            "colors": 295,
+            "flat": 0.509,
+            "contrast": 0.315,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 15.5,
+            "edge": 0.292,
+            "colors": 276,
+            "flat": 0.418,
+            "contrast": 0.401,
+            "photoLike": true,
+            "motion": 0.013
+          },
+          {
+            "t": 18,
+            "edge": 0.27,
+            "colors": 218,
+            "flat": 0.37,
+            "contrast": 0.464,
+            "photoLike": true,
+            "motion": 0.027
+          },
+          {
+            "t": 20.5,
+            "edge": 0.256,
+            "colors": 212,
+            "flat": 0.347,
+            "contrast": 0.473,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 23,
+            "edge": 0.243,
+            "colors": 282,
+            "flat": 0.537,
+            "contrast": 0.525,
+            "photoLike": true,
+            "motion": 0.075
+          },
+          {
+            "t": 25.5,
+            "edge": 0.214,
+            "colors": 277,
+            "flat": 0.602,
+            "contrast": 0.488,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 28,
+            "edge": 0.23,
+            "colors": 275,
+            "flat": 0.66,
+            "contrast": 0.374,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 30.5,
+            "edge": 0.231,
+            "colors": 274,
+            "flat": 0.657,
+            "contrast": 0.376,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 33,
+            "edge": 0.236,
+            "colors": 138,
+            "flat": 0.417,
+            "contrast": 0.429,
+            "photoLike": true,
+            "motion": 0.046
+          },
+          {
+            "t": 35.5,
+            "edge": 0.235,
+            "colors": 128,
+            "flat": 0.39,
+            "contrast": 0.407,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 38,
+            "edge": 0.24,
+            "colors": 202,
+            "flat": 0.455,
+            "contrast": 0.402,
+            "photoLike": true,
+            "motion": 0.004
+          },
+          {
+            "t": 40.5,
+            "edge": 0.222,
+            "colors": 329,
+            "flat": 0.604,
+            "contrast": 0.478,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 43.53,
+            "edge": 0.217,
+            "colors": 312,
+            "flat": 0.616,
+            "contrast": 0.471,
+            "photoLike": false,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "20秒前後：撮影現場のモニターに映る話す人物（『話す人物も自然に』と合う）",
+        "weakestFrame": "0〜3秒：暗くぼけた動画編集の画面。『AI動画が無料』の文字は大きいが、画そのものに止まる理由が弱い",
+        "strengths": [
+          "番号つき3項目（15秒・月3本無料・透かし）が大きな文字で音なしでも分かる",
+          "動画編集・スマホ撮影・撮影現場と、題材に合う実写の映像",
+          "日本で使える時期は分からないと正直に伝えている"
+        ],
+        "weaknesses": [
+          "冒頭の画が暗くぼけていて弱い",
+          "実際の Vids の画面は使っていない（イメージ映像）",
+          "同じ映像の1コマのカードが続く場面がある"
+        ],
+        "visualImpactAssessment": "無料で AI 動画という自分ごとの約束は強いが、冒頭の画の力は弱め"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2",
+        "duration": {
+          "ideal": [
+            30,
+            55
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            6.5,
+            8.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-04T09:27:23.939Z",
+      "rulesVersion": "quality-v2",
+      "gate": "pass",
+      "overallQuality": 81,
+      "scores": {
+        "hookQuality": 80,
+        "visualPacing": 100,
+        "visualVariety": 100,
+        "onScreenTextLoad": 95,
+        "subtitleReadability": 88,
+        "narrationPacing": 97,
+        "audioQuality": 100,
+        "informationDensity": 100,
+        "visualStrength": 62,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 80,
+          "findings": [
+            "最初の画面が 4.2 秒間変わらない（3秒以内に画を変える）"
+          ],
+          "fixes": [
+            "冒頭3秒の中で画面を1回以上変える（数字・キーワードのカット）"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 95,
+          "findings": [
+            "c3.jpg：ナレーションの文をそのまま画面に出している（「15秒のAI動画」）"
+          ],
+          "fixes": [
+            "画面は短いキーワード・数字・見出しだけ（例：ナレーション「警視庁は39歳の男を逮捕しました」→ 画面「39歳の男を逮捕」）。説明・出典・注記はナレーションか概要欄へ"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 88,
+          "findings": [
+            "4 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 97,
+          "findings": [
+            "ナレーションが遅い（6.3 字/秒。目安 6.5〜8.5）"
+          ],
+          "fixes": [
+            "尺を40〜55秒に絞る（事実を厳選）。出典の明示は必要な文だけにまとめ、言い回しを短くする（例：「捜査関係者によると」）。声の速さは 1.2〜1.3 を試す"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 62,
+          "findings": [
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "映像の強さで overallQuality を 81 点までに抑えた（重み付きの平均 89）"
+          ],
+          "fixes": [
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.7,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 0,
+              "measured": 20,
+              "maxDiff": 0.065
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 25.5,
+                "to": 28,
+                "frames": 2
+              },
+              {
+                "from": 40.5,
+                "to": 41.53,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.353,
+                "colors": 419,
+                "flat": 0.445,
+                "contrast": 0.503,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 1,
+                "edge": 0.352,
+                "colors": 403,
+                "flat": 0.462,
+                "contrast": 0.503,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 2,
+                "edge": 0.362,
+                "colors": 426,
+                "flat": 0.455,
+                "contrast": 0.504,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 3,
+                "edge": 0.349,
+                "colors": 428,
+                "flat": 0.455,
+                "contrast": 0.504,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 5,
+                "edge": 0.263,
+                "colors": 282,
+                "flat": 0.405,
+                "contrast": 0.312,
+                "photoLike": true,
+                "motion": 0.021
+              },
+              {
+                "t": 8,
+                "edge": 0.171,
+                "colors": 186,
+                "flat": 0.637,
+                "contrast": 0.389,
+                "photoLike": false,
+                "motion": 0.021
+              },
+              {
+                "t": 10.5,
+                "edge": 0.23,
+                "colors": 298,
+                "flat": 0.503,
+                "contrast": 0.316,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 13,
+                "edge": 0.227,
+                "colors": 288,
+                "flat": 0.508,
+                "contrast": 0.312,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 15.5,
+                "edge": 0.293,
+                "colors": 287,
+                "flat": 0.421,
+                "contrast": 0.399,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.267,
+                "colors": 214,
+                "flat": 0.363,
+                "contrast": 0.468,
+                "photoLike": true,
+                "motion": 0.019
+              },
+              {
+                "t": 20.5,
+                "edge": 0.238,
+                "colors": 236,
+                "flat": 0.4,
+                "contrast": 0.333,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 23,
+                "edge": 0.216,
+                "colors": 270,
+                "flat": 0.604,
+                "contrast": 0.495,
+                "photoLike": false,
+                "motion": 0.065
+              },
+              {
+                "t": 25.5,
+                "edge": 0.231,
+                "colors": 270,
+                "flat": 0.656,
+                "contrast": 0.376,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 28,
+                "edge": 0.232,
+                "colors": 277,
+                "flat": 0.661,
+                "contrast": 0.374,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 30.5,
+                "edge": 0.234,
+                "colors": 141,
+                "flat": 0.442,
+                "contrast": 0.446,
+                "photoLike": true,
+                "motion": 0.026
+              },
+              {
+                "t": 33,
+                "edge": 0.226,
+                "colors": 134,
+                "flat": 0.414,
+                "contrast": 0.445,
+                "photoLike": true,
+                "motion": 0.023
+              },
+              {
+                "t": 35.5,
+                "edge": 0.291,
+                "colors": 228,
+                "flat": 0.507,
+                "contrast": 0.361,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 38,
+                "edge": 0.291,
+                "colors": 235,
+                "flat": 0.5,
+                "contrast": 0.371,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 40.5,
+                "edge": 0.221,
+                "colors": 332,
+                "flat": 0.613,
+                "contrast": 0.475,
+                "photoLike": false,
+                "motion": 0.007
+              },
+              {
+                "t": 41.53,
+                "edge": 0.223,
+                "colors": 328,
+                "flat": 0.603,
+                "contrast": 0.477,
+                "photoLike": false,
+                "motion": 0
+              }
+            ],
+            "strongestFrame": "0秒：Google 本社の看板の実写に『無料で作れる？』の問い",
+            "weakestFrame": "20〜23秒：3番のカードが同じ1コマのまま続く",
+            "strengths": [
+              "冒頭が題材の主役（Google）の実物の看板で、問いの形",
+              "番号つき3項目（15秒・月3本無料・透かし）が大きな文字で音なしでも分かる",
+              "Google の拠点の実写・撮影現場のモニターの映像など、題材に合う画",
+              "日本で使える時期は分からないと正直に伝えている"
+            ],
+            "weaknesses": [
+              "Vids の実際の画面は使っていない（イメージ映像）",
+              "番号カードは映像の1コマで動きがない"
+            ],
+            "visualImpactAssessment": "Google の実物の看板と『無料で作れる？』で、AI に興味がある会社員が止まる理由がある"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "使っていないので使ったようには言っていない",
+        "映像はすべて Pexels のイメージで、画面にイメージと表示している"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.7,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 0,
+          "measured": 20,
+          "maxDiff": 0.065
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 25.5,
+            "to": 28,
+            "frames": 2
+          },
+          {
+            "from": 40.5,
+            "to": 41.53,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.353,
+            "colors": 419,
+            "flat": 0.445,
+            "contrast": 0.503,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 1,
+            "edge": 0.352,
+            "colors": 403,
+            "flat": 0.462,
+            "contrast": 0.503,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 2,
+            "edge": 0.362,
+            "colors": 426,
+            "flat": 0.455,
+            "contrast": 0.504,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 3,
+            "edge": 0.349,
+            "colors": 428,
+            "flat": 0.455,
+            "contrast": 0.504,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 5,
+            "edge": 0.263,
+            "colors": 282,
+            "flat": 0.405,
+            "contrast": 0.312,
+            "photoLike": true,
+            "motion": 0.021
+          },
+          {
+            "t": 8,
+            "edge": 0.171,
+            "colors": 186,
+            "flat": 0.637,
+            "contrast": 0.389,
+            "photoLike": false,
+            "motion": 0.021
+          },
+          {
+            "t": 10.5,
+            "edge": 0.23,
+            "colors": 298,
+            "flat": 0.503,
+            "contrast": 0.316,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 13,
+            "edge": 0.227,
+            "colors": 288,
+            "flat": 0.508,
+            "contrast": 0.312,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 15.5,
+            "edge": 0.293,
+            "colors": 287,
+            "flat": 0.421,
+            "contrast": 0.399,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.267,
+            "colors": 214,
+            "flat": 0.363,
+            "contrast": 0.468,
+            "photoLike": true,
+            "motion": 0.019
+          },
+          {
+            "t": 20.5,
+            "edge": 0.238,
+            "colors": 236,
+            "flat": 0.4,
+            "contrast": 0.333,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 23,
+            "edge": 0.216,
+            "colors": 270,
+            "flat": 0.604,
+            "contrast": 0.495,
+            "photoLike": false,
+            "motion": 0.065
+          },
+          {
+            "t": 25.5,
+            "edge": 0.231,
+            "colors": 270,
+            "flat": 0.656,
+            "contrast": 0.376,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 28,
+            "edge": 0.232,
+            "colors": 277,
+            "flat": 0.661,
+            "contrast": 0.374,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 30.5,
+            "edge": 0.234,
+            "colors": 141,
+            "flat": 0.442,
+            "contrast": 0.446,
+            "photoLike": true,
+            "motion": 0.026
+          },
+          {
+            "t": 33,
+            "edge": 0.226,
+            "colors": 134,
+            "flat": 0.414,
+            "contrast": 0.445,
+            "photoLike": true,
+            "motion": 0.023
+          },
+          {
+            "t": 35.5,
+            "edge": 0.291,
+            "colors": 228,
+            "flat": 0.507,
+            "contrast": 0.361,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 38,
+            "edge": 0.291,
+            "colors": 235,
+            "flat": 0.5,
+            "contrast": 0.371,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 40.5,
+            "edge": 0.221,
+            "colors": 332,
+            "flat": 0.613,
+            "contrast": 0.475,
+            "photoLike": false,
+            "motion": 0.007
+          },
+          {
+            "t": 41.53,
+            "edge": 0.223,
+            "colors": 328,
+            "flat": 0.603,
+            "contrast": 0.477,
+            "photoLike": false,
+            "motion": 0
+          }
+        ],
+        "strongestFrame": "0秒：Google 本社の看板の実写に『無料で作れる？』の問い",
+        "weakestFrame": "20〜23秒：3番のカードが同じ1コマのまま続く",
+        "strengths": [
+          "冒頭が題材の主役（Google）の実物の看板で、問いの形",
+          "番号つき3項目（15秒・月3本無料・透かし）が大きな文字で音なしでも分かる",
+          "Google の拠点の実写・撮影現場のモニターの映像など、題材に合う画",
+          "日本で使える時期は分からないと正直に伝えている"
+        ],
+        "weaknesses": [
+          "Vids の実際の画面は使っていない（イメージ映像）",
+          "番号カードは映像の1コマで動きがない"
+        ],
+        "visualImpactAssessment": "Google の実物の看板と『無料で作れる？』で、AI に興味がある会社員が止まる理由がある"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2",
+        "duration": {
+          "ideal": [
+            30,
+            55
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            6.5,
+            8.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 81,
+    "scores": {
+      "hookQuality": 80,
+      "visualPacing": 100,
+      "visualVariety": 100,
+      "onScreenTextLoad": 95,
+      "subtitleReadability": 88,
+      "narrationPacing": 97,
+      "audioQuality": 100,
+      "informationDensity": 100,
+      "visualStrength": 62,
+      "retentionRisk": 100
+    },
+    "escalation": null
+  }
+}

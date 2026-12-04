@@ -1,0 +1,361 @@
+{
+  "id": "menkaku-warikan-20261204",
+  "pattern": "pattern-02",
+  "title": "初デートの割り勘、女性の79.4%が好感度ダウン｜男女817人の本音",
+  "titleTop": "初デートの会計",
+  "titleMain": "割り勘で好感度ダウン？",
+  "titleSub": "男女817人の調査",
+  "program": "メンズ覚醒クラブ",
+  "asOf": "2026年12月4日時点",
+  "voice": {
+    "speaker": 31,
+    "speakerName": "雪代 香乃",
+    "engine": "sbv2",
+    "model": "Kano-Yukishiro",
+    "length": 0.85,
+    "credit": ""
+  },
+  "bgm": {
+    "file": "bgm/menkaku-lounge-pad-01.wav",
+    "belowVoiceDb": 20
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "pronunciation": {
+    "79.4%": "ななじゅうきゅうてんよんパーセント",
+    "42.3%": "よんじゅうにてんさんパーセント",
+    "37.1%": "さんじゅうななてんいちパーセント",
+    "17.7%": "じゅうななてんななパーセント",
+    "52.9%": "ごじゅうにてんきゅうパーセント",
+    "30.3%": "さんじゅってんさんパーセント",
+    "8.1%": "はってんいちパーセント",
+    "56.7%": "ごじゅうろくてんななパーセント",
+    "59.8%": "ごじゅうきゅうてんはちパーセント",
+    "42.0%": "よんじゅうにてんゼロパーセント",
+    "66.7%": "ろくじゅうろくてんななパーセント",
+    "24.7ポイント": "にじゅうよんてんななポイント",
+    "69.3%": "ろくじゅうきゅうてんさんパーセント",
+    "83.2%": "はちじゅうさんてんにパーセント",
+    "90.0%": "きゅうじゅってんゼロパーセント",
+    "32.8%": "さんじゅうにてんはちパーセント",
+    "31.5%": "さんじゅういちてんごパーセント",
+    "19.6%": "じゅうきゅうてんろくパーセント",
+    "11.7%": "じゅういちてんななパーセント",
+    "40.0%": "よんじゅってんゼロパーセント",
+    "73.7%": "ななじゅうさんてんななパーセント",
+    "33.7ポイント": "さんじゅうさんてんななポイント",
+    "817人": "はっぴゃくじゅうななにん",
+    "20代": "にじゅうだい",
+    "40代": "よんじゅうだい",
+    "50代": "ごじゅうだい",
+    "60代以上": "ろくじゅうだいいじょう",
+    "初デート": "はつデート",
+    "奢る": "おごる",
+    "奢って": "おごって",
+    "奢りたくない": "おごりたくない",
+    "奢るべき": "おごるべき",
+    "内訳": "うちわけ",
+    "一つ目": "ひとつめ",
+    "二つ目": "ふたつめ",
+    "三つ目": "みっつめ",
+    "四つ目": "よっつめ",
+    "五つ目": "いつつめ"
+  },
+  "media": {
+    "night_city": {
+      "query": "tokyo night city lights street"
+    },
+    "restaurant_night": {
+      "query": "fine dining restaurant night candles"
+    },
+    "bill": {
+      "query": "restaurant bill payment card hand"
+    },
+    "couple_walk": {
+      "query": "couple walking city night from behind"
+    },
+    "wallet": {
+      "query": "man wallet leather close up"
+    },
+    "cafe": {
+      "query": "cafe window sunlight coffee cup"
+    },
+    "bar_counter": {
+      "query": "cocktail bar counter bartender"
+    },
+    "watch": {
+      "query": "man wristwatch suit close up"
+    },
+    "wine": {
+      "query": "wine glasses toast close up"
+    },
+    "card_794": {
+      "query": "（自作：数字）"
+    },
+    "card_ideal": {
+      "query": "（自作：数字）"
+    },
+    "card_gap": {
+      "query": "（自作：数字）"
+    },
+    "card_age": {
+      "query": "（自作：数字）"
+    },
+    "card_men": {
+      "query": "（自作：数字）"
+    },
+    "card_forty": {
+      "query": "（自作：数字）"
+    }
+  },
+  "roster": [],
+  "thumbnails": [],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "kind": "hook",
+          "factIds": [
+            "drop"
+          ],
+          "visual": {
+            "footage": "card_794",
+            "headline": {
+              "title": "割り勘で好感度ダウン 79.4%"
+            }
+          },
+          "text": "初デートで、割り勘を切り出す。それだけで、女性の79.4%が、好感度が下がると答えています。"
+        },
+        {
+          "id": "o2",
+          "kind": "fact",
+          "factIds": [
+            "survey"
+          ],
+          "visual": {
+            "footage": "night_city"
+          },
+          "text": "婚活サービスのオミカレが、会員の男女817人に聞いた調査です。婚活をしている人の調査なので、傾向として聞いてください。",
+          "notice": true
+        },
+        {
+          "id": "o3",
+          "kind": "fact",
+          "factIds": [
+            "drop"
+          ],
+          "visual": {
+            "footage": "restaurant_night"
+          },
+          "text": "内訳は、非常に下がるが42.3%、やや下がるが37.1%。気にしないと答えた女性は、17.7%でした。"
+        },
+        {
+          "id": "o4",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "couple_walk"
+          },
+          "text": "では、初デートの会計で、男女の本音はどうずれているのか。5つの数字で見ていきます。最後の数字が、一番意外です。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "理想の会計",
+      "lines": [
+        {
+          "id": "c1a",
+          "kind": "fact",
+          "factIds": [
+            "ideal"
+          ],
+          "visual": {
+            "footage": "card_ideal",
+            "headline": {
+              "title": "① 理想は男性が全額 52.9%"
+            }
+          },
+          "text": "一つ目。初デートの会計の理想です。男女合わせて、男性が全額が52.9%、男性が多めが30.3%。完全な割り勘は、8.1%だけでした。"
+        },
+        {
+          "id": "c1b",
+          "kind": "fact",
+          "factIds": [
+            "real"
+          ],
+          "visual": {
+            "footage": "bill"
+          },
+          "text": "実際の会計も、男性が全額が56.7%で、一番多い結果です。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "男女のずれ",
+      "lines": [
+        {
+          "id": "c2a",
+          "kind": "fact",
+          "factIds": [
+            "gap"
+          ],
+          "visual": {
+            "footage": "card_gap",
+            "headline": {
+              "title": "② 全額が理想 女性59.8% 男性42.0%"
+            }
+          },
+          "text": "二つ目。男性が全額払うのが理想と答えた人は、女性が59.8%、男性が42.0%。ここに、ずれがあります。"
+        },
+        {
+          "id": "c2b",
+          "kind": "fact",
+          "factIds": [
+            "gap"
+          ],
+          "visual": {
+            "footage": "wallet"
+          },
+          "text": "しかも、実際に全額払っている男性は66.7%。理想より、24.7ポイントも高いんです。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "年代で違う",
+      "lines": [
+        {
+          "id": "c3a",
+          "kind": "fact",
+          "factIds": [
+            "age"
+          ],
+          "visual": {
+            "footage": "card_age",
+            "headline": {
+              "title": "③ 好感度ダウン 20代69.3% 60代以上90.0%"
+            }
+          },
+          "text": "三つ目。割り勘の提案で好感度が下がる女性は、年代で違います。20代は69.3%、50代は83.2%、60代以上では90.0%でした。"
+        },
+        {
+          "id": "c3b",
+          "kind": "fact",
+          "factIds": [
+            "age"
+          ],
+          "visual": {
+            "footage": "cafe"
+          },
+          "text": "20代では、ほかの年代より低い結果です。相手の年代によって、受け止め方は変わるようです。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "男性の本音",
+      "lines": [
+        {
+          "id": "c4a",
+          "kind": "fact",
+          "factIds": [
+            "men"
+          ],
+          "visual": {
+            "footage": "card_men",
+            "headline": {
+              "title": "④ 割り切って払う男性 31.5%"
+            }
+          },
+          "text": "四つ目。男性は奢るべき、という流れを、男性はどう受け止めているのか。当然のマナーと考える人は、32.8%でした。"
+        },
+        {
+          "id": "c4b",
+          "kind": "fact",
+          "factIds": [
+            "men"
+          ],
+          "visual": {
+            "footage": "bar_counter"
+          },
+          "text": "一方で、時代遅れだと感じるけれど、婚活のために割り切っている人が31.5%。相手の出方次第が19.6%、非常に不満が11.7%でした。"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "chapter",
+      "number": 5,
+      "heading": "40代男性のずれ",
+      "lines": [
+        {
+          "id": "c5a",
+          "kind": "fact",
+          "factIds": [
+            "forty"
+          ],
+          "visual": {
+            "footage": "card_forty",
+            "headline": {
+              "title": "⑤ 40代男性 理想40.0% 現実73.7%"
+            }
+          },
+          "text": "最後、五つ目。一番ずれが大きいのは、40代の男性です。全額払うのが理想という人は40.0%なのに、実際に全額払っている人は73.7%。"
+        },
+        {
+          "id": "c5b",
+          "kind": "fact",
+          "factIds": [
+            "forty"
+          ],
+          "visual": {
+            "footage": "watch"
+          },
+          "text": "その差は、33.7ポイント。調査では、本音では奢りたくないのに、最も払っている、とまとめています。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e1",
+          "kind": "fact",
+          "factIds": [
+            "drop",
+            "men"
+          ],
+          "visual": {
+            "footage": "wine"
+          },
+          "text": "割り勘を切り出すと、好感度が下がる女性は79.4%。一方で、割り切って払っている男性も、31.5%います。"
+        },
+        {
+          "id": "e2",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "couple_walk"
+          },
+          "text": "このずれを知っておくだけで、会計の場面に余裕が生まれます。あなたは、初デートの会計、どうしていますか。コメントで教えてください。"
+        }
+      ]
+    }
+  ]
+}

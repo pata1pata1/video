@@ -1,0 +1,116 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "c1.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "Google 本社の看板の実写（Mountain View、Commons CC BY-SA 4.0）",
+      "onScreenText": [
+        "AI動画が",
+        "無料で作れる？"
+      ]
+    },
+    {
+      "file": "edit.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "動画編集ソフトの画面（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "meet.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ビデオ会議の画面（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n1.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "動画編集の画面＋番号1",
+      "onScreenText": [
+        "1",
+        "最長15秒"
+      ]
+    },
+    {
+      "file": "phone.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スマホで動画を撮る人（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n2.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "スマホの撮影＋番号2",
+      "onScreenText": [
+        "2",
+        "月3本まで無料"
+      ]
+    },
+    {
+      "file": "creator.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "撮影現場のモニターに映る話す人物（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n3.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "ビデオ会議の画面＋番号3",
+      "onScreenText": [
+        "3",
+        "AIの透かし入り"
+      ]
+    },
+    {
+      "file": "office.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "オフィスで発表する人（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c2.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "Google のアイルランド拠点の建物の実写（Commons CC BY 2.0）",
+      "onScreenText": [
+        "日本で使える時期は",
+        "まだ書かれていない"
+      ]
+    },
+    {
+      "file": "c3.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "撮影現場のモニター（1コマ・イメージ）",
+      "onScreenText": [
+        "15秒のAI動画",
+        "何を作る？"
+      ]
+    }
+  ]
+}

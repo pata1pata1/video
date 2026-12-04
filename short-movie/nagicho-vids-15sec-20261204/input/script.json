@@ -1,0 +1,245 @@
+{
+  "id": "nagicho-vids-15sec-20261204",
+  "voice": {
+    "speaker": 11,
+    "name": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "speakerName": "JVNV 男性1",
+    "length": 0.72,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+    "speedScale": 1.25
+  },
+  "frame": "full",
+  "sentenceGap": 0.22,
+  "captionColor": "#1d4ed8",
+  "bgm": {
+    "file": "_shared/bgm/nagicho-calm-pad-01.wav",
+    "gainDb": -22
+  },
+  "pronunciation": {
+    "Googleアカウント": "グーグルアカウント",
+    "Google Vids": "グーグル ビッズ",
+    "Google": "グーグル",
+    "AI動画": "エーアイどうが",
+    "AI": "エーアイ",
+    "15秒": "じゅうごびょう",
+    "月3本": "つきさんぼん",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "電子透かし": "でんしすかし",
+    "透かし": "すかし",
+    "上限": "じょうげん"
+  },
+  "footage": {
+    "edit": {
+      "query": "video editing timeline laptop"
+    },
+    "phone": {
+      "query": "smartphone filming video vertical"
+    },
+    "creator": {
+      "query": "person recording video smartphone tripod"
+    },
+    "office": {
+      "query": "office worker laptop presentation"
+    },
+    "meet": {
+      "query": "video conference laptop meeting"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "free"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "AI動画、",
+          "image": "c1.jpg"
+        },
+        {
+          "text": "Googleアカウントだけで、"
+        },
+        {
+          "text": "無料で作れるって知っていますか？"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "len"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "Googleの動画アプリ、",
+          "image": "edit.mp4"
+        },
+        {
+          "text": "Google Vidsで、"
+        },
+        {
+          "text": "AIが作る動画が、",
+          "image": "meet.mp4"
+        },
+        {
+          "text": "最長15秒になりました。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "len"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1つ目。",
+          "image": "n1.jpg"
+        },
+        {
+          "text": "動画の長さは、"
+        },
+        {
+          "text": "最長15秒です。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "free"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2つ目。",
+          "image": "n2.jpg"
+        },
+        {
+          "text": "仕事用だけでなく、"
+        },
+        {
+          "text": "Googleアカウントがあれば、",
+          "image": "phone.mp4"
+        },
+        {
+          "text": "月3本まで、"
+        },
+        {
+          "text": "追加料金なしで作れます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "model"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "新しいモデルで、",
+          "image": "creator.mp4"
+        },
+        {
+          "text": "話す人物も、"
+        },
+        {
+          "text": "自然になったとしています。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "mark"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "3つ目。",
+          "image": "n3.jpg"
+        },
+        {
+          "text": "作った動画には、"
+        },
+        {
+          "text": "AIで作ったことを示す、"
+        },
+        {
+          "text": "電子透かしが入ります。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "more"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "もっと作りたい人は、",
+          "image": "office.mp4"
+        },
+        {
+          "text": "有料のプランで、"
+        },
+        {
+          "text": "上限を増やせます。"
+        }
+      ]
+    },
+    {
+      "kind": "unknown",
+      "factIds": [
+        "rollout"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "機能は順次展開で、",
+          "image": "c2.jpg"
+        },
+        {
+          "text": "日本でいつ使えるかは、"
+        },
+        {
+          "text": "まだ書かれていません。"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "15秒のAI動画、",
+          "image": "c3.jpg"
+        },
+        {
+          "text": "あなたなら、"
+        },
+        {
+          "text": "何を作りますか？"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "production": {
+    "campaignId": "nagicho-vids-15sec-20261204",
+    "key": "main",
+    "requestId": "pr-nagicho-vids-15sec-20261204-main-202612040909",
+    "generatedFrom": "allowedFacts+creative",
+    "note": "Claude が allowedFacts から書いた台本"
+  }
+}
