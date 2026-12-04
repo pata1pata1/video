@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-12-04T02:32:16.130Z",
+  "requestId": "pr-menkaku-natural-meeting-20261204-main-202612040221",
+  "scriptSha256": "01c400f2526c88a649ece37fc49619b1006ef44cf4520f0644f3ab63a537fc24",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

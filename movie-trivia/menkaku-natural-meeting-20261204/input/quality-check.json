@@ -1,0 +1,126 @@
+{
+  "maxAttempts": 3,
+  "latest": {
+    "attempt": 1,
+    "gate": "pass",
+    "overallQuality": 86,
+    "scores": {
+      "visualStrength": 75,
+      "hookQuality": 75,
+      "visualPacing": 100,
+      "onScreenTextLoad": 100,
+      "duration": 100,
+      "narrationPacing": 80,
+      "audioQuality": 100,
+      "structure": 70
+    },
+    "escalation": null
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-04T03:10:16.982Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 86,
+      "scores": {
+        "visualStrength": 75,
+        "hookQuality": 75,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 80,
+        "audioQuality": 100,
+        "structure": 70
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 75,
+          "findings": [
+            "冒頭が 43 秒（pattern の目安 15 秒の 1.5 倍まで）"
+          ],
+          "fixes": [
+            "冒頭 3 秒はこの出来事の一番強い映像・写真と結論の1文。タイトル画面・イメージ映像・「今回は〜」で始めない"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 75,
+          "findings": [
+            "この出来事そのものの素材（Pexels 以外）15%（25% で満点）",
+            "目視：冒頭0秒は自作の数字カード「76%」と見出し「アプリ以外で出会えた人 76%」。結論の数字から入り、2文目で夜の東京の空撮に切り替わる",
+            "目視：題材が出会い方なので実物の主役の映像はなく、Pexels のイメージ映像（夜の東京・夜のスマホ・夜の通りを歩く男性の後ろ姿・オフィスの会話・バーで乾杯・カクテル・会食・スーツの身支度・腕時計とノートPC・窓辺のコーヒー）と自作カード3枚で構成",
+            "目視：①〜⑤の札（職場39%・紹介31%・行きつけ15%・合コン12%・つながり37%）が左上に出て、数字が音なしでも分かる。資料の縮小はない",
+            "目視：夜・バー・黒と金とワインレッドで大人の落ち着いた世界観。露骨な画はない",
+            "目視：窓辺のコーヒーと夜の通りの男性の映像が2回ずつ出る。会話の場面は人の顔が写るがイメージ映像（Pexels）"
+          ],
+          "fixes": [
+            "この出来事そのものの映像・公式素材・報道写真（権利と出典を確認）を探す。イメージ映像と図だけで構成しない"
+          ],
+          "evidence": {
+            "judgmentSource": "measured+claude-review",
+            "realFootageRatio": 1,
+            "eventRatio": 0.150752518105934,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 80,
+          "findings": [
+            "ナレーションが遅い（4.7 字/秒、5.5〜9）"
+          ],
+          "fixes": [
+            "文を短く区切る・pattern の voice.json の速さに合わせる"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 70,
+          "findings": [
+            "サムネイルがない（mt.mjs thumbnails）"
+          ],
+          "fixes": [
+            "pattern の構成（opening・chapter × N・ending）・注意書きの位置・タイトルの長さ・サムネイルをそろえる"
+          ]
+        }
+      },
+      "reviewNotes": [
+        "冒頭0秒は自作の数字カード「76%」と見出し「アプリ以外で出会えた人 76%」。結論の数字から入り、2文目で夜の東京の空撮に切り替わる",
+        "題材が出会い方なので実物の主役の映像はなく、Pexels のイメージ映像（夜の東京・夜のスマホ・夜の通りを歩く男性の後ろ姿・オフィスの会話・バーで乾杯・カクテル・会食・スーツの身支度・腕時計とノートPC・窓辺のコーヒー）と自作カード3枚で構成",
+        "①〜⑤の札（職場39%・紹介31%・行きつけ15%・合コン12%・つながり37%）が左上に出て、数字が音なしでも分かる。資料の縮小はない",
+        "夜・バー・黒と金とワインレッドで大人の落ち着いた世界観。露骨な画はない",
+        "窓辺のコーヒーと夜の通りの男性の映像が2回ずつ出る。会話の場面は人の顔が写るがイメージ映像（Pexels）"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "measured+claude-review",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "22fa3e76e4f16cb15612602d2a6841833dd0fd4b5c591a42c00a7bdcf278c3b5",
+      "escalation": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "menkaku-natural-meeting-20261204",
+  "key": "main",
+  "requestId": "pr-menkaku-natural-meeting-20261204-main-202612040221",
+  "requestPath": "campaigns/menkaku-natural-meeting-20261204/production/video-main.json",
+  "productionId": "menkaku-natural-meeting-20261204",
+  "pattern": "pattern-02",
+  "importedAt": "2026-12-04T02:21:56.841Z"
+}
