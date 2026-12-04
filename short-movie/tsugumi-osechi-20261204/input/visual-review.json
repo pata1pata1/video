@@ -1,0 +1,18 @@
+{
+  "mp4Sha256": "5074c1e744783f490f5a44b34e9a7f8969e6f210fd043df85d334dcf2c82ca41",
+  "reviewedBy": "claude",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false,
+    "strongHook": true
+  },
+  "strongestFrame": "0秒：つやのある本物の黒豆の大写しに「なぜ入ってる？」",
+  "weakestFrame": "30秒前後：数の子から田作りの番号「3」へ切り替わる途中で、番号がかすれて見える瞬間がある",
+  "strengths": ["主役の料理の実物の写真（黒豆・数の子・田作り・重箱のおせち）", "番号つき3項目（祝い肴三種）で構成が分かりやすい", "海の鳥居・朝焼けの映像で世界観を保つ", "縁起の言葉が画面に大きく出て音なしでも分かる"],
+  "weaknesses": ["写真が中心で動く映像は2本だけ", "田作りの番号カードの表示が短め"],
+  "visualImpactAssessment": "お正月に必ず目にする料理の実物の大写しと「なぜ？」で、自分ごととして止まる理由がある",
+  "notes": ["縁起は語呂合わせ・言い伝えとして扱い、食べると運が上がるとは言っていない", "写真はすべて Commons の実物で、作者とライセンスを画面に出している"]
+}

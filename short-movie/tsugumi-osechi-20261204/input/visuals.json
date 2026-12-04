@@ -1,0 +1,155 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "o01.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物の黒豆の煮豆（器）、Commons CC0",
+      "onScreenText": [
+        "おせちの黒豆",
+        "なぜ入ってる？"
+      ]
+    },
+    {
+      "file": "mist.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "霧の神社の朝（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "o02.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物の重箱のおせち、Commons CC0",
+      "onScreenText": [
+        "1年の幸せを願う",
+        "願いの料理"
+      ]
+    },
+    {
+      "file": "o02b.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物の重箱のおせち（別の位置）、Commons CC0",
+      "onScreenText": [
+        "材料は",
+        "語呂合わせ"
+      ]
+    },
+    {
+      "file": "o03.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物のおせちの三段の重箱、Commons PD",
+      "onScreenText": [
+        "なかでも欠かせない",
+        "祝い肴三種"
+      ]
+    },
+    {
+      "file": "o04.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "本物の黒豆の煮豆（器）、Commons CC0",
+      "onScreenText": [
+        "1",
+        "黒豆"
+      ]
+    },
+    {
+      "file": "o05.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物の黒豆の煮豆（器）、Commons CC0",
+      "onScreenText": [
+        "まめに働き",
+        "まめに暮らす"
+      ]
+    },
+    {
+      "file": "o06.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "本物の数の子、Commons CC BY 2.0",
+      "onScreenText": [
+        "2",
+        "数の子"
+      ]
+    },
+    {
+      "file": "o07.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物の数の子、Commons CC BY 2.0",
+      "onScreenText": [
+        "卵がたくさん",
+        "子孫繁栄"
+      ]
+    },
+    {
+      "file": "o08.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "本物の田作り（ごまめ）、Commons PD",
+      "onScreenText": [
+        "3",
+        "田作り"
+      ]
+    },
+    {
+      "file": "o09.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "田作りの材料の小魚（カタクチイワシの干物）、Commons CC BY-SA 3.0",
+      "onScreenText": [
+        "小魚を田畑の肥料に",
+        "豊作祈願"
+      ]
+    },
+    {
+      "file": "o10.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物のおせちの重箱と祝い箸、Commons CC0",
+      "onScreenText": [
+        "重箱に詰めるのは",
+        "福を重ねる"
+      ]
+    },
+    {
+      "file": "o11.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物の重箱のおせち、Commons CC0",
+      "onScreenText": [
+        "あなたの家のおせち",
+        "どの願い？"
+      ]
+    },
+    {
+      "file": "sun.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "朝日と雲（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}
