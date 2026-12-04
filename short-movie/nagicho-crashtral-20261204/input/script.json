@@ -1,0 +1,216 @@
+{
+  "id": "nagicho-crashtral-20261204",
+  "voice": {
+    "speaker": 11,
+    "name": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "speakerName": "JVNV 男性1",
+    "length": 0.77,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+    "speedScale": 1.25
+  },
+  "frame": "full",
+  "sentenceGap": 0.22,
+  "captionColor": "#1d4ed8",
+  "bgm": {
+    "file": "_shared/bgm/nagicho-calm-pad-01.wav",
+    "gainDb": -22
+  },
+  "pronunciation": {
+    "Mistral AI": "ミストラル エーアイ",
+    "Mistral": "ミストラル",
+    "8車種": "はっしゃしゅ",
+    "4万回": "よんまんかい",
+    "24時間": "にじゅうよじかん",
+    "2027年": "にせんにじゅうななねん",
+    "1月": "いちがつ",
+    "1台": "いちだい",
+    "実車": "じっしゃ",
+    "車体": "しゃたい"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "what"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "車の衝突の",
+          "image": "c1.jpg"
+        },
+        {
+          "text": "シミュレーション、"
+        },
+        {
+          "text": "AIなら数秒です。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "what"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "フランスの",
+          "image": "crash1.jpg"
+        },
+        {
+          "text": "Mistral AIが、"
+        },
+        {
+          "text": "正面衝突で"
+        },
+        {
+          "text": "車体がどう変わるかを、"
+        },
+        {
+          "text": "数秒で予測するAIを"
+        },
+        {
+          "text": "発表しました。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "before"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1つ目。",
+          "image": "n1.jpg"
+        },
+        {
+          "text": "これまでは、"
+        },
+        {
+          "text": "車1台分で数時間。"
+        },
+        {
+          "text": "細かいものは、"
+        },
+        {
+          "text": "最大24時間かかります。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "learn"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2つ目。",
+          "image": "n2.jpg"
+        },
+        {
+          "text": "8車種、4万回の"
+        },
+        {
+          "text": "衝突の"
+        },
+        {
+          "text": "シミュレーションで"
+        },
+        {
+          "text": "学習しました。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "accuracy"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "変形を、ミリ単位の",
+          "image": "crash2.jpg"
+        },
+        {
+          "text": "精度で予測すると"
+        },
+        {
+          "text": "説明しています。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "release"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "3つ目。",
+          "image": "n3.jpg"
+        },
+        {
+          "text": "2027年1月に、"
+        },
+        {
+          "text": "公開する予定です。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "still"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ただ、最後の確認は、",
+          "image": "c2.jpg"
+        },
+        {
+          "text": "これまでの"
+        },
+        {
+          "text": "シミュレーションと、"
+        },
+        {
+          "text": "実車の試験で行います。"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "設計の待ち時間が",
+          "image": "c3.jpg"
+        },
+        {
+          "text": "なくなったら、"
+        },
+        {
+          "text": "車は変わると思いますか？"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "production": {
+    "campaignId": "nagicho-crashtral-20261204",
+    "key": "main",
+    "requestId": "pr-nagicho-crashtral-20261204-main-202612040210",
+    "generatedFrom": "allowedFacts+creative",
+    "note": "下書き。読みやすく直したら production.mjs validate を必ず通す（fail ならナレーション・字幕・レンダリングをしない）"
+  }
+}

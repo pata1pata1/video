@@ -1,0 +1,591 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-04T02:25:35.107Z",
+      "rulesVersion": "quality-v2",
+      "gate": "pass",
+      "overallQuality": 81,
+      "scores": {
+        "hookQuality": 70,
+        "visualPacing": 90,
+        "visualVariety": 60,
+        "onScreenTextLoad": 95,
+        "subtitleReadability": 85,
+        "narrationPacing": 91,
+        "audioQuality": 100,
+        "informationDensity": 100,
+        "visualStrength": 62,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 70,
+          "findings": [
+            "最初の画面が 3.2 秒間変わらない（3秒以内に画を変える）",
+            "冒頭に続きを見たくなる仕掛け（問い・意外性）がない"
+          ],
+          "fixes": [
+            "冒頭3秒の中で画面を1回以上変える（数字・キーワードのカット）",
+            "冒頭に問いか意外な一点を入れる（報道にある事実の範囲で）"
+          ]
+        },
+        "visualPacing": {
+          "score": 90,
+          "findings": [
+            "画面の切り替えが平均 4.9 秒に1回（目安 4 秒以内）",
+            "同じ画面が最長 6.9 秒続く（n1.jpg。目安 6 秒以内）"
+          ],
+          "fixes": [
+            "1文ごと（2〜4秒）に画を変える。同じ画像を続けるならズーム先・切り抜きを変えて別カットにする"
+          ]
+        },
+        "visualVariety": {
+          "score": 60,
+          "findings": [
+            "全画面が同じレイアウト（同じ枠・同じ配色）",
+            "同じデザインの画面が 8 回続く。切り替えの回数は多くても、見た目が変わらない"
+          ],
+          "fixes": [
+            "同じデザインの画面を3回以上続けない（実写・地図・数字・図解を交互に）",
+            "レイアウトを章ごとに変える（全面の画・数字の大写し・地図・比較）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 95,
+          "findings": [
+            "c3.jpg：ナレーションの文をそのまま画面に出している（「待ち時間がなくなったら」）"
+          ],
+          "fixes": [
+            "画面は短いキーワード・数字・見出しだけ（例：ナレーション「警視庁は39歳の男を逮捕しました」→ 画面「39歳の男を逮捕」）。説明・出典・注記はナレーションか概要欄へ"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 85,
+          "findings": [
+            "5 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 91,
+          "findings": [
+            "ナレーションが遅い（5.9 字/秒。目安 6.5〜8.5）"
+          ],
+          "fixes": [
+            "尺を40〜55秒に絞る（事実を厳選）。出典の明示は必要な文だけにまとめ、言い回しを短くする（例：「捜査関係者によると」）。声の速さは 1.2〜1.3 を試す"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 62,
+          "findings": [
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "映像の強さで overallQuality を 81 点までに抑えた（重み付きの平均 82）"
+          ],
+          "fixes": [
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.83,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 0,
+              "measured": 17,
+              "maxDiff": 0.011
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 10.5,
+                "to": 15.5,
+                "frames": 3
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.309,
+                "colors": 528,
+                "flat": 0.3,
+                "contrast": 0.452,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 1,
+                "edge": 0.31,
+                "colors": 519,
+                "flat": 0.304,
+                "contrast": 0.45,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 2,
+                "edge": 0.309,
+                "colors": 518,
+                "flat": 0.3,
+                "contrast": 0.449,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 3,
+                "edge": 0.304,
+                "colors": 523,
+                "flat": 0.303,
+                "contrast": 0.449,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 5,
+                "edge": 0.132,
+                "colors": 98,
+                "flat": 0.475,
+                "contrast": 0.272,
+                "photoLike": true,
+                "motion": 0.004
+              },
+              {
+                "t": 8,
+                "edge": 0.133,
+                "colors": 99,
+                "flat": 0.478,
+                "contrast": 0.271,
+                "photoLike": true,
+                "motion": 0.004
+              },
+              {
+                "t": 10.5,
+                "edge": 0.241,
+                "colors": 300,
+                "flat": 0.633,
+                "contrast": 0.588,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 13,
+                "edge": 0.24,
+                "colors": 312,
+                "flat": 0.627,
+                "contrast": 0.589,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 15.5,
+                "edge": 0.244,
+                "colors": 314,
+                "flat": 0.616,
+                "contrast": 0.588,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 18,
+                "edge": 0.327,
+                "colors": 239,
+                "flat": 0.378,
+                "contrast": 0.456,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 20.5,
+                "edge": 0.333,
+                "colors": 265,
+                "flat": 0.38,
+                "contrast": 0.457,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 23,
+                "edge": 0.252,
+                "colors": 277,
+                "flat": 0.427,
+                "contrast": 0.39,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 25.5,
+                "edge": 0.308,
+                "colors": 454,
+                "flat": 0.274,
+                "contrast": 0.444,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 28,
+                "edge": 0.315,
+                "colors": 461,
+                "flat": 0.283,
+                "contrast": 0.442,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 30.5,
+                "edge": 0.278,
+                "colors": 229,
+                "flat": 0.462,
+                "contrast": 0.467,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 33,
+                "edge": 0.28,
+                "colors": 219,
+                "flat": 0.471,
+                "contrast": 0.468,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 35.5,
+                "edge": 0.295,
+                "colors": 292,
+                "flat": 0.331,
+                "contrast": 0.398,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 38.89,
+                "edge": 0.328,
+                "colors": 583,
+                "flat": 0.279,
+                "contrast": 0.461,
+                "photoLike": true,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "0〜3秒：衝突試験でつぶれた本物の車（Fiat 500）に「AIなら数秒」",
+            "weakestFrame": "5〜8秒・18〜20秒：NHTSA の衝突試験のコマが横長のまま中央に小さく、上下はぼかし",
+            "strengths": [
+              "衝突試験の本物の車・ダミー・NHTSA の試験の実写",
+              "従来の衝突解析の図（有限要素法）で『これまで』が分かる",
+              "番号つき3つ",
+              "数字（24時間・4万回・2027年1月）が大きく出る"
+            ],
+            "weaknesses": [
+              "Mistral の画面やシミュレーションの映像はない（使っていない）",
+              "動く映像がなく、すべて写真",
+              "NHTSA のコマは横長で小さい"
+            ],
+            "visualImpactAssessment": "つぶれた車の実写と大きな数字で止まる理由があるが、写真だけで動きはない"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "Mistral のシミュレーションを使ったようには見せていない",
+        "実車の試験が不要になるとは言っていない（最後の確認は実車の試験と明言）"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.83,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 0,
+          "measured": 17,
+          "maxDiff": 0.011
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 10.5,
+            "to": 15.5,
+            "frames": 3
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.309,
+            "colors": 528,
+            "flat": 0.3,
+            "contrast": 0.452,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 1,
+            "edge": 0.31,
+            "colors": 519,
+            "flat": 0.304,
+            "contrast": 0.45,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 2,
+            "edge": 0.309,
+            "colors": 518,
+            "flat": 0.3,
+            "contrast": 0.449,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 3,
+            "edge": 0.304,
+            "colors": 523,
+            "flat": 0.303,
+            "contrast": 0.449,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 5,
+            "edge": 0.132,
+            "colors": 98,
+            "flat": 0.475,
+            "contrast": 0.272,
+            "photoLike": true,
+            "motion": 0.004
+          },
+          {
+            "t": 8,
+            "edge": 0.133,
+            "colors": 99,
+            "flat": 0.478,
+            "contrast": 0.271,
+            "photoLike": true,
+            "motion": 0.004
+          },
+          {
+            "t": 10.5,
+            "edge": 0.241,
+            "colors": 300,
+            "flat": 0.633,
+            "contrast": 0.588,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 13,
+            "edge": 0.24,
+            "colors": 312,
+            "flat": 0.627,
+            "contrast": 0.589,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 15.5,
+            "edge": 0.244,
+            "colors": 314,
+            "flat": 0.616,
+            "contrast": 0.588,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 18,
+            "edge": 0.327,
+            "colors": 239,
+            "flat": 0.378,
+            "contrast": 0.456,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 20.5,
+            "edge": 0.333,
+            "colors": 265,
+            "flat": 0.38,
+            "contrast": 0.457,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 23,
+            "edge": 0.252,
+            "colors": 277,
+            "flat": 0.427,
+            "contrast": 0.39,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 25.5,
+            "edge": 0.308,
+            "colors": 454,
+            "flat": 0.274,
+            "contrast": 0.444,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 28,
+            "edge": 0.315,
+            "colors": 461,
+            "flat": 0.283,
+            "contrast": 0.442,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 30.5,
+            "edge": 0.278,
+            "colors": 229,
+            "flat": 0.462,
+            "contrast": 0.467,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 33,
+            "edge": 0.28,
+            "colors": 219,
+            "flat": 0.471,
+            "contrast": 0.468,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 35.5,
+            "edge": 0.295,
+            "colors": 292,
+            "flat": 0.331,
+            "contrast": 0.398,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 38.89,
+            "edge": 0.328,
+            "colors": 583,
+            "flat": 0.279,
+            "contrast": 0.461,
+            "photoLike": true,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "0〜3秒：衝突試験でつぶれた本物の車（Fiat 500）に「AIなら数秒」",
+        "weakestFrame": "5〜8秒・18〜20秒：NHTSA の衝突試験のコマが横長のまま中央に小さく、上下はぼかし",
+        "strengths": [
+          "衝突試験の本物の車・ダミー・NHTSA の試験の実写",
+          "従来の衝突解析の図（有限要素法）で『これまで』が分かる",
+          "番号つき3つ",
+          "数字（24時間・4万回・2027年1月）が大きく出る"
+        ],
+        "weaknesses": [
+          "Mistral の画面やシミュレーションの映像はない（使っていない）",
+          "動く映像がなく、すべて写真",
+          "NHTSA のコマは横長で小さい"
+        ],
+        "visualImpactAssessment": "つぶれた車の実写と大きな数字で止まる理由があるが、写真だけで動きはない"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2",
+        "duration": {
+          "ideal": [
+            30,
+            55
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            6.5,
+            8.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 1,
+    "gate": "pass",
+    "overallQuality": 81,
+    "scores": {
+      "hookQuality": 70,
+      "visualPacing": 90,
+      "visualVariety": 60,
+      "onScreenTextLoad": 95,
+      "subtitleReadability": 85,
+      "narrationPacing": 91,
+      "audioQuality": 100,
+      "informationDensity": 100,
+      "visualStrength": 62,
+      "retentionRisk": 100
+    },
+    "escalation": null
+  }
+}
