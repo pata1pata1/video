@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-04T23:17:13.017Z",
+  "requestId": "pr-nagicho-pqc-20261205-main-202612042316",
+  "scriptSha256": "3fd3cb2ec162bdcdff28d06a4ecfc3095f4e319f899002224e1059abb58f76e0",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}
