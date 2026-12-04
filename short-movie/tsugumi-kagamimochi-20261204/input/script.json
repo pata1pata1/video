@@ -1,0 +1,251 @@
+{
+  "id": "tsugumi-kagamimochi-20261204",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.87,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -20
+  },
+  "pronunciation": {
+    "鏡餅": "かがみもち",
+    "年神様": "としがみさま",
+    "苦餅": "くもち",
+    "二重苦": "にじゅうく",
+    "一夜飾り": "いちやかざり",
+    "木づち": "きづち",
+    "末広がり": "すえひろがり",
+    "鏡開き": "かがみびらき",
+    "29日": "にじゅうくにち",
+    "28日": "にじゅうはちにち",
+    "12月28日": "じゅうにがつにじゅうはちにち",
+    "31日": "さんじゅういちにち",
+    "1月11日": "いちがつじゅういちにち",
+    "15日": "じゅうごにち",
+    "八": "はち",
+    "習わし": "ならわし",
+    "宿る": "やどる"
+  },
+  "footage": {
+    "mist": {
+      "query": "japanese shrine morning fog"
+    },
+    "sun": {
+      "query": "golden sunrise clouds"
+    },
+    "candle": {
+      "query": "candle light warm dark"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "day29"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "鏡餅、",
+          "image": "c1.jpg"
+        },
+        {
+          "text": "29日に飾って"
+        },
+        {
+          "text": "いませんか？"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "実は、飾る日には、",
+          "image": "mist.mp4"
+        },
+        {
+          "text": "昔からの習わしが"
+        },
+        {
+          "text": "あるんです。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "why"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "鏡餅は、",
+          "image": "c2.jpg"
+        },
+        {
+          "text": "お正月に来る年神様の、"
+        },
+        {
+          "text": "居場所とされます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "why"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "丸い形は、",
+          "image": "sun.mp4"
+        },
+        {
+          "text": "昔の鏡に見立てたもの。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "day28"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1つ目。",
+          "image": "n1.jpg"
+        },
+        {
+          "text": "おすすめは12月28日。"
+        },
+        {
+          "text": "八が末広がりで、",
+          "image": "candle.mp4"
+        },
+        {
+          "text": "縁起がよいとも"
+        },
+        {
+          "text": "いわれます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "day29"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2つ目。",
+          "image": "n2.jpg"
+        },
+        {
+          "text": "29日は避ける習わし。"
+        },
+        {
+          "text": "二重苦や苦餅に"
+        },
+        {
+          "text": "つながるとされます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "day31"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "31日も、",
+          "image": "n3.jpg"
+        },
+        {
+          "text": "一夜飾りになり、"
+        },
+        {
+          "text": "年神様に失礼と"
+        },
+        {
+          "text": "されます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "open"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "3つ目。鏡開きは、",
+          "image": "n4.jpg"
+        },
+        {
+          "text": "1月11日。"
+        },
+        {
+          "text": "地域によっては15日。"
+        },
+        {
+          "text": "刃物で切らず、",
+          "image": "b-hand.jpg"
+        },
+        {
+          "text": "手で割るか、"
+        },
+        {
+          "text": "木づちで開きます。"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたは、",
+          "image": "c3.jpg"
+        },
+        {
+          "text": "いつ飾りますか？"
+        },
+        {
+          "text": "コメントで"
+        },
+        {
+          "text": "教えてください。"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "production": {
+    "campaignId": "tsugumi-kagamimochi-20261204",
+    "key": "main",
+    "requestId": "pr-tsugumi-kagamimochi-20261204-main-202612040133",
+    "generatedFrom": "allowedFacts+creative",
+    "note": "下書き。読みやすく直したら production.mjs validate を必ず通す（fail ならナレーション・字幕・レンダリングをしない）"
+  }
+}

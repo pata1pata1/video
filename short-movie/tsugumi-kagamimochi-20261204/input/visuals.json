@@ -1,0 +1,120 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "c1.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物の鏡餅（みかんをのせた2段）の大写し、Commons",
+      "onScreenText": [
+        "その日、大丈夫？",
+        "29日に飾ってない？"
+      ]
+    },
+    {
+      "file": "mist.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "海の中の鳥居のシルエットと夕方の空（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c2.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "三方にのせ裏白などで飾った本物の鏡餅、Commons",
+      "onScreenText": [
+        "鏡餅は",
+        "年神様の居場所"
+      ]
+    },
+    {
+      "file": "sun.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "夕焼けの空（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n1.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "三方の鏡餅＋番号1",
+      "onScreenText": [
+        "おすすめの日",
+        "12月28日"
+      ]
+    },
+    {
+      "file": "candle.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "暗い中のろうそくの灯（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n2.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "赤い布に並ぶ鏡餅、Commons＋番号2",
+      "onScreenText": [
+        "避ける習わし",
+        "29日＝二重苦"
+      ]
+    },
+    {
+      "file": "n3.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "みかんをのせた鏡餅、Commons",
+      "onScreenText": [
+        "31日は",
+        "一夜飾り"
+      ]
+    },
+    {
+      "file": "n4.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "神社に並ぶ鏡餅のお供え、Commons＋番号3",
+      "onScreenText": [
+        "鏡開き",
+        "1月11日"
+      ]
+    },
+    {
+      "file": "b-hand.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "飾りをつけた鏡餅、Commons",
+      "onScreenText": [
+        "刃物を使わず",
+        "手で割る・木づち"
+      ]
+    },
+    {
+      "file": "c3.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "本物の鏡餅の大写し、Commons",
+      "onScreenText": [
+        "あなたは",
+        "いつ飾る？"
+      ]
+    }
+  ]
+}

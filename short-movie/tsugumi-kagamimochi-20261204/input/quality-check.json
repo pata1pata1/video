@@ -1,0 +1,628 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-04T01:42:47.704Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 82,
+      "scores": {
+        "hookQuality": 80,
+        "visualPacing": 100,
+        "visualVariety": 42,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 88,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 86,
+        "visualStrength": 63,
+        "retentionRisk": 90
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 80,
+          "findings": [
+            "最初の画面が 3.1 秒間変わらない（3秒以内に画を変える）"
+          ],
+          "fixes": [
+            "冒頭3秒の中で画面を1回以上変える（数字・キーワードのカット）"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 42,
+          "findings": [
+            "全画面が同じレイアウト（同じ枠・同じ配色）",
+            "同じデザインの画面が 11 回続く。切り替えの回数は多くても、見た目が変わらない"
+          ],
+          "fixes": [
+            "同じデザインの画面を3回以上続けない（実写・地図・数字・図解を交互に）",
+            "レイアウトを章ごとに変える（全面の画・数字の大写し・地図・比較）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 88,
+          "findings": [
+            "4 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 86,
+          "findings": [
+            "前置き・つなぎ・締めの文が 2/9 文"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 63,
+          "findings": [
+            "似た平らな画面が 0〜3 秒に続く（フレームの測定）",
+            "映像の強さで overallQuality を 82 点までに抑えた（重み付きの平均 84）"
+          ],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.55,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 0,
+              "measured": 19,
+              "maxDiff": 0.058
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 0,
+                "to": 3,
+                "frames": 4
+              },
+              {
+                "from": 40.5,
+                "to": 41.74,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.101,
+                "colors": 179,
+                "flat": 0.278,
+                "contrast": 0.261,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 1,
+                "edge": 0.103,
+                "colors": 183,
+                "flat": 0.281,
+                "contrast": 0.261,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 2,
+                "edge": 0.106,
+                "colors": 182,
+                "flat": 0.285,
+                "contrast": 0.26,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 3,
+                "edge": 0.103,
+                "colors": 174,
+                "flat": 0.284,
+                "contrast": 0.26,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 5,
+                "edge": 0.124,
+                "colors": 48,
+                "flat": 0.703,
+                "contrast": 0.348,
+                "photoLike": false,
+                "motion": 0.021
+              },
+              {
+                "t": 8,
+                "edge": 0.226,
+                "colors": 216,
+                "flat": 0.308,
+                "contrast": 0.34,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 10.5,
+                "edge": 0.231,
+                "colors": 208,
+                "flat": 0.314,
+                "contrast": 0.343,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 13,
+                "edge": 0.179,
+                "colors": 226,
+                "flat": 0.307,
+                "contrast": 0.352,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 15.5,
+                "edge": 0.228,
+                "colors": 210,
+                "flat": 0.3,
+                "contrast": 0.321,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 18,
+                "edge": 0.065,
+                "colors": 181,
+                "flat": 0.833,
+                "contrast": 0.41,
+                "photoLike": false,
+                "motion": 0.058
+              },
+              {
+                "t": 20.5,
+                "edge": 0.112,
+                "colors": 191,
+                "flat": 0.583,
+                "contrast": 0.295,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 23,
+                "edge": 0.217,
+                "colors": 347,
+                "flat": 0.264,
+                "contrast": 0.507,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 25.5,
+                "edge": 0.191,
+                "colors": 272,
+                "flat": 0.285,
+                "contrast": 0.4,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 28,
+                "edge": 0.142,
+                "colors": 212,
+                "flat": 0.316,
+                "contrast": 0.324,
+                "photoLike": true,
+                "motion": 0.005
+              },
+              {
+                "t": 30.5,
+                "edge": 0.301,
+                "colors": 245,
+                "flat": 0.239,
+                "contrast": 0.345,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 33,
+                "edge": 0.301,
+                "colors": 256,
+                "flat": 0.229,
+                "contrast": 0.342,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 35.5,
+                "edge": 0.201,
+                "colors": 387,
+                "flat": 0.26,
+                "contrast": 0.354,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 38,
+                "edge": 0.203,
+                "colors": 394,
+                "flat": 0.264,
+                "contrast": 0.355,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 40.5,
+                "edge": 0.092,
+                "colors": 188,
+                "flat": 0.326,
+                "contrast": 0.28,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 41.74,
+                "edge": 0.09,
+                "colors": 183,
+                "flat": 0.329,
+                "contrast": 0.28,
+                "photoLike": false,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "8秒前後：三方にのせた本物の鏡餅に金の番号「1」と「12月28日」",
+            "weakestFrame": "0〜3秒：鏡餅の大写しが寄りすぎで、みかんと餅のぼけた面が中心（鏡餅だと分かるが画としては弱め）",
+            "strengths": [
+              "主役の鏡餅の実物の写真（三方の飾り・赤い布に並ぶ鏡餅・神社のお供え）",
+              "番号つき3項目（28日・29日と31日・鏡開き）",
+              "海の鳥居・夕焼け・ろうそくの灯で神秘的な世界観",
+              "日付が画面に大きく出て音なしでも分かる"
+            ],
+            "weaknesses": [
+              "冒頭の画が寄りすぎ",
+              "写真が中心で動く映像は3本だけ",
+              "古い写真で解像度が低めのものがある"
+            ],
+            "visualImpactAssessment": "本物の鏡餅と日付の大きな文字で、年末の自分ごととして止まる理由がある"
+          }
+        },
+        "retentionRisk": {
+          "score": 90,
+          "findings": [
+            "最後が事務的な締め（「あなたは、いつ飾りますか？コメントで教えてください。」）。最後まで見る理由・コメントする理由がない"
+          ],
+          "fixes": [
+            "最後は本題の一番強い一言か、内容に合う問いかけで終える（無理に問いの形にしない。出典は概要欄にだけ書く）"
+          ]
+        }
+      },
+      "reviewNotes": [
+        "29日・31日を避ける理由は習わしとして扱い、運気が下がるとは言っていない",
+        "写真はすべて Commons の実物で、作者とライセンスを画面に出している"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.55,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 0,
+          "measured": 19,
+          "maxDiff": 0.058
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 0,
+            "to": 3,
+            "frames": 4
+          },
+          {
+            "from": 40.5,
+            "to": 41.74,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.101,
+            "colors": 179,
+            "flat": 0.278,
+            "contrast": 0.261,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 1,
+            "edge": 0.103,
+            "colors": 183,
+            "flat": 0.281,
+            "contrast": 0.261,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 2,
+            "edge": 0.106,
+            "colors": 182,
+            "flat": 0.285,
+            "contrast": 0.26,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 3,
+            "edge": 0.103,
+            "colors": 174,
+            "flat": 0.284,
+            "contrast": 0.26,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 5,
+            "edge": 0.124,
+            "colors": 48,
+            "flat": 0.703,
+            "contrast": 0.348,
+            "photoLike": false,
+            "motion": 0.021
+          },
+          {
+            "t": 8,
+            "edge": 0.226,
+            "colors": 216,
+            "flat": 0.308,
+            "contrast": 0.34,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 10.5,
+            "edge": 0.231,
+            "colors": 208,
+            "flat": 0.314,
+            "contrast": 0.343,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 13,
+            "edge": 0.179,
+            "colors": 226,
+            "flat": 0.307,
+            "contrast": 0.352,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 15.5,
+            "edge": 0.228,
+            "colors": 210,
+            "flat": 0.3,
+            "contrast": 0.321,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 18,
+            "edge": 0.065,
+            "colors": 181,
+            "flat": 0.833,
+            "contrast": 0.41,
+            "photoLike": false,
+            "motion": 0.058
+          },
+          {
+            "t": 20.5,
+            "edge": 0.112,
+            "colors": 191,
+            "flat": 0.583,
+            "contrast": 0.295,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 23,
+            "edge": 0.217,
+            "colors": 347,
+            "flat": 0.264,
+            "contrast": 0.507,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 25.5,
+            "edge": 0.191,
+            "colors": 272,
+            "flat": 0.285,
+            "contrast": 0.4,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 28,
+            "edge": 0.142,
+            "colors": 212,
+            "flat": 0.316,
+            "contrast": 0.324,
+            "photoLike": true,
+            "motion": 0.005
+          },
+          {
+            "t": 30.5,
+            "edge": 0.301,
+            "colors": 245,
+            "flat": 0.239,
+            "contrast": 0.345,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 33,
+            "edge": 0.301,
+            "colors": 256,
+            "flat": 0.229,
+            "contrast": 0.342,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 35.5,
+            "edge": 0.201,
+            "colors": 387,
+            "flat": 0.26,
+            "contrast": 0.354,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 38,
+            "edge": 0.203,
+            "colors": 394,
+            "flat": 0.264,
+            "contrast": 0.355,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 40.5,
+            "edge": 0.092,
+            "colors": 188,
+            "flat": 0.326,
+            "contrast": 0.28,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 41.74,
+            "edge": 0.09,
+            "colors": 183,
+            "flat": 0.329,
+            "contrast": 0.28,
+            "photoLike": false,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "8秒前後：三方にのせた本物の鏡餅に金の番号「1」と「12月28日」",
+        "weakestFrame": "0〜3秒：鏡餅の大写しが寄りすぎで、みかんと餅のぼけた面が中心（鏡餅だと分かるが画としては弱め）",
+        "strengths": [
+          "主役の鏡餅の実物の写真（三方の飾り・赤い布に並ぶ鏡餅・神社のお供え）",
+          "番号つき3項目（28日・29日と31日・鏡開き）",
+          "海の鳥居・夕焼け・ろうそくの灯で神秘的な世界観",
+          "日付が画面に大きく出て音なしでも分かる"
+        ],
+        "weaknesses": [
+          "冒頭の画が寄りすぎ",
+          "写真が中心で動く映像は3本だけ",
+          "古い写真で解像度が低めのものがある"
+        ],
+        "visualImpactAssessment": "本物の鏡餅と日付の大きな文字で、年末の自分ごととして止まる理由がある"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 1,
+    "gate": "pass",
+    "overallQuality": 82,
+    "scores": {
+      "hookQuality": 80,
+      "visualPacing": 100,
+      "visualVariety": 42,
+      "onScreenTextLoad": 100,
+      "subtitleReadability": 88,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "informationDensity": 86,
+      "visualStrength": 63,
+      "retentionRisk": 90
+    },
+    "escalation": null
+  }
+}

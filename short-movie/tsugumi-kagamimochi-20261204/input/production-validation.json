@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-04T01:37:09.339Z",
+  "requestId": "pr-tsugumi-kagamimochi-20261204-main-202612040133",
+  "scriptSha256": "2256be16ef1fa944f7c40c0c49d5ec7935ba27ca085ab6df4c5bb50acdc1cd1f",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}
