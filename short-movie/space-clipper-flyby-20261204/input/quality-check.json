@@ -1,0 +1,711 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-04T02:17:04.923Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 78,
+      "scores": {
+        "hookQuality": 80,
+        "visualPacing": 75,
+        "visualVariety": 47,
+        "onScreenTextLoad": 85,
+        "subtitleReadability": 91,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 86,
+        "visualStrength": 55,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 80,
+          "findings": [
+            "最初の画面が 3.9 秒間変わらない（3秒以内に画を変える）"
+          ],
+          "fixes": [
+            "冒頭3秒の中で画面を1回以上変える（数字・キーワードのカット）"
+          ]
+        },
+        "visualPacing": {
+          "score": 75,
+          "findings": [
+            "画面の切り替えが平均 5.6 秒に1回（目安 4 秒以内）",
+            "同じ画面が最長 10.1 秒続く（n3.jpg。目安 6 秒以内）"
+          ],
+          "fixes": [
+            "1文ごと（2〜4秒）に画を変える。同じ画像を続けるならズーム先・切り抜きを変えて別カットにする"
+          ]
+        },
+        "visualVariety": {
+          "score": 47,
+          "findings": [
+            "画の数が1分あたり 10.7 枚（目安 12 枚以上）",
+            "全画面が同じレイアウト（同じ枠・同じ配色）",
+            "同じデザインの画面が 9 回続く。切り替えの回数は多くても、見た目が変わらない"
+          ],
+          "fixes": [
+            "同じデザインの画面を3回以上続けない（実写・地図・数字・図解を交互に）",
+            "レイアウトを章ごとに変える（全面の画・数字の大写し・地図・比較）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 85,
+          "findings": [
+            "c1.jpg：ナレーションの文をそのまま画面に出している（「木星へ向かう探査機」）",
+            "c1.jpg：ナレーションの文をそのまま画面に出している（「地球から3,228km」）",
+            "n2.jpg：ナレーションの文をそのまま画面に出している（「9つの観測機器を」）"
+          ],
+          "fixes": [
+            "画面は短いキーワード・数字・見出しだけ（例：ナレーション「警視庁は39歳の男を逮捕しました」→ 画面「39歳の男を逮捕」）。説明・出典・注記はナレーションか概要欄へ"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 91,
+          "findings": [
+            "3 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 86,
+          "findings": [
+            "前置き・つなぎ・締めの文が 2/9 文"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 55,
+          "findings": [
+            "似た平らな画面が 33〜40.5 秒に続く（フレームの測定）",
+            "図・カード・抽象画像が画面時間の 0%（50% 以上なので上限 55 点）",
+            "映像の強さで overallQuality を 78 点までに抑えた（重み付きの平均 79）"
+          ],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.39,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 0,
+              "measured": 23,
+              "maxDiff": 0.026
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 5,
+                "to": 10.5,
+                "frames": 3
+              },
+              {
+                "from": 20.5,
+                "to": 25.5,
+                "frames": 3
+              },
+              {
+                "from": 33,
+                "to": 40.5,
+                "frames": 4
+              },
+              {
+                "from": 48,
+                "to": 50.55,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.342,
+                "colors": 189,
+                "flat": 0.354,
+                "contrast": 0.478,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 1,
+                "edge": 0.336,
+                "colors": 197,
+                "flat": 0.363,
+                "contrast": 0.478,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 2,
+                "edge": 0.335,
+                "colors": 195,
+                "flat": 0.361,
+                "contrast": 0.479,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 3,
+                "edge": 0.334,
+                "colors": 199,
+                "flat": 0.365,
+                "contrast": 0.48,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 5,
+                "edge": 0.191,
+                "colors": 131,
+                "flat": 0.573,
+                "contrast": 0.39,
+                "photoLike": false,
+                "motion": 0.01
+              },
+              {
+                "t": 8,
+                "edge": 0.166,
+                "colors": 132,
+                "flat": 0.6,
+                "contrast": 0.393,
+                "photoLike": false,
+                "motion": 0.009
+              },
+              {
+                "t": 10.5,
+                "edge": 0.111,
+                "colors": 88,
+                "flat": 0.712,
+                "contrast": 0.311,
+                "photoLike": false,
+                "motion": 0.026
+              },
+              {
+                "t": 13,
+                "edge": 0.208,
+                "colors": 228,
+                "flat": 0.451,
+                "contrast": 0.461,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 15.5,
+                "edge": 0.002,
+                "colors": 9,
+                "flat": 1,
+                "contrast": 0.044,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.078,
+                "colors": 15,
+                "flat": 0.997,
+                "contrast": 0.055,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 20.5,
+                "edge": 0.188,
+                "colors": 180,
+                "flat": 0.694,
+                "contrast": 0.27,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 23,
+                "edge": 0.19,
+                "colors": 181,
+                "flat": 0.694,
+                "contrast": 0.274,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 25.5,
+                "edge": 0.191,
+                "colors": 186,
+                "flat": 0.695,
+                "contrast": 0.277,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 28,
+                "edge": 0.254,
+                "colors": 180,
+                "flat": 0.409,
+                "contrast": 0.429,
+                "photoLike": true,
+                "motion": 0.005
+              },
+              {
+                "t": 30.5,
+                "edge": 0.261,
+                "colors": 184,
+                "flat": 0.411,
+                "contrast": 0.43,
+                "photoLike": true,
+                "motion": 0.005
+              },
+              {
+                "t": 33,
+                "edge": 0.172,
+                "colors": 162,
+                "flat": 0.667,
+                "contrast": 0.23,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 35.5,
+                "edge": 0.169,
+                "colors": 143,
+                "flat": 0.663,
+                "contrast": 0.232,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 38,
+                "edge": 0.175,
+                "colors": 150,
+                "flat": 0.656,
+                "contrast": 0.233,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 40.5,
+                "edge": 0.167,
+                "colors": 152,
+                "flat": 0.66,
+                "contrast": 0.234,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 43,
+                "edge": 0.167,
+                "colors": 209,
+                "flat": 0.398,
+                "contrast": 0.466,
+                "photoLike": true,
+                "motion": 0.004
+              },
+              {
+                "t": 45.5,
+                "edge": 0.175,
+                "colors": 206,
+                "flat": 0.392,
+                "contrast": 0.465,
+                "photoLike": true,
+                "motion": 0.004
+              },
+              {
+                "t": 48,
+                "edge": 0.101,
+                "colors": 90,
+                "flat": 0.93,
+                "contrast": 0.269,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 50.55,
+                "edge": 0.094,
+                "colors": 94,
+                "flat": 0.926,
+                "contrast": 0.271,
+                "photoLike": false,
+                "motion": 0
+              }
+            ],
+            "strongestFrame": "0〜3秒：地球のすぐそばを通るエウロパ・クリッパー（NASA の想像図）に「地球から3,228km」",
+            "weakestFrame": "30〜38秒：エウロパの表面の写真が長めに続く（番号3の画が約8秒）",
+            "strengths": [
+              "NASA/JPL の公式の想像図と、探査機ジュノーが撮ったエウロパの実写",
+              "打ち上げ前のロケットの実写",
+              "番号つき3つの理由",
+              "距離・重さ・年が大きく出て音なしでも分かる"
+            ],
+            "weaknesses": [
+              "探査機の画は想像図が中心（想像図と表示）",
+              "動く映像は地球と星空の2本だけ",
+              "エウロパの画が長め"
+            ],
+            "visualImpactAssessment": "地球の前を通る探査機の画と NASA の公式画像で、宇宙の題材として止まる理由がある"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "生命がいるとは言っていない（材料があるかを調べる）",
+        "想像図はすべて画面に「想像図」と出している"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.39,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 0,
+          "measured": 23,
+          "maxDiff": 0.026
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 5,
+            "to": 10.5,
+            "frames": 3
+          },
+          {
+            "from": 20.5,
+            "to": 25.5,
+            "frames": 3
+          },
+          {
+            "from": 33,
+            "to": 40.5,
+            "frames": 4
+          },
+          {
+            "from": 48,
+            "to": 50.55,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.342,
+            "colors": 189,
+            "flat": 0.354,
+            "contrast": 0.478,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 1,
+            "edge": 0.336,
+            "colors": 197,
+            "flat": 0.363,
+            "contrast": 0.478,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 2,
+            "edge": 0.335,
+            "colors": 195,
+            "flat": 0.361,
+            "contrast": 0.479,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 3,
+            "edge": 0.334,
+            "colors": 199,
+            "flat": 0.365,
+            "contrast": 0.48,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 5,
+            "edge": 0.191,
+            "colors": 131,
+            "flat": 0.573,
+            "contrast": 0.39,
+            "photoLike": false,
+            "motion": 0.01
+          },
+          {
+            "t": 8,
+            "edge": 0.166,
+            "colors": 132,
+            "flat": 0.6,
+            "contrast": 0.393,
+            "photoLike": false,
+            "motion": 0.009
+          },
+          {
+            "t": 10.5,
+            "edge": 0.111,
+            "colors": 88,
+            "flat": 0.712,
+            "contrast": 0.311,
+            "photoLike": false,
+            "motion": 0.026
+          },
+          {
+            "t": 13,
+            "edge": 0.208,
+            "colors": 228,
+            "flat": 0.451,
+            "contrast": 0.461,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 15.5,
+            "edge": 0.002,
+            "colors": 9,
+            "flat": 1,
+            "contrast": 0.044,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.078,
+            "colors": 15,
+            "flat": 0.997,
+            "contrast": 0.055,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 20.5,
+            "edge": 0.188,
+            "colors": 180,
+            "flat": 0.694,
+            "contrast": 0.27,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 23,
+            "edge": 0.19,
+            "colors": 181,
+            "flat": 0.694,
+            "contrast": 0.274,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 25.5,
+            "edge": 0.191,
+            "colors": 186,
+            "flat": 0.695,
+            "contrast": 0.277,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 28,
+            "edge": 0.254,
+            "colors": 180,
+            "flat": 0.409,
+            "contrast": 0.429,
+            "photoLike": true,
+            "motion": 0.005
+          },
+          {
+            "t": 30.5,
+            "edge": 0.261,
+            "colors": 184,
+            "flat": 0.411,
+            "contrast": 0.43,
+            "photoLike": true,
+            "motion": 0.005
+          },
+          {
+            "t": 33,
+            "edge": 0.172,
+            "colors": 162,
+            "flat": 0.667,
+            "contrast": 0.23,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 35.5,
+            "edge": 0.169,
+            "colors": 143,
+            "flat": 0.663,
+            "contrast": 0.232,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 38,
+            "edge": 0.175,
+            "colors": 150,
+            "flat": 0.656,
+            "contrast": 0.233,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 40.5,
+            "edge": 0.167,
+            "colors": 152,
+            "flat": 0.66,
+            "contrast": 0.234,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 43,
+            "edge": 0.167,
+            "colors": 209,
+            "flat": 0.398,
+            "contrast": 0.466,
+            "photoLike": true,
+            "motion": 0.004
+          },
+          {
+            "t": 45.5,
+            "edge": 0.175,
+            "colors": 206,
+            "flat": 0.392,
+            "contrast": 0.465,
+            "photoLike": true,
+            "motion": 0.004
+          },
+          {
+            "t": 48,
+            "edge": 0.101,
+            "colors": 90,
+            "flat": 0.93,
+            "contrast": 0.269,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 50.55,
+            "edge": 0.094,
+            "colors": 94,
+            "flat": 0.926,
+            "contrast": 0.271,
+            "photoLike": false,
+            "motion": 0
+          }
+        ],
+        "strongestFrame": "0〜3秒：地球のすぐそばを通るエウロパ・クリッパー（NASA の想像図）に「地球から3,228km」",
+        "weakestFrame": "30〜38秒：エウロパの表面の写真が長めに続く（番号3の画が約8秒）",
+        "strengths": [
+          "NASA/JPL の公式の想像図と、探査機ジュノーが撮ったエウロパの実写",
+          "打ち上げ前のロケットの実写",
+          "番号つき3つの理由",
+          "距離・重さ・年が大きく出て音なしでも分かる"
+        ],
+        "weaknesses": [
+          "探査機の画は想像図が中心（想像図と表示）",
+          "動く映像は地球と星空の2本だけ",
+          "エウロパの画が長め"
+        ],
+        "visualImpactAssessment": "地球の前を通る探査機の画と NASA の公式画像で、宇宙の題材として止まる理由がある"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 1,
+    "gate": "pass",
+    "overallQuality": 78,
+    "scores": {
+      "hookQuality": 80,
+      "visualPacing": 75,
+      "visualVariety": 47,
+      "onScreenTextLoad": 85,
+      "subtitleReadability": 91,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "informationDensity": 86,
+      "visualStrength": 55,
+      "retentionRisk": 100
+    },
+    "escalation": null
+  }
+}

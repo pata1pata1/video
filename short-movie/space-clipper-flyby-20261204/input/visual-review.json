@@ -1,0 +1,18 @@
+{
+  "mp4Sha256": "821a4f7f4f8e1f11684c9f071bbc9d41d04273c16ed26988f9374132cc75ec81",
+  "reviewedBy": "claude",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false,
+    "strongHook": true
+  },
+  "strongestFrame": "0〜3秒：地球のすぐそばを通るエウロパ・クリッパー（NASA の想像図）に「地球から3,228km」",
+  "weakestFrame": "30〜38秒：エウロパの表面の写真が長めに続く（番号3の画が約8秒）",
+  "strengths": ["NASA/JPL の公式の想像図と、探査機ジュノーが撮ったエウロパの実写", "打ち上げ前のロケットの実写", "番号つき3つの理由", "距離・重さ・年が大きく出て音なしでも分かる"],
+  "weaknesses": ["探査機の画は想像図が中心（想像図と表示）", "動く映像は地球と星空の2本だけ", "エウロパの画が長め"],
+  "visualImpactAssessment": "地球の前を通る探査機の画と NASA の公式画像で、宇宙の題材として止まる理由がある",
+  "notes": ["生命がいるとは言っていない（材料があるかを調べる）", "想像図はすべて画面に「想像図」と出している"]
+}

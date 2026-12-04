@@ -1,0 +1,254 @@
+{
+  "id": "space-clipper-flyby-20261204",
+  "voice": {
+    "speaker": 31,
+    "name": "義奏 カナ",
+    "engine": "sbv2",
+    "model": "Kana-Giso",
+    "speakerName": "義奏 カナ",
+    "length": 0.83,
+    "credit": "",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.22,
+  "captionColor": "#1e3a8a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -20
+  },
+  "pronunciation": {
+    "エウロパ": "エウロパ",
+    "3,228km": "さんぜんにひゃくにじゅうはちキロ",
+    "6,000kg": "ろくせんキロ",
+    "9つ": "ここのつ",
+    "2030年": "にせんさんじゅうねん",
+    "重力": "じゅうりょく",
+    "探査機": "たんさき",
+    "木星": "もくせい",
+    "衛星": "えいせい",
+    "燃料": "ねんりょう",
+    "殻": "から",
+    "深宇宙": "しんうちゅう"
+  },
+  "footage": {
+    "earth": {
+      "query": "earth from space rotating"
+    },
+    "stars": {
+      "query": "stars space galaxy slow"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "flyby"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "木星へ向かう探査機が、",
+          "image": "c1.jpg"
+        },
+        {
+          "text": "地球に戻ってきました。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "flyby"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "日本時間の4日朝、",
+          "image": "earth.mp4"
+        },
+        {
+          "text": "NASAのエウロパ・"
+        },
+        {
+          "text": "クリッパーが、"
+        },
+        {
+          "text": "地球から"
+        },
+        {
+          "text": "3,228kmを"
+        },
+        {
+          "text": "通過しました。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "biggest"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "NASAが",
+          "image": "f1.jpg"
+        },
+        {
+          "text": "深宇宙へ送った、"
+        },
+        {
+          "text": "最大の探査機です。"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "なぜ、わざわざ",
+          "image": "stars.mp4"
+        },
+        {
+          "text": "地球に寄ったのか。"
+        },
+        {
+          "text": "理由は3つです。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "assist"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1つ目。",
+          "image": "n1.jpg"
+        },
+        {
+          "text": "地球の重力で、"
+        },
+        {
+          "text": "速度を上げて"
+        },
+        {
+          "text": "向きを変えるため。"
+        },
+        {
+          "text": "燃料を節約できます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "test"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2つ目。",
+          "image": "n2.jpg"
+        },
+        {
+          "text": "9つの観測機器を"
+        },
+        {
+          "text": "すべて動かし、"
+        },
+        {
+          "text": "地球を使って"
+        },
+        {
+          "text": "調整するため。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "goal"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "3つ目は、",
+          "image": "n3.jpg"
+        },
+        {
+          "text": "本番に向けて。"
+        },
+        {
+          "text": "行き先は木星の衛星"
+        },
+        {
+          "text": "エウロパ。"
+        },
+        {
+          "text": "氷の下にあると"
+        },
+        {
+          "text": "考えられている海に、"
+        },
+        {
+          "text": "生命の材料があるかを"
+        },
+        {
+          "text": "調べます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "ok",
+        "arrive"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "探査機は正常で、",
+          "image": "c2.jpg"
+        },
+        {
+          "text": "木星に着くのは"
+        },
+        {
+          "text": "2030年です。"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "氷の下の海、",
+          "image": "c3.jpg"
+        },
+        {
+          "text": "あなたは何が"
+        },
+        {
+          "text": "あると思いますか？"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "production": {
+    "campaignId": "space-clipper-flyby-20261204",
+    "key": "main",
+    "requestId": "pr-space-clipper-flyby-20261204-main-202612040206",
+    "generatedFrom": "allowedFacts+creative",
+    "note": "下書き。読みやすく直したら production.mjs validate を必ず通す（fail ならナレーション・字幕・レンダリングをしない）"
+  }
+}
