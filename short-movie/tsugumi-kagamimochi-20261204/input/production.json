@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "tsugumi-kagamimochi-20261204",
-  "key": "main",
-  "requestId": "pr-tsugumi-kagamimochi-20261204-main-202612040133",
-  "requestPath": "campaigns/tsugumi-kagamimochi-20261204/production/video-main.json",
-  "productionId": "tsugumi-kagamimochi-20261204",
-  "importedAt": "2026-12-04T01:33:40.510Z"
-}

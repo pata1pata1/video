@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "nagicho-crashtral-20261204",
-  "key": "main",
-  "requestId": "pr-nagicho-crashtral-20261204-main-202612040210",
-  "requestPath": "campaigns/nagicho-crashtral-20261204/production/video-main.json",
-  "productionId": "nagicho-crashtral-20261204",
-  "importedAt": "2026-12-04T02:11:03.718Z"
-}
