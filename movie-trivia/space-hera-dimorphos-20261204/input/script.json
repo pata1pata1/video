@@ -1,0 +1,368 @@
+{
+  "id": "space-hera-dimorphos-20261204",
+  "pattern": "pattern-02",
+  "title": "NASAが体当たりした小惑星の4年後｜探査機ヘラが見た「完全な混沌」",
+  "titleTop": "小惑星への体当たり",
+  "titleMain": "4年後の小惑星",
+  "titleSub": "探査機ヘラが撮影",
+  "program": "スペースファミリー",
+  "asOf": "2026年12月4日時点",
+  "voice": {
+    "speaker": 31,
+    "speakerName": "義奏 カナ",
+    "engine": "sbv2",
+    "model": "Kana-Giso",
+    "length": 0.83,
+    "credit": ""
+  },
+  "bgm": {
+    "file": "bgm/space-calm-pad-01.wav",
+    "belowVoiceDb": 20
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "pronunciation": {
+    "ディモルフォス": "ディモルフォス",
+    "ディディモス": "ディディモス",
+    "DART": "ダート",
+    "ESA": "イーサ",
+    "NASA": "ナサ",
+    "151m": "ひゃくごじゅういちメートル",
+    "730m": "ななひゃくさんじゅうメートル",
+    "約1km": "やくいちキロ",
+    "29km": "にじゅうきゅうキロ",
+    "2.7m": "にてんななメートル",
+    "1ピクセル": "いちピクセル",
+    "約33分": "やくさんじゅうさんぷん",
+    "最大1m": "さいだいいちメートル",
+    "数百個": "すうひゃっこ",
+    "2機": "にき",
+    "6か月": "ろっかげつ",
+    "4年後": "よねんご",
+    "10月下旬": "じゅうがつげじゅん",
+    "11月7日": "じゅういちがつなのか",
+    "11月25日": "じゅういちがつにじゅうごにち",
+    "2022年": "にせんにじゅうにねん",
+    "葉巻": "はまき",
+    "混沌": "こんとん",
+    "公転": "こうてん",
+    "一つ目": "ひとつめ",
+    "二つ目": "ふたつめ",
+    "三つ目": "みっつめ",
+    "四つ目": "よっつめ",
+    "五つ目": "いつつめ",
+    "惑星防衛": "わくせいぼうえい"
+  },
+  "media": {
+    "stars": {
+      "query": "starfield space slow stars"
+    },
+    "earth": {
+      "query": "earth from space rotating"
+    },
+    "rocks": {
+      "query": "asteroid rocks floating space"
+    },
+    "crater": {
+      "query": "（Commons：ESA Hera）"
+    },
+    "crater_crop": {
+      "query": "（Commons：ESA Hera）"
+    },
+    "didymos": {
+      "query": "（Commons：ESA Hera）"
+    },
+    "beforeafter": {
+      "query": "（Commons）"
+    },
+    "dart_art": {
+      "query": "（Commons：NASA）"
+    },
+    "dart_team": {
+      "query": "（Commons：NASA）"
+    },
+    "footprint": {
+      "query": "（Commons：NASA）"
+    },
+    "dimo_hires": {
+      "query": "（Commons：NASA）"
+    },
+    "card_size": {
+      "query": "（自作：数字）"
+    },
+    "card_33": {
+      "query": "（自作：数字）"
+    },
+    "card_29": {
+      "query": "（自作：数字）"
+    }
+  },
+  "roster": [],
+  "thumbnails": [],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "kind": "hook",
+          "factIds": [
+            "dart",
+            "hera"
+          ],
+          "visual": {
+            "footage": "beforeafter",
+            "headline": {
+              "title": "上：2022年 下：2026年"
+            }
+          },
+          "text": "NASA が体当たりした小惑星。4年後に見に行ったら、こうなっていました。"
+        },
+        {
+          "id": "o2",
+          "kind": "fact",
+          "factIds": [
+            "why"
+          ],
+          "visual": {
+            "footage": "stars"
+          },
+          "text": "これは、地球に向かう小惑星の進路を変えられるかを確かめる、惑星防衛の実験です。使ったのは、地球に危険のない小惑星です。",
+          "notice": true
+        },
+        {
+          "id": "o3",
+          "kind": "fact",
+          "factIds": [
+            "photo"
+          ],
+          "visual": {
+            "footage": "crater"
+          },
+          "text": "撮影したのは、ESA の探査機ヘラ。画像は、11月25日に公開されました。"
+        },
+        {
+          "id": "o4",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "earth"
+          },
+          "text": "何が起きていたのか。5つのポイントで見ていきます。最後に、まだ分かっていない謎もあります。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "2022年の体当たり",
+      "lines": [
+        {
+          "id": "c1a",
+          "kind": "fact",
+          "factIds": [
+            "dart"
+          ],
+          "visual": {
+            "footage": "dart_art",
+            "headline": {
+              "title": "① 2022年 DARTが体当たり（想像図）"
+            }
+          },
+          "text": "一つ目。2022年、NASA の探査機 DART が、ディモルフォスという小惑星に、わざと体当たりしました。"
+        },
+        {
+          "id": "c1b",
+          "kind": "fact",
+          "factIds": [
+            "size"
+          ],
+          "visual": {
+            "footage": "card_size"
+          },
+          "text": "ぶつけた相手のディモルフォスは、直径151m。親の小惑星ディディモスは直径730mで、2つは平均約1km離れて回っています。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "公転が変わった",
+      "lines": [
+        {
+          "id": "c2a",
+          "kind": "fact",
+          "factIds": [
+            "orbit"
+          ],
+          "visual": {
+            "footage": "card_33",
+            "headline": {
+              "title": "② 公転の時間が約33分短く"
+            }
+          },
+          "text": "二つ目。報道によると、この体当たりで、小さい方の小惑星がディディモスの周りを回る時間が、約33分短くなりました。"
+        },
+        {
+          "id": "c2b",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "dart_team"
+          },
+          "text": "では、ぶつかった小惑星は、その後どうなったのか。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "ヘラが到着",
+      "lines": [
+        {
+          "id": "c3a",
+          "kind": "fact",
+          "factIds": [
+            "hera"
+          ],
+          "visual": {
+            "footage": "didymos",
+            "headline": {
+              "title": "③ 探査機ヘラが10月下旬に到着"
+            }
+          },
+          "text": "三つ目。それを確かめに行ったのが、ESA の探査機ヘラ。10月下旬に到着しました。"
+        },
+        {
+          "id": "c3b",
+          "kind": "fact",
+          "factIds": [
+            "photo"
+          ],
+          "visual": {
+            "footage": "card_29"
+          },
+          "text": "11月7日に、29km離れたところから撮影。1ピクセルが2.7mという、細かい画像です。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "はっきり写ったクレーター",
+      "lines": [
+        {
+          "id": "c4a",
+          "kind": "fact",
+          "factIds": [
+            "crater"
+          ],
+          "visual": {
+            "footage": "crater_crop",
+            "headline": {
+              "title": "④ はっきり写ったクレーター"
+            }
+          },
+          "text": "四つ目。ディモルフォスには、DART が作ったクレーターが、はっきり写っていました。"
+        },
+        {
+          "id": "c4b",
+          "kind": "fact",
+          "factIds": [
+            "crater"
+          ],
+          "visual": {
+            "footage": "beforeafter"
+          },
+          "text": "競技場ほどの大きさの、平らになった領域もできていました。中心には、葉巻のような形の構造もあります。"
+        },
+        {
+          "id": "c4c",
+          "kind": "fact",
+          "factIds": [
+            "quote"
+          ],
+          "visual": {
+            "footage": "footprint"
+          },
+          "text": "報道によると、主任研究者は、巨大なクレーターだが、天体は壊れなかった、と話しています。"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "chapter",
+      "number": 5,
+      "heading": "完全な混沌",
+      "lines": [
+        {
+          "id": "c5a",
+          "kind": "fact",
+          "factIds": [
+            "chaos"
+          ],
+          "visual": {
+            "footage": "rocks",
+            "headline": {
+              "title": "⑤ 回転が乱れ 岩が数百個（イメージ）"
+            }
+          },
+          "text": "五つ目。報道によると、ディモルフォスの回転は大きく乱れ、最大1mほどの岩の塊が、数百個も周りを漂っています。"
+        },
+        {
+          "id": "c5b",
+          "kind": "fact",
+          "factIds": [
+            "quote"
+          ],
+          "visual": {
+            "footage": "crater"
+          },
+          "text": "報道によると、計画責任者は、この様子を、完全な混沌と表現しています。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e1",
+          "kind": "fact",
+          "factIds": [
+            "next"
+          ],
+          "visual": {
+            "footage": "didymos"
+          },
+          "text": "報道によると、今後は小型衛星2機を放ち、表面や密度、内部を調べます。調査は6か月続きます。"
+        },
+        {
+          "id": "e2",
+          "kind": "unknown",
+          "factIds": [],
+          "visual": {
+            "footage": "crater_crop"
+          },
+          "text": "中心の葉巻のような構造が何なのかは、まだ分かっていません。"
+        },
+        {
+          "id": "e3",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "earth"
+          },
+          "text": "小惑星の進路を変える技術。あなたは、どう思いますか。コメントで教えてください。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "t1.jpg",
+      "category": "footage",
+      "layout": "before-after-panel",
+      "realness": "subject",
+      "description": "DART 前（2022年）とヘラ後（2026年）のディモルフォスの比較画像（Commons）。背景は Pexels の星雲（イメージ）をぼかしたもの",
+      "onScreenText": [
+        "体当たりした小惑星",
+        "4年後こうなった"
+      ]
+    },
+    {
+      "file": "t2.jpg",
+      "category": "footage",
+      "layout": "photo-panel",
+      "realness": "subject",
+      "description": "DART の想像図（NASA）。背景は Pexels の星雲（イメージ）をぼかしたもの",
+      "onScreenText": [
+        "2022年",
+        "わざと体当たり"
+      ]
+    },
+    {
+      "file": "t3.jpg",
+      "category": "footage",
+      "layout": "photo-panel",
+      "realness": "subject",
+      "description": "ヘラが撮影したディディモスとディモルフォス（ESA）。背景は Pexels の星雲（イメージ）をぼかしたもの",
+      "onScreenText": [
+        "4年後に撮影",
+        "探査機ヘラ"
+      ]
+    },
+    {
+      "file": "t4.jpg",
+      "category": "footage",
+      "layout": "photo-panel",
+      "realness": "subject",
+      "description": "ヘラの画像の拡大（ESA）。背景は Pexels の星雲（イメージ）をぼかしたもの",
+      "onScreenText": [
+        "写っていたのは",
+        "巨大なクレーター"
+      ]
+    },
+    {
+      "file": "t5.jpg",
+      "category": "footage",
+      "layout": "photo-panel",
+      "realness": "subject",
+      "description": "ヘラが撮影したディディモスの接近画像（ESA）。背景は Pexels の星雲（イメージ）をぼかしたもの",
+      "onScreenText": [
+        "計画責任者いわく",
+        "完全な混沌"
+      ]
+    },
+    {
+      "file": "t6.jpg",
+      "category": "footage",
+      "layout": "before-after-panel",
+      "realness": "subject",
+      "description": "前後比較の画像（Commons）。背景は Pexels の星雲（イメージ）をぼかしたもの",
+      "onScreenText": [
+        "何が起きていたのか",
+        "続きは本編で"
+      ]
+    },
+    {
+      "file": "earth.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "宇宙から見た地球（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "rocks.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "岩だらけの天体の表面（Pexels・CG のイメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "stars.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "星雲（Pexels・CG のイメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

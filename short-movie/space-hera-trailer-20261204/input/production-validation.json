@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-04T10:11:58.361Z",
+  "requestId": "pr-space-hera-dimorphos-20261204-trailer-202612040930",
+  "scriptSha256": "40b064675afe734de56507292408a588ac21288063854dee53460890f366404a",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：orbit・size・photo・chaos・next・why"
+    ],
+    "blockingWarnings": []
+  }
+}

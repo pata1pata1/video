@@ -1,0 +1,123 @@
+{
+  "maxAttempts": 3,
+  "latest": {
+    "attempt": 1,
+    "gate": "pass",
+    "overallQuality": 92,
+    "scores": {
+      "visualStrength": 85,
+      "hookQuality": 75,
+      "visualPacing": 100,
+      "onScreenTextLoad": 100,
+      "duration": 100,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "structure": 90
+    },
+    "escalation": null
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-04T10:19:54.659Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 92,
+      "scores": {
+        "visualStrength": 85,
+        "hookQuality": 75,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "structure": 90
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 75,
+          "findings": [
+            "冒頭が 29 秒（pattern の目安 15 秒の 1.5 倍まで）"
+          ],
+          "fixes": [
+            "冒頭 3 秒はこの出来事の一番強い映像・写真と結論の1文。タイトル画面・イメージ映像・「今回は〜」で始めない"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 85,
+          "findings": [
+            "目視：冒頭0秒は体当たりの前（2022年・DART）と後（2026年・ヘラ）の本物の小惑星の比較画像。見出しの札は『上：2022年 下：2026年』",
+            "目視：主役のディモルフォス・ディディモスは ESA のヘラの実際の観測画像（Commons、CC BY-SA 3.0 IGO / CC BY 4.0）を切り出して大きく見せ、加工はしていない",
+            "目視：DART は NASA の想像図（札に『想像図』と表示）と、管制室の実際の写真・DART の衝突地点の画像（パブリックドメイン）",
+            "目視：大きさ・33分・29km/2.7m は自作の数字カード。大きさのカードは四角の比較で『形は実際とは違います』と注記",
+            "目視：星雲・地球・漂う岩は Pexels のイメージ映像（漂う岩の札に『イメージ』と表示）",
+            "目視：宇宙の画像なので黒い背景が多く、静止画の時間が長め"
+          ],
+          "fixes": [
+            "この出来事そのものの映像・公式素材・報道写真（権利と出典を確認）を探す。イメージ映像と図だけで構成しない"
+          ],
+          "evidence": {
+            "judgmentSource": "measured+claude-review",
+            "realFootageRatio": 1,
+            "eventRatio": 0.7526584224346923,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 90,
+          "findings": [
+            "タイトルが 34 字（32 字まで。結論か一番の驚きを先に）"
+          ],
+          "fixes": [
+            "pattern の構成（opening・chapter × N・ending）・注意書きの位置・タイトルの長さ・サムネイルをそろえる"
+          ]
+        }
+      },
+      "reviewNotes": [
+        "冒頭0秒は体当たりの前（2022年・DART）と後（2026年・ヘラ）の本物の小惑星の比較画像。見出しの札は『上：2022年 下：2026年』",
+        "主役のディモルフォス・ディディモスは ESA のヘラの実際の観測画像（Commons、CC BY-SA 3.0 IGO / CC BY 4.0）を切り出して大きく見せ、加工はしていない",
+        "DART は NASA の想像図（札に『想像図』と表示）と、管制室の実際の写真・DART の衝突地点の画像（パブリックドメイン）",
+        "大きさ・33分・29km/2.7m は自作の数字カード。大きさのカードは四角の比較で『形は実際とは違います』と注記",
+        "星雲・地球・漂う岩は Pexels のイメージ映像（漂う岩の札に『イメージ』と表示）",
+        "宇宙の画像なので黒い背景が多く、静止画の時間が長め"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "measured+claude-review",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "20d7905be959215888e9578dfaefccf2c64fa06e498fd53d57633fbeb205a2ec",
+      "escalation": null
+    }
+  ]
+}
