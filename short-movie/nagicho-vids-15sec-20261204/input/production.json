@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "nagicho-vids-15sec-20261204",
-  "key": "main",
-  "requestId": "pr-nagicho-vids-15sec-20261204-main-202612040909",
-  "requestPath": "campaigns/nagicho-vids-15sec-20261204/production/video-main.json",
-  "productionId": "nagicho-vids-15sec-20261204",
-  "importedAt": "2026-12-04T09:10:24.042Z"
-}
