@@ -1,7 +1,7 @@
 import { loadFont } from "@remotion/google-fonts/NotoSansJP";
 import { useMemo } from "react";
 import { AbsoluteFill, Easing, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { CAPTION_CENTER, CAPTION_CENTER_MID, CAPTION_MAX_FONT, CAPTION_MAX_WIDTH, CAPTION_MID_MAX_FONT, CAPTION_MID_MAX_WIDTH, FULL_FRAME, MID_SHADE, HEIGHT, MAX_ZOOM, PANEL, TOP_SHADE, VIDEO_BAND_BOX, VIDEO_PANEL, WIDTH } from "./layout";
+import { CAPTION_CENTER, CAPTION_CENTER_FULL, CAPTION_CENTER_MID, FULL_SHADE, CAPTION_MAX_FONT, CAPTION_MAX_WIDTH, CAPTION_MID_MAX_FONT, CAPTION_MID_MAX_WIDTH, FULL_FRAME, MID_SHADE, HEIGHT, MAX_ZOOM, PANEL, VIDEO_BAND_BOX, VIDEO_PANEL, WIDTH } from "./layout";
 
 const { fontFamily } = loadFont("normal", { weights: ["900"] });
 
@@ -182,8 +182,8 @@ const VideoFrame: React.FC<{ options: Options }> = ({ options }) => {
 // Always at the same place (CAPTION_CENTER), at most 2 lines, never moved per image.
 // rough text width in em: half-width characters are narrower
 const ems = (line: string) => [...line].reduce((w, ch) => w + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
-const Telop: React.FC<{ text: string; color: string; mid?: boolean }> = ({ text, color, mid }) => {
-  const center = mid ? CAPTION_CENTER_MID : CAPTION_CENTER;
+const Telop: React.FC<{ text: string; color: string; mid?: boolean; full?: boolean }> = ({ text, color, mid, full }) => {
+  const center = mid ? CAPTION_CENTER_MID : full ? CAPTION_CENTER_FULL : CAPTION_CENTER;
   const fontSize = Math.min(mid ? CAPTION_MID_MAX_FONT : CAPTION_MAX_FONT, Math.floor((mid ? CAPTION_MID_MAX_WIDTH : CAPTION_MAX_WIDTH) / Math.max(...text.split("\n").map(ems))));
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -243,11 +243,11 @@ export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
       {mid ? (
         <div style={{ position: "absolute", left: 0, top: MID_SHADE.top, width: WIDTH, height: MID_SHADE.height, background: `linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,${MID_SHADE.from}) 30%,rgba(0,0,0,${MID_SHADE.from}) 70%,rgba(0,0,0,0))` }} />
       ) : options.frame === "full" ? (
-        <div style={{ position: "absolute", left: 0, top: 0, width: WIDTH, height: TOP_SHADE.height, background: `linear-gradient(180deg,rgba(0,0,0,${TOP_SHADE.from}),rgba(0,0,0,0))` }} />
+        <div style={{ position: "absolute", left: 0, top: FULL_SHADE.top, width: WIDTH, height: FULL_SHADE.height, background: `linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,${FULL_SHADE.from}) 30%,rgba(0,0,0,${FULL_SHADE.from}) 70%,rgba(0,0,0,0))` }} />
       ) : null}
       {cards.map((c, i) => (
         <Sequence key={i} from={f(c.start)} durationInFrames={(i < cards.length - 1 ? f(c.end) : totalFrames) - f(c.start)}>
-          <Telop text={c.text} color={color} mid={mid} />
+          <Telop text={c.text} color={color} mid={mid} full={options.frame === "full"} />
         </Sequence>
       ))}
     </AbsoluteFill>

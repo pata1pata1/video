@@ -42,6 +42,14 @@ export const TOP_SHADE = { height: 440, from: 0.6 };
  * 字幕を画面の中ほどに大きく出す（script.json "caption": "center"、2026-12-03 ユーザー指示「字幕をもっと目立つ位置に」、セット01・02）。
  * 全画面型と組み合わせる。カードの見出し（y 1170〜1400）・番号（y 250〜650）と重ならない高さ。上の暗いグラデーションの代わりに字幕の後ろを薄く暗くする。
  */
+/**
+ * 全画面型の上の字幕（"caption" を書かないとき）の高さ（2026-12-05 ユーザー指示「字幕の位置が高すぎると見にくい。スマホだとカメラの部分にかぶる。人間が自然に見れる位置に」）。
+ * 画面の上 1/4 にはスマホのカメラ・時計・Shorts の検索とメニューのアイコンが重なるので、字幕の中心は y 540（画面の上から約28%）。
+ * 番号・数字の画（y 250〜650）を入れるカードでは "caption": "center" か、番号の位置をずらす。後ろは y 330〜760 を薄く暗くする。
+ */
+export const CAPTION_CENTER_FULL = { x: 540, y: 540 };
+export const FULL_SHADE = { top: 300, height: 500, from: 0.42 };
+
 export const CAPTION_CENTER_MID = { x: 540, y: 930 };
 export const CAPTION_MID_MAX_FONT = 104;
 export const CAPTION_MID_MAX_WIDTH = 980;
