@@ -29,6 +29,7 @@ YouTube向け解説・雑学動画（横1920×1080・30fps、VOICEVOXナレー�
 - 16本目「旺旺虐殺事件／中国国内の活動家が語る「中国内の状況」」（`wangwang-china-voice`）：2026-11-20にYouTubeへ投稿済み（https://youtu.be/EtkiXM8Cdmg ）。専用ファイルは同じ日に `video:cleanup` で削除済み（台本・投稿メモはGitにコミットしていないので残っていない）。pattern-01。台本はInstagram（ogamiki50）様の投稿の文字起こし（ユーザー提供）で、文は変えず、【01】などの番号と繰り返しの見出しは入れなかった。画面の左上に「Instagram（ogamiki50）様の投稿より引用」を出した（台本の `quoteCredit`）。民族をひとくくりにする2か所は、ユーザーの指示で文字を〇にして、その部分を無音にした（台本の行の `"mute": true`。共通remotionの cli.mjs）。画像は「旺旺」で探した実際の画像9枚（BBC中文の報道映像・タイムズスクエアと広州の広告・瀋陽の通知・大阪と道頓堀・日比谷の告知。権利は不明のまま、ユーザーが全部使うと判断）とPexelsの映像。BGMは `bgm/微かな光.mp3`（「微かな光(Tiny Lights)」written by 蒲鉾さちこ(Kamaboko Sachiko)。音源のメタデータで確認、配布元の表記は未確認。ユーザーの判断で残している）。サムネイルは、ユーザーが見せたChatGPTの見本をもとに新しい形 `"layout": "split"` を作った（pattern-01 README「サムネイル」）
 - **pattern-01〜03 の改定（2026-11-20、改善 A〜F・ユーザー承認）**：冒頭 3 秒に題材そのものの一番強い画とフック（タイトル画面・前置き・イメージ映像で始めない）、注意書きは省略せず 30 秒以内（台本の文に `notice: true`）、尺は pattern で固定しない（content-ops の production decide-format の長さが目標。config.json は `durationRangeSeconds` の範囲だけ）、読み上げを速く（pattern-01 1.20・pattern-02/03 1.15、leadIn 0.3）、タイトルは 32 字以内で誇張しない。品質ゲートは long-v2。回帰fixture `mt-engine-test` は台本で改定前の声と間（0.95・leadIn 0.8 など）を固定して、共通エンジンの比較を変えない。各 pattern の README「2026-11-20 改定」
 - 確認用の動画 `p01-preview`（2026-11-06、公開しない）：新 pattern-01 の見た目の確認用。2026-11-07 に削除した（ユーザー承認）。ライカの台本とベース動画（`image/` の提供素材）も同じ日に削除した
+- **効果音（2026-12-05、ニュースMT 専用）**：台本の `"sfx": [{ "sound": "news-mt/boom-low", "scene": "<id>" | "line": "<id>" | "at": <秒>, "offset": -0.3, "gainDb": <dB> }]`。時刻は narration.json の場面・行の始まり＋offset（既定 −0.3 秒＝声の直前）。gainDb を書かなければ `sfx/<set>/sfx.json` の既定。共通remotion の encode でナレーション＋BGM の上に混ぜる（`mixSfxCues`）。sfx がない台本は今までと同じ音。音の一覧と使いどころは `sfx/news-mt/sfx.json`、選び方は content-ops の `workspaces/news-mt/creative-rules.md`「効果音」
 - `bgm/パステルハウス.mp3` は残している（台本の`bgm`で指定すれば使える。クレジット「パステルハウス written by かずち」）
 
 ## content-ops の制作依頼（news-long、2026-11-20）
@@ -57,6 +58,7 @@ src/                        Remotion のコンポーネント（pattern・timeli
 src/pattern.ts              パターンの設定を読む（新しいパターンを作ったらここに足す）
 scripts/mt.mjs              制作コマンドの入口 → scripts/lib/engine.mjs → ../../remotion/src/video-types/movie-trivia/（実装）
 bgm/                        パターンが使う共通BGM（Git管理外）
+sfx/<set>/                  セット専用の効果音（WAV は Git 管理外、`make-sfx.sh` で作り直す。`sfx.json` に用途と既定の音量）
 <id>/                       動画1本のフォルダ（共通remotionの動画プロジェクト。project.json で作成・完成・公開・削除を管理）
   input/script.json         台本（正本）。"pattern"、title系の文言、media{キー:{query}}、scenes[]（opening / chapter / ending）→ lines[]、各lineの visual、読み替え表、thumbnails[]
   input/diagrams.tsx        その動画の図解
