@@ -1,0 +1,12 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    { "file": "t1.jpg", "category": "footage", "layout": "photo-panel", "realness": "subject", "description": "ボイジャーの想像図（NASA/JPL）。背景は同じ画像をぼかしたもの", "onScreenText": ["人類で一番遠い探査機"] },
+    { "file": "t2.jpg", "category": "footage", "layout": "photo-panel", "realness": "subject", "description": "NASA の深宇宙アンテナ（ゴールドストーン、NASA/JPL）", "onScreenText": ["電波が届くまで"] },
+    { "file": "t3.jpg", "category": "footage", "layout": "photo-panel", "realness": "subject", "description": "ボイジャー1号の打ち上げ（1977年、NASA）", "onScreenText": ["1977年"] },
+    { "file": "t4.jpg", "category": "chart", "layout": "photo-panel", "realness": "subject", "description": "自作の数字カード：1光日＝約259億km（NASA の発表）", "onScreenText": ["約259億km", "1光日"] },
+    { "file": "t5.jpg", "category": "footage", "layout": "photo-panel", "realness": "subject", "description": "NASA の深宇宙アンテナ（キャンベラ、NASA/JPL-Caltech）", "onScreenText": ["記録が来ない"] },
+    { "file": "t6.jpg", "category": "footage", "layout": "photo-panel", "realness": "subject", "description": "ボイジャーのゴールデンレコード（NASA/JPL）", "onScreenText": [] },
+    { "file": "stars.mp4", "category": "footage", "layout": "full-bleed", "realness": "generic-real", "description": "星雲（Pexels・CG のイメージ）", "onScreenText": [], "motion": true }
+  ]
+}

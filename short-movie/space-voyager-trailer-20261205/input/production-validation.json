@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-05T00:15:20.230Z",
+  "requestId": "pr-space-voyager-lightday-20261205-trailer-202612042354",
+  "scriptSha256": "2cf6bd8650dfb7d8faa12dc0aa94fe9f40c3f7d6efb238cd99a34b4aaed40313",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：distance・interstellar・power・record"
+    ],
+    "blockingWarnings": []
+  }
+}
