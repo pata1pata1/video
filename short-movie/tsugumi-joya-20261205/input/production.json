@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "tsugumi-joya-20261205",
-  "key": "main",
-  "requestId": "pr-tsugumi-joya-20261205-main-202612042304",
-  "requestPath": "campaigns/tsugumi-joya-20261205/production/video-main.json",
-  "productionId": "tsugumi-joya-20261205",
-  "importedAt": "2026-12-04T23:04:46.588Z"
-}

@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "space-voyager-lightday-20261205",
-  "key": "trailer",
-  "requestId": "pr-space-voyager-lightday-20261205-trailer-202612042354",
-  "requestPath": "campaigns/space-voyager-lightday-20261205/production/video-trailer.json",
-  "productionId": "space-voyager-trailer-20261205",
-  "importedAt": "2026-12-05T00:14:20.596Z"
-}
