@@ -29,11 +29,11 @@ const PATTERN = /^pattern-\d+$/;
 const patternExists = (/** @type {string} */ t) => PATTERN.test(t) && fs.existsSync(path.join(MOVIE_TRIVIA_ROOT, "patterns", t, "config.json"));
 /**
  * この consumer が受けられる依頼：news-long → movie-trivia、patterns/ にある pattern（新しい pattern も入る）。
- * story-long（2026-11-22、セット02 つぐみの開運チャンネルの横長）：pattern-02 をそのまま使い、声と BGM は台本の voice・bgm で変える（新しいエンジン・pattern は作らない）。
+ * story-long（2026-11-22、セット02 つぐみの開運チャンネルの横長）：pattern-02 をそのまま使い、声と BGM は台本の voice・bgm で変える（新しいエンジン・pattern は作らない）。（2026-12-07：セット04 の pattern-05〈女性講師のレッスン、描画は pattern-02 と同じ〉も可）
  */
 export const SUPPORTED = {
   "news-long": { targetProject: "movie-trivia", orientation: /** @type {const} */ ("landscape"), templates: patternExists },
-  "story-long": { targetProject: "movie-trivia", orientation: /** @type {const} */ ("landscape"), templates: (/** @type {string} */ t) => t === "pattern-02" && patternExists(t) },
+  "story-long": { targetProject: "movie-trivia", orientation: /** @type {const} */ ("landscape"), templates: (/** @type {string} */ t) => (t === "pattern-02" || t === "pattern-05") && patternExists(t) },
   // ヒーリング音楽の長尺（2026-11-23、セット02）：語りなし。動画の中身は input/healing.json、組み立ては scripts/healing.mjs（ffmpeg）、品質ゲートは healing-v1
   "healing-long": { targetProject: "movie-trivia", orientation: /** @type {const} */ ("landscape"), templates: (/** @type {string} */ t) => t === HEALING_TEMPLATE },
 };

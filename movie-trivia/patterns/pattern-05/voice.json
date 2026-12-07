@@ -1,0 +1,17 @@
+{
+  "engine": "VOICEVOX",
+  "engineUrl": "http://127.0.0.1:50021",
+  "speaker": 13,
+  "speakerName": "雪代 香乃",
+  "style": "ノーマル",
+  "speedScale": 1.15,
+  "timing": {
+    "leadIn": 0.3,
+    "linePause": 0.3,
+    "scenePause": 0.8,
+    "tailOut": 2
+  },
+  "credit": "",
+  "tempoNote": "2026-11-20 改善 D：VOICEVOX で同じ文を合成して確認（青山龍星 1.15＝約5.8字/秒、四国めたん 1.20＝約6.1字/秒。品質ゲートの 5.5〜9.0 字/秒の中）。冒頭の無音 leadIn は 0.3 秒",
+  "creditNote": "セット04 の声は Style-Bert-VITS2 の雪代 香乃（商用利用OK・クレジット不要。台本の voice で engine sbv2・model Kano-Yukishiro・length 0.85 を指定）"
+}

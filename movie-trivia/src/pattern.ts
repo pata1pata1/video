@@ -21,6 +21,11 @@ import design04 from "../patterns/pattern-04/design.json";
 import subtitle04 from "../patterns/pattern-04/subtitle.json";
 import thumbnail04 from "../patterns/pattern-04/thumbnail.json";
 import voice04 from "../patterns/pattern-04/voice.json";
+import config05 from "../patterns/pattern-05/config.json";
+import design05 from "../patterns/pattern-05/design.json";
+import subtitle05 from "../patterns/pattern-05/subtitle.json";
+import thumbnail05 from "../patterns/pattern-05/thumbnail.json";
+import voice05 from "../patterns/pattern-05/voice.json";
 
 /** The settings every pattern has: keys found in both A and B, nested. */
 type Common<A, B> = A extends readonly unknown[] ? A : A extends object ? (B extends object ? { [K in keyof A & keyof B]: Common<A[K], B[K]> } : A) : A;
@@ -115,6 +120,7 @@ const PATTERNS: Record<string, Pattern> = {
   "pattern-02": { config: config02, design: design02, subtitle: subtitle02, thumbnail: thumbnail02, voice: voice02 },
   "pattern-03": { config: config03, design: design03, subtitle: subtitle03, thumbnail: thumbnail03, voice: voice03 },
   "pattern-04": { config: config04, design: design04, subtitle: subtitle04, thumbnail: thumbnail04, voice: voice04 },
+  "pattern-05": { config: config05, design: design05, subtitle: subtitle05, thumbnail: thumbnail05, voice: voice05 },
 };
 
 const id = (script as { pattern?: string }).pattern;
