@@ -27,6 +27,8 @@ type Options = {
   panel?: typeof PANEL;
   motion?: Record<string, Motion>;
   captionColor?: string;
+  /** Fill color of caption words written as {…} (2026-12-07). Default: yellow. */
+  captionAccent?: string;
   /** "center": big captions in the middle of the screen (sets 01 and 02, 2026-12-03). Default: the top band. */
   caption?: "top" | "center";
   video?: Video;
@@ -181,8 +183,17 @@ const VideoFrame: React.FC<{ options: Options }> = ({ options }) => {
 // Vrew-style telop: white bold gothic with a thick colored outline, pops in small → full size.
 // Always at the same place (CAPTION_CENTER), at most 2 lines, never moved per image.
 // rough text width in em: half-width characters are narrower
-const ems = (line: string) => [...line].reduce((w, ch) => w + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
-const Telop: React.FC<{ text: string; color: string; mid?: boolean; full?: boolean }> = ({ text, color, mid, full }) => {
+const ems = (line: string) => [...line].reduce((w, ch) => w + (/[{}]/.test(ch) ? 0 : /[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
+// {…} in a caption = words filled with the accent color (2026-12-07); the rest stays white.
+const painted = (text: string, accent: string) =>
+  text.split(/(\{[^}]*\})/u).filter(Boolean).map((part, i) =>
+    part.startsWith("{") && part.endsWith("}") ? (
+      <span key={i} style={{ color: accent }}>{part.slice(1, -1)}</span>
+    ) : (
+      <React.Fragment key={i}>{part}</React.Fragment>
+    ),
+  );
+const Telop: React.FC<{ text: string; color: string; accent: string; mid?: boolean; full?: boolean }> = ({ text, color, accent, mid, full }) => {
   const center = mid ? CAPTION_CENTER_MID : full ? CAPTION_CENTER_FULL : CAPTION_CENTER;
   const fontSize = Math.min(mid ? CAPTION_MID_MAX_FONT : CAPTION_MAX_FONT, Math.floor((mid ? CAPTION_MID_MAX_WIDTH : CAPTION_MAX_WIDTH) / Math.max(...text.split("\n").map(ems))));
   const frame = useCurrentFrame();
@@ -213,7 +224,7 @@ const Telop: React.FC<{ text: string; color: string; mid?: boolean; full?: boole
           filter: "drop-shadow(0 4px 6px rgba(0,0,0,0.6))",
         }}
       >
-        {text}
+        {painted(text, accent)}
       </div>
     </AbsoluteFill>
   );
@@ -247,7 +258,7 @@ export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
       ) : null}
       {cards.map((c, i) => (
         <Sequence key={i} from={f(c.start)} durationInFrames={(i < cards.length - 1 ? f(c.end) : totalFrames) - f(c.start)}>
-          <Telop text={c.text} color={color} mid={mid} full={options.frame === "full"} />
+          <Telop text={c.text} color={color} accent={options.captionAccent ?? "#ffe14d"} mid={mid} full={options.frame === "full"} />
         </Sequence>
       ))}
     </AbsoluteFill>

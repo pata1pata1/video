@@ -23,13 +23,14 @@ const readingOf = (script) => {
 // most even split (an item number「2つ目」always gets its own line) (「スマホで無料で／使えるように」). A line break written in
 // the script ("\n") is kept as is.
 export const CAPTION_LINE_MAX = 10;
-const ems = (t) => [...t].reduce((w, ch) => w + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
+// {…} in a caption marks words shown in the accent color (2026-12-07 user: 字幕の色も全部同じじゃなくてもいい); the braces take no width.
+const ems = (t) => [...t].reduce((w, ch) => w + (/[{}]/.test(ch) ? 0 : /[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
 const PARTICLE = /[でにはがをのともてへやばだ]/u;
 export function breakCaption(raw) {
   const clean = (t) => t.replace(/[、。]/g, "");
   if (raw.includes("\n")) return raw.split("\n").map(clean).join("\n");
   // an item number starts its own line (「2つ目、願いが叶ったら」→ 2 lines)
-  const ord = raw.match(/^(\d+つ[目め])、(.+)$/u);
+  const ord = raw.match(/^(\{?\d+つ[目め]\}?)、(.+)$/u);
   if (ord) return clean(ord[1]) + "\n" + clean(ord[2]);
   if (ems(clean(raw)) <= CAPTION_LINE_MAX) return clean(raw);
   const chars = [...raw];
@@ -40,6 +41,8 @@ export function breakCaption(raw) {
     if (!comma && !PARTICLE.test(prev)) continue;
     if (/[ぁぃぅぇぉっゃゅょゎー、。？！?!]/u.test(next)) continue;
     if (/[\x20-\x7e]/.test(prev) && /[\x20-\x7e]/.test(next)) continue;
+    const head = chars.slice(0, i).join("");
+    if ((head.match(/{/g) ?? []).length !== (head.match(/}/g) ?? []).length) continue; // never break inside {…}
     const a = clean(chars.slice(0, i).join("")), b = clean(chars.slice(i).join(""));
     if (!a || !b) continue;
     const worst = Math.max(ems(a), ems(b));
@@ -59,7 +62,7 @@ const caption = (card) => breakCaption(card.caption ?? card.text);
 // Kept together (2 lines at once): an item number「2つ目、願いが叶ったら」, and a part shorter
 // than 3 characters (「でも、」 would only flash). When the card has its own caption, it is split
 // only if it has the same number of 、 as the text.
-const ORDINAL = /^(\d+つ[目め]|ひとつめ|ふたつめ|みっつめ|よっつめ|いつつめ|むっつめ|ななつめ|やっつめ|ここのつめ)、/u;
+const ORDINAL = /^\{?(\d+つ[目め]|ひとつめ|ふたつめ|みっつめ|よっつめ|いつつめ|むっつめ|ななつめ|やっつめ|ここのつめ)\}?、/u;
 const splitAtComma = (t) => t.match(/[^、]+(?:、+|$)/gu) ?? [t];
 function speechCards(sentence) {
   const out = [];

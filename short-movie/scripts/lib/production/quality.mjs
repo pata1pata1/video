@@ -229,9 +229,11 @@ export function scoreQuality(i) {
     const f = [], x = [];
     let s = 100;
     const S = R.subtitle;
-    const long = t.cards.filter((/** @type {any} */ c) => c.text.length > S.maxChars);
+    // {…} marks accent-colored words in Shorts captions (2026-12-07); the braces are not characters
+    const len = (/** @type {string} */ s) => s.replace(/[{}]/g, "").length;
+    const long = t.cards.filter((/** @type {any} */ c) => len(c.text) > S.maxChars);
     const fast = t.cards.filter((/** @type {any} */ c) => c.end - c.start < S.minSec || c.text.length / Math.max(0.1, c.end - c.start) > S.maxCharsPerSec);
-    if (long.length) (s -= long.length * 6), f.push(`${long.length} 枚の字幕が ${S.maxChars} 字を超える（最長 ${Math.max(...long.map((/** @type {any} */ c) => c.text.length))} 字。文字が小さくなる）`);
+    if (long.length) (s -= long.length * 6), f.push(`${long.length} 枚の字幕が ${S.maxChars} 字を超える（最長 ${Math.max(...long.map((/** @type {any} */ c) => len(c.text)))} 字。文字が小さくなる）`);
     if (fast.length) (s -= fast.length * 3), f.push(`${fast.length} 枚の字幕が短時間で切り替わる・速すぎる`);
     if (long.length) x.push(`字幕1枚は ${S.maxChars} 字以内（1行5〜12字×最大2行）。長文を一度に出さない`);
     m.subtitleReadability = { score: clamp(s), findings: f, fixes: x };
