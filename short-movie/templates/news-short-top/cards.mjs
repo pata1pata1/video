@@ -18,7 +18,37 @@ const readingOf = (script) => {
   };
 };
 // subtitles never show 、 or 。 (? and ! stay)
-const caption = (card) => (card.caption ?? card.text).replace(/[、。]/g, "");
+// A line holds at most 10 characters (2026-12-07 user: 横に10文字が限界). A longer caption is
+// split into 2 lines where a person would break it: after a particle or a 、, choosing the
+// most even split (an item number「2つ目」always gets its own line) (「スマホで無料で／使えるように」). A line break written in
+// the script ("\n") is kept as is.
+export const CAPTION_LINE_MAX = 10;
+const ems = (t) => [...t].reduce((w, ch) => w + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
+const PARTICLE = /[でにはがをのともてへやばだ]/u;
+export function breakCaption(raw) {
+  const clean = (t) => t.replace(/[、。]/g, "");
+  if (raw.includes("\n")) return raw.split("\n").map(clean).join("\n");
+  // an item number starts its own line (「2つ目、願いが叶ったら」→ 2 lines)
+  const ord = raw.match(/^(\d+つ[目め])、(.+)$/u);
+  if (ord) return clean(ord[1]) + "\n" + clean(ord[2]);
+  if (ems(clean(raw)) <= CAPTION_LINE_MAX) return clean(raw);
+  const chars = [...raw];
+  let best = null;
+  for (let i = 1; i < chars.length; i++) {
+    const prev = chars[i - 1], next = chars[i];
+    const comma = prev === "、";
+    if (!comma && !PARTICLE.test(prev)) continue;
+    if (/[ぁぃぅぇぉっゃゅょゎー、。？！?!]/u.test(next)) continue;
+    if (/[\x20-\x7e]/.test(prev) && /[\x20-\x7e]/.test(next)) continue;
+    const a = clean(chars.slice(0, i).join("")), b = clean(chars.slice(i).join(""));
+    if (!a || !b) continue;
+    const worst = Math.max(ems(a), ems(b));
+    const score = worst + (worst > CAPTION_LINE_MAX ? 100 : 0) - (comma ? 1.5 : 0);
+    if (!best || score < best.score) best = { score, text: a + "\n" + b };
+  }
+  return best ? best.text : clean(raw);
+}
+const caption = (card) => breakCaption(card.caption ?? card.text);
 
 /**
  * What to synthesize: per sentence the reading of the whole sentence, the readings of the

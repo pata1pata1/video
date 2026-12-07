@@ -10,9 +10,9 @@ export const CAPTION_BAND = { top: 60, bottom: 300 };
 /** 字幕の中心。全カット共通・画像ごとに変えない。 */
 export const CAPTION_CENTER = { x: 540, y: 175 };
 export const CAPTION_MAX_LINES = 2;
-export const CAPTION_MAX_FONT = 72;
+export const CAPTION_MAX_FONT = 92;
 /** 1行の最大幅（縁取りの分を残す）。長い行は文字を小さくして収める。 */
-export const CAPTION_MAX_WIDTH = 900;
+export const CAPTION_MAX_WIDTH = 940;
 
 /**
  * ズーム・パンを掛ける範囲（字幕帯より下の画像パネルの内側）。字幕帯とパネルの外枠は動かさない。
