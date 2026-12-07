@@ -54,11 +54,34 @@ const caption = (card) => breakCaption(card.caption ?? card.text);
  * What to synthesize: per sentence the reading of the whole sentence, the readings of the
  * text up to each card boundary (only their mora counts are used), and the silence after it.
  */
+// A caption changes where the voice pauses (2026-12-07 user: 音声が途切れる部分で字幕分けろ).
+// A card whose text has a 、 inside is shown as one caption per part, one after the other.
+// Kept together (2 lines at once): an item number「2つ目、願いが叶ったら」, and a part shorter
+// than 3 characters (「でも、」 would only flash). When the card has its own caption, it is split
+// only if it has the same number of 、 as the text.
+const ORDINAL = /^(\d+つ[目め]|ひとつめ|ふたつめ|みっつめ|よっつめ|いつつめ|むっつめ|ななつめ|やっつめ|ここのつめ)、/u;
+const splitAtComma = (t) => t.match(/[^、]+(?:、+|$)/gu) ?? [t];
+function speechCards(sentence) {
+  const out = [];
+  for (const c of sentence.cards) {
+    const parts = splitAtComma(c.text).filter((p) => p.trim());
+    const caps = c.caption != null ? splitAtComma(c.caption).filter((p) => p.trim()) : null;
+    const ok =
+      parts.length > 1 &&
+      !ORDINAL.test(c.text) && !(c.caption != null && ORDINAL.test(c.caption)) &&
+      parts.every((p) => [...p.replace(/[、。？！?!]/gu, "")].length >= 3) &&
+      (caps == null || caps.length === parts.length);
+    if (!ok) { out.push(c); continue; }
+    parts.forEach((p, i) => out.push({ ...(i === 0 ? c : {}), text: p, ...(caps ? { caption: caps[i] } : { caption: undefined }), ...(i === 0 ? {} : { image: undefined }) }));
+  }
+  return out.map((c) => { const o = { ...c }; if (o.caption === undefined) delete o.caption; if (o.image === undefined) delete o.image; return o; });
+}
+
 export function narrationPlan(script) {
   const reading = readingOf(script);
   const last = script.sentences.length - 1;
   return script.sentences.map((sentence, si) => {
-    const texts = sentence.cards.map((c) => c.text);
+    const texts = speechCards(sentence).map((c) => c.text);
     return {
       text: reading(texts.join("")),
       boundaries: texts.slice(0, -1).map((_, i) => reading(texts.slice(0, i + 1).join(""))),
@@ -79,10 +102,37 @@ export function cardTimeline(script, measured) {
     const m = measured[si];
     const scale = m.seconds / m.rawTotal;
     const firstMora = [0, ...m.boundaryMoras];
-    sentence.cards.forEach((c, i) => {
-      const start = i === 0 ? 0 : m.moraStarts[Math.min(firstMora[i], m.moraStarts.length - 1)] * scale;
-      cards.push({ sentence: si, text: caption(c), image: c.image, start: clock + start });
-    });
+    const list = speechCards(sentence);
+    const starts = list.map((_, i) => (i === 0 ? 0 : m.moraStarts[Math.min(firstMora[i], m.moraStarts.length - 1)] * scale));
+    // SBV2 does not pause where VOICEVOX's estimate says: move each change to the real pause
+    // nearest to the estimate (within 0.7 s), just before the voice starts again
+    if (script.voice?.engine === "sbv2" && Array.isArray(m.pauses)) {
+      const est = [...starts];
+      const snapped = new Array(starts.length).fill(false);
+      snapped[0] = true;
+      const used = new Set();
+      let prev = 0;
+      for (let i = 1; i < starts.length; i++) {
+        let best = -1, bestD = Infinity;
+        m.pauses.forEach((p, k) => {
+          if (used.has(k) || p.end - 0.05 <= prev + 0.3) return;
+          const d = Math.abs((p.start + p.end) / 2 - est[i]);
+          if (d <= 0.7 && d < bestD) (best = k), (bestD = d);
+        });
+        if (best >= 0) { used.add(best); starts[i] = m.pauses[best].end - 0.05; snapped[i] = true; prev = starts[i]; }
+      }
+      // a change with no pause (the voice runs on): place it between the real changes around it,
+      // in proportion to the estimate
+      for (let i = 1; i < starts.length; i++) {
+        if (snapped[i]) continue;
+        let a = i - 1; while (!snapped[a]) a--;
+        let b = i + 1; while (b < starts.length && !snapped[b]) b++;
+        const [ea, ra] = [est[a], starts[a]];
+        const [eb, rb] = b < starts.length ? [est[b], starts[b]] : [m.seconds, m.seconds];
+        starts[i] = eb > ea ? ra + ((est[i] - ea) / (eb - ea)) * (rb - ra) : starts[i];
+      }
+    }
+    list.forEach((c, i) => cards.push({ sentence: si, text: caption(c), image: c.image, start: clock + starts[i] }));
     clock += m.seconds;
     if (m.gapSeconds > 0) clock += m.gapSeconds;
   });
