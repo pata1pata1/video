@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "space-geminids-20261209",
+  "key": "trailer",
+  "requestId": "pr-space-geminids-20261209-trailer-202612080255",
+  "requestPath": "campaigns/space-geminids-20261209/production/video-trailer.json",
+  "productionId": "space-geminids-trailer-20261209",
+  "importedAt": "2026-12-08T03:04:09.381Z"
+}

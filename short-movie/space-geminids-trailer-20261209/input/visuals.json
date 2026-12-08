@@ -1,0 +1,58 @@
+{
+  "images": [
+    {
+      "file": "meteor.mp4",
+      "category": "footage",
+      "description": "森の上の星空のタイムラプス（Pexels）",
+      "realness": "atmosphere",
+      "motion": "video",
+      "showsIncidentLocation": false,
+      "onScreenText": []
+    },
+    {
+      "file": "meteor2.mp4",
+      "category": "footage",
+      "description": "流れ星の映像（Pexels）",
+      "realness": "atmosphere",
+      "motion": "video",
+      "showsIncidentLocation": false,
+      "onScreenText": []
+    },
+    {
+      "file": "sky2.mp4",
+      "category": "footage",
+      "description": "天の川の星空のタイムラプス（Pexels）",
+      "realness": "atmosphere",
+      "motion": "video",
+      "showsIncidentLocation": false,
+      "onScreenText": []
+    },
+    {
+      "file": "nasa1.jpg",
+      "category": "photo",
+      "description": "流れ星が写った実際の夜空の写真（NASA/Bill Ingalls、2021年のペルセウス座流星群）",
+      "realness": "generic-real",
+      "motion": "still",
+      "showsIncidentLocation": false,
+      "onScreenText": []
+    },
+    {
+      "file": "nasa2.jpg",
+      "category": "photo",
+      "description": "流れ星が写った実際の夜空の写真（NASA/Bill Ingalls、2021年のペルセウス座流星群）",
+      "realness": "generic-real",
+      "motion": "still",
+      "showsIncidentLocation": false,
+      "onScreenText": []
+    },
+    {
+      "file": "nasa3.jpg",
+      "category": "photo",
+      "description": "流れ星が写った実際の夜空の写真（NASA/Bill Ingalls、2021年のペルセウス座流星群）",
+      "realness": "generic-real",
+      "motion": "still",
+      "showsIncidentLocation": false,
+      "onScreenText": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-08T08:20:25.824Z",
+  "requestId": "pr-space-geminids-20261209-trailer-202612080255",
+  "scriptSha256": "f086e658f48711707589459cefe381fe7738b9f9b32b8c8339d7c8f3d44b5d7b",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：howto・what"
+    ],
+    "blockingWarnings": []
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "space-geminids-trailer-20261209",
+  "voice": {
+    "speaker": 13,
+    "engine": "sbv2",
+    "model": "Kana-Giso",
+    "speakerName": "義奏 カナ",
+    "length": 0.83,
+    "credit": ""
+  },
+  "sentenceGap": 0.22,
+  "captionColor": "#c8102e",
+  "pronunciation": {
+    "0時": "れいじ",
+    "2時": "にじ",
+    "21時": "にじゅういちじ",
+    "15日": "じゅうごにち",
+    "14日": "じゅうよっか",
+    "流れ星": "ながれぼし",
+    "流星群": "りゅうせいぐん",
+    "60個": "ろくじっこ"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "peak",
+        "count"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "流れ星が、1時間に60個。",
+          "caption": "流れ星が\n1時間に60個",
+          "style": "number",
+          "image": "meteor2.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "peak"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "12月14日の夜、",
+          "caption": "12月14日の夜",
+          "image": "meteor.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "ふたご座流星群です。",
+          "caption": "{ふたご座}\n流星群です"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "count"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "一番多いのは、",
+          "caption": "一番多いのは",
+          "image": "nasa1.jpg",
+          "attribution": [
+            "画像：NASA/Bill Ingalls"
+          ]
+        },
+        {
+          "text": "15日の0時から2時ごろ。",
+          "caption": "15日の\n0時から2時ごろ",
+          "image": "nasa2.jpg",
+          "attribution": [
+            "画像：NASA/Bill Ingalls"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "moon"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "しかも今年は、",
+          "caption": "しかも今年は",
+          "image": "meteor2.mp4"
+        },
+        {
+          "text": "月が21時ごろに沈みます。",
+          "caption": "月が{21時ごろ}に\n沈みます",
+          "image": "nasa3.jpg",
+          "attribution": [
+            "画像：NASA/Bill Ingalls"
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "見方のコツは、本編で。",
+          "caption": "見方のコツは\n{本編}で",
+          "image": "meteor.mp4"
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "01.png": {
+      "zoom": [
+        1,
+        1.04
+      ],
+      "panX": [
+        0,
+        0
+      ]
+    }
+  },
+  "frame": "full",
+  "bgm": {
+    "file": "_shared/bgm/space-calm-pad-01.wav",
+    "gainDb": -20
+  },
+  "captionAccent": "#ffe6a3",
+  "headingColor": "#1b2a5e",
+  "warnColor": "#ffe6a3",
+  "footage": {
+    "meteor": {
+      "query": "own"
+    },
+    "meteor2": {
+      "query": "own"
+    },
+    "sky2": {
+      "query": "own"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "mp4Sha256": "2c2f7910398aced814a72d54b1a7f302c5a6d73741af6db698c6b411b78d9af4",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-08T08:25:42.758Z",
+  "judgments": {
+    "thumbStopping": 72,
+    "visualImpact": 74,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "0秒から星空と山の稜線の実写に『流れ星が1時間に60個』",
+    "中盤は NASA の実際の流れ星の写真（天の川と森、流れ星の筋が写っている）",
+    "最後は『見方のコツは本編で』と本編へつなぐ"
+  ],
+  "weaknesses": [
+    "夜空の映像なので全体に暗く、似た色が続く"
+  ],
+  "strongestFrame": "16秒 NASA の写真、天の川と森に流れ星の筋",
+  "weakestFrame": "0秒 字幕前の暗い星空",
+  "visualImpactAssessment": "実際の流れ星の写真と星空の実写で、日付と数を見せて本編へ誘導する"
+}
