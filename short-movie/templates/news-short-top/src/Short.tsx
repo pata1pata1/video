@@ -1,5 +1,5 @@
 import { loadFont } from "@remotion/google-fonts/NotoSansJP";
-import { useMemo } from "react";
+import { Fragment, useMemo } from "react";
 import { AbsoluteFill, Easing, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { CAPTION_CENTER, CAPTION_CENTER_FULL, CAPTION_CENTER_MID, FULL_SHADE, CAPTION_MAX_FONT, CAPTION_MAX_WIDTH, CAPTION_MID_MAX_FONT, CAPTION_MID_MAX_WIDTH, FULL_FRAME, MID_SHADE, HEIGHT, MAX_ZOOM, PANEL, VIDEO_BAND_BOX, VIDEO_PANEL, WIDTH } from "./layout";
 
@@ -9,7 +9,9 @@ export const FPS = 30;
 const TAIL = 0.3; // seconds after the last word
 const FADE = 10; // crossfade between images, frames
 
-type Card = { text: string; image: string; start: number; end: number };
+/** Caption roles (2026-12-08 user OK): basic (default), heading (title / chapter on a colored band), number (digits large in the accent color), warn (boxed notice). Emphasis words are {…} in any role. */
+type CaptionStyle = "basic" | "heading" | "number" | "warn";
+type Card = { text: string; image: string; start: number; end: number; style?: CaptionStyle };
 /** The video (input/script.json) and its card timeline (audio/timeline.json), passed as props per render. */
 export type ShortProps = { script: Record<string, unknown>; timeline: { duration: number; cards: Card[] }; footage?: Record<string, Footage> };
 /** Free stock media fetched with `sm.mjs footage` (render props, from assets/asset-sources.json): a card's "image" names one. */
@@ -31,6 +33,10 @@ type Options = {
   captionAccent?: string;
   /** "center": big captions in the middle of the screen (sets 01 and 02, 2026-12-03). Default: the top band. */
   caption?: "top" | "center";
+  /** Band color of "heading" captions. Default: captionColor. */
+  headingColor?: string;
+  /** Frame color of "warn" captions. Default: yellow. */
+  warnColor?: string;
   video?: Video;
   clips?: Record<string, Clip>;
   footer?: string;
@@ -183,25 +189,49 @@ const VideoFrame: React.FC<{ options: Options }> = ({ options }) => {
 // Vrew-style telop: white bold gothic with a thick colored outline, pops in small → full size.
 // Always at the same place (CAPTION_CENTER), at most 2 lines, never moved per image.
 // rough text width in em: half-width characters are narrower
-const ems = (line: string) => [...line].reduce((w, ch) => w + (/[{}]/.test(ch) ? 0 : /[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
-// {…} in a caption = words filled with the accent color (2026-12-07); the rest stays white.
-const painted = (text: string, accent: string) =>
+const NUMBER_SCALE = 1.4;
+const EMPHASIS_SCALE = 1.1;
+// big = width factor of digits ("number" captions draw them larger)
+const ems = (line: string, big = 1) => {
+  let inside = false;
+  return [...line].reduce((w, ch) => {
+    if (ch === "{" || ch === "}") return (inside = ch === "{"), w;
+    const base = /[0-9０-９.,%％]/.test(ch) ? 0.6 * big : /[\x20-\x7e]/.test(ch) ? 0.6 : 1;
+    return w + base * (inside ? EMPHASIS_SCALE : 1);
+  }, 0);
+};
+// "number" captions: digits (with % and decimal marks) larger in the accent color; units stay normal.
+const numbered = (text: string, accent: string, on: boolean, key: string) =>
+  on
+    ? text.split(/([0-9０-９][0-9０-９.,%％]*)/u).filter(Boolean).map((p, j) =>
+        /^[0-9０-９]/u.test(p) ? (
+          <span key={`${key}-${j}`} style={{ color: accent, fontSize: `${NUMBER_SCALE}em` }}>{p}</span>
+        ) : (
+          <Fragment key={`${key}-${j}`}>{p}</Fragment>
+        ),
+      )
+    : text;
+// {…} in a caption = words filled with the accent color, a size larger (2026-12-07 / 12-08); the rest stays white.
+const painted = (text: string, accent: string, numbers = false) =>
   text.split(/(\{[^}]*\})/u).filter(Boolean).map((part, i) =>
     part.startsWith("{") && part.endsWith("}") ? (
-      <span key={i} style={{ color: accent }}>{part.slice(1, -1)}</span>
+      <span key={i} style={{ color: accent, fontSize: `${EMPHASIS_SCALE}em` }}>{part.slice(1, -1)}</span>
     ) : (
-      <React.Fragment key={i}>{part}</React.Fragment>
+      <Fragment key={i}>{numbered(part, accent, numbers, String(i))}</Fragment>
     ),
   );
-const Telop: React.FC<{ text: string; color: string; accent: string; mid?: boolean; full?: boolean }> = ({ text, color, accent, mid, full }) => {
+const Telop: React.FC<{ text: string; color: string; accent: string; mid?: boolean; full?: boolean; role?: CaptionStyle; band?: string; warn?: string }> = ({ text, color, accent, mid, full, role = "basic", band, warn }) => {
   const center = mid ? CAPTION_CENTER_MID : full ? CAPTION_CENTER_FULL : CAPTION_CENTER;
-  const fontSize = Math.min(mid ? CAPTION_MID_MAX_FONT : CAPTION_MAX_FONT, Math.floor((mid ? CAPTION_MID_MAX_WIDTH : CAPTION_MAX_WIDTH) / Math.max(...text.split("\n").map(ems))));
+  const fontSize = Math.min(mid ? CAPTION_MID_MAX_FONT : CAPTION_MAX_FONT, Math.floor((mid ? CAPTION_MID_MAX_WIDTH : CAPTION_MAX_WIDTH) / Math.max(...text.split("\n").map((l) => ems(l, role === "number" ? NUMBER_SCALE : 1) * (role === "heading" || role === "warn" ? 1.12 : 1)))));
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const pop = spring({ frame, fps, config: { damping: 14, stiffness: 260, mass: 0.6 } });
   const scale = interpolate(pop, [0, 1], [0.6, 1]);
   const opacity = interpolate(frame, [0, 3], [0, 1], { extrapolateRight: "clamp" });
   const boxWidth = WIDTH - 88;
+  // heading: slides in from the left on a solid band; warn: a dark box with a colored frame
+  const slide = role === "heading" ? interpolate(pop, [0, 1], [-60, 0]) : 0;
+  const boxed = role === "heading" || role === "warn";
   return (
     <AbsoluteFill>
       <div
@@ -209,7 +239,7 @@ const Telop: React.FC<{ text: string; color: string; accent: string; mid?: boole
           position: "absolute",
           left: center.x - boxWidth / 2,
           top: center.y,
-          transform: `translateY(-50%) scale(${scale})`,
+          transform: boxed ? `translate(${slide}px, -50%) scale(${role === "heading" ? 1 : scale})` : `translateY(-50%) scale(${scale})`,
           opacity,
           width: boxWidth,
           textAlign: "center",
@@ -224,7 +254,22 @@ const Telop: React.FC<{ text: string; color: string; accent: string; mid?: boole
           filter: "drop-shadow(0 4px 6px rgba(0,0,0,0.6))",
         }}
       >
-        {painted(text, accent)}
+        {boxed ? (
+          <span
+            style={{
+              display: "inline-block",
+              padding: "0.12em 0.45em",
+              borderRadius: role === "warn" ? 10 : 4,
+              background: role === "heading" ? band ?? color : "rgba(10,10,14,0.78)",
+              border: role === "warn" ? `8px solid ${warn ?? "#ffd400"}` : "none",
+              WebkitTextStroke: role === "heading" ? "0px transparent" : undefined,
+            }}
+          >
+            {painted(text, accent)}
+          </span>
+        ) : (
+          painted(text, accent, role === "number")
+        )}
       </div>
     </AbsoluteFill>
   );
@@ -258,7 +303,7 @@ export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
       ) : null}
       {cards.map((c, i) => (
         <Sequence key={i} from={f(c.start)} durationInFrames={(i < cards.length - 1 ? f(c.end) : totalFrames) - f(c.start)}>
-          <Telop text={c.text} color={color} accent={options.captionAccent ?? "#ffe14d"} mid={mid} full={options.frame === "full"} />
+          <Telop text={c.text} color={color} accent={options.captionAccent ?? "#ffe14d"} mid={mid} full={options.frame === "full"} role={c.style} band={options.headingColor} warn={options.warnColor} />
         </Sequence>
       ))}
     </AbsoluteFill>

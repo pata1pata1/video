@@ -75,7 +75,7 @@ function speechCards(sentence) {
       parts.every((p) => [...p.replace(/[、。？！?!]/gu, "")].length >= 3) &&
       (caps == null || caps.length === parts.length);
     if (!ok) { out.push(c); continue; }
-    parts.forEach((p, i) => out.push({ ...(i === 0 ? c : {}), text: p, ...(caps ? { caption: caps[i] } : { caption: undefined }), ...(i === 0 ? {} : { image: undefined }) }));
+    parts.forEach((p, i) => out.push({ ...(i === 0 ? c : {}), ...(c.style ? { style: c.style } : {}), text: p, ...(caps ? { caption: caps[i] } : { caption: undefined }), ...(i === 0 ? {} : { image: undefined }) }));
   }
   return out.map((c) => { const o = { ...c }; if (o.caption === undefined) delete o.caption; if (o.image === undefined) delete o.image; return o; });
 }
@@ -135,7 +135,7 @@ export function cardTimeline(script, measured) {
         starts[i] = eb > ea ? ra + ((est[i] - ea) / (eb - ea)) * (rb - ra) : starts[i];
       }
     }
-    list.forEach((c, i) => cards.push({ sentence: si, text: caption(c), image: c.image, start: clock + starts[i] }));
+    list.forEach((c, i) => cards.push({ sentence: si, text: caption(c), image: c.image, ...(c.style ? { style: c.style } : {}), start: clock + starts[i] }));
     clock += m.seconds;
     if (m.gapSeconds > 0) clock += m.gapSeconds;
   });
