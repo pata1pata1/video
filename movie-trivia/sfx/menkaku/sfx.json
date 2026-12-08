@@ -1,0 +1,13 @@
+{
+  "set": "menkaku",
+  "license": "自作の生成音源（ffmpeg aevalsrc。外部の音源・サンプルを使っていない）。クレジット不要",
+  "made": "2026-12-09 Claude が作成（ユーザー「効果音も入れてもいいからね」）",
+  "use": "セット04 メンズ覚醒クラブ専用（pattern-05 のレッスン）。他のセットに使わない。驚かせる大きな音・不気味な音は作らない",
+  "sounds": {
+    "quiz-chime": { "seconds": 1.6, "gainDb": -16, "for": "クイズの問いの板が出る瞬間" },
+    "answer-ding": { "seconds": 1.4, "gainDb": -16, "for": "正解・一番大事な数字が出る瞬間" },
+    "pop-soft": { "seconds": 0.35, "gainDb": -18, "for": "ランキングの項目・数字の板" },
+    "whoosh-light": { "seconds": 0.55, "gainDb": -20, "for": "レッスンの切り替え" },
+    "bell-warm": { "seconds": 2.2, "gainDb": -18, "for": "あや先生のおすすめ・締め" }
+  }
+}
