@@ -368,8 +368,8 @@ export const Points: React.FC<{ points: PointsDef }> = ({ points }) => {
   return (
     <Paper>
       <Stage>
-        <div style={{ width: 1240 }}>
-          <div style={{ fontFamily: font.body, fontWeight: 900, fontSize: 60, color: color.ink, opacity: head, marginBottom: 40 }}>
+        <div style={{ width: D.pointsCard.width }}>
+          <div style={{ fontFamily: font.body, fontWeight: 900, fontSize: D.pointsCard.titleSize, color: color.ink, opacity: head, marginBottom: 40 }}>
             {points.title}
           </div>
           {points.items.map((text, i) => (
@@ -409,7 +409,7 @@ const PointRow: React.FC<{ index: number; text: string }> = ({ index, text }) =>
       >
         {index + 1}
       </div>
-      <div style={{ fontFamily: font.body, fontWeight: 700, fontSize: 48, color: color.ink }}>{text}</div>
+      <div style={{ fontFamily: font.body, fontWeight: 700, fontSize: D.pointsCard.itemSize, color: color.ink }}>{text}</div>
     </Box>
   );
 };

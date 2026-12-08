@@ -88,13 +88,13 @@
     "countUpSeconds": 1
   },
   "pointsCard": {
-    "titleSize": 60,
-    "itemSize": 48,
-    "width": 1240,
+    "titleSize": 76,
+    "itemSize": 62,
+    "width": 1560,
     "staggerFrames": 12
   },
   "footageCredit": {
-    "size": 22,
+    "size": 34,
     "right": 72,
     "top": 62,
     "left": 72,
