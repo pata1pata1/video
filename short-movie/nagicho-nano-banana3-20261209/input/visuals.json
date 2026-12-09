@@ -1,0 +1,119 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "p01-select.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "real-object",
+      "description": "化粧品のボトルの物撮り（Pexels 写真 8166398）に、選択の枠と「ここだけ直す」「※説明のためのイメージ」を自作で重ねた（Gemini の画面ではない）",
+      "onScreenText": [
+        "ここだけ直す",
+        "Nano Banana 3"
+      ]
+    },
+    {
+      "file": "design.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スニーカーをスマホで撮る商品撮影（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "stickers.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ステッカーを貼ったノートPCと花（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "p-count.jpg",
+      "category": "text-card",
+      "layout": "number-closeup",
+      "realness": "drawn",
+      "description": "商品撮影の場面の写真に数字のカード（自作）",
+      "onScreenText": [
+        "最大4枚",
+        "Pro・Ultra10枚"
+      ]
+    },
+    {
+      "file": "p-age.jpg",
+      "category": "text-card",
+      "layout": "number-closeup",
+      "realness": "drawn",
+      "description": "ステッカーのノートPCと花の写真に数字のカード（自作）",
+      "onScreenText": [
+        "18歳以上",
+        "すべてのGemini"
+      ]
+    },
+    {
+      "file": "p-end.jpg",
+      "category": "text-card",
+      "layout": "full-bleed",
+      "realness": "drawn",
+      "description": "物撮りの写真に締めの問いと音声のクレジット（自作）",
+      "onScreenText": [
+        "何を直す？"
+      ]
+    },
+    {
+      "file": "p-one.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "real-object",
+      "description": "化粧品のボトルの物撮り（Pexels 写真 8166398）に自作の図を重ねた説明のためのイメージ（Gemini の画面・出力ではない）：選択の枠と「これだけ」",
+      "onScreenText": [
+        "これだけ",
+        "説明のためのイメージ"
+      ]
+    },
+    {
+      "file": "p-resize.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "real-object",
+      "description": "化粧品のボトルの物撮り（Pexels 写真 8166398）に自作の図を重ねた説明のためのイメージ（Gemini の画面・出力ではない）：ボトルだけ拡大して元の大きさの点線",
+      "onScreenText": [
+        "大きく",
+        "説明のためのイメージ"
+      ]
+    },
+    {
+      "file": "p-erase.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "real-object",
+      "description": "化粧品のボトルの物撮り（Pexels 写真 8166398）に自作の図を重ねた説明のためのイメージ（Gemini の画面・出力ではない）：ボトルの位置を塗りつぶして✕",
+      "onScreenText": [
+        "消す",
+        "説明のためのイメージ"
+      ]
+    },
+    {
+      "file": "p-transparent.jpg",
+      "category": "text-card",
+      "layout": "full-bleed",
+      "realness": "drawn",
+      "description": "透明を表す市松模様の上にチェックのアイコン（自作の図）",
+      "onScreenText": [
+        "背景が透明",
+        "説明のためのイメージ"
+      ]
+    },
+    {
+      "file": "typing.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "キーボードとマウスを操作する手元（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

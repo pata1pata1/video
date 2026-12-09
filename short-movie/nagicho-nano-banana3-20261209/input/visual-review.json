@@ -1,0 +1,33 @@
+{
+  "mp4Sha256": "5c1f6b586c74137ce7e39f6e3e534918989443b9890be21ebc74a0b4f3d052e9",
+  "reviewedBy": "claude",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": false,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false,
+    "strongHook": true
+  },
+  "strongestFrame": "0〜3秒：明るい物撮り（化粧品のボトル）の1本だけに選択の枠と「ここだけ直す」「Nano Banana 3」の帯、見出しの字幕「Geminiの画像AIが」",
+  "weakestFrame": "38〜41秒：暗いキーボードの手元（透かしの説明、画面なし）",
+  "strengths": [
+    "冒頭0〜3秒で製品名と『画像の中の1つだけを直す』が実物の写真と選択の枠で一目で分かる",
+    "1つ目の区間は同じ物撮りに『これだけ／大きく／消す』の図で、端末の画面を使わず機能の説明が分かる（Gemini の画面に見えない）",
+    "透明な背景は市松模様の図、4枚と10枚を同じ大きさで並べた数字のカード",
+    "シアンの差し色と紺のカードで近未来的なトーン、締めの画面に音声のクレジット"
+  ],
+  "weaknesses": [
+    "Gemini の実際の画面がない（使っていないので作らない）",
+    "冒頭の物撮りが約4秒同じ",
+    "数字のカード（4枚・18歳）がそれぞれ約5〜6秒続き、動きが少ない",
+    "締めの背景が冒頭と同じ物撮り"
+  ],
+  "visualImpactAssessment": "選択の枠の冒頭は止まる理由になるが、中盤以降はカードと静かな実写が長く、映像そのものの驚きは中程度",
+  "notes": [
+    "Codex の動画レビュー（20261209-141752-research-588）の高・中の指摘を1回で反映：端末の画面のクリップ（phone-edit・product）を外した",
+    "Gemini の画面・出力の例は作っていない（図はすべて『説明のためのイメージ』と表示）",
+    "人物は商品撮影のモデルと手元だけ",
+    "日付と18歳以上・回数はプランで違う、は公式の文のとおり"
+  ]
+}

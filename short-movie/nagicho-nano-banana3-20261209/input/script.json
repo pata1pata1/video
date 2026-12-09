@@ -1,0 +1,295 @@
+{
+  "id": "nagicho-nano-banana3-20261209",
+  "voice": {
+    "speaker": 11,
+    "name": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "speakerName": "JVNV 男性1",
+    "length": 0.72,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+    "speedScale": 1.25
+  },
+  "frame": "full",
+  "sentenceGap": 0.22,
+  "captionColor": "#1d4ed8",
+  "captionAccent": "#4de3ff",
+  "headingColor": "#0b5cff",
+  "warnColor": "#4de3ff",
+  "bgm": {
+    "file": "_shared/bgm/nagicho-calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "pronunciation": {
+    "Gemini": "ジェミニ",
+    "Google AI Pro": "グーグルエーアイプロ",
+    "Google": "グーグル",
+    "Nano Banana 3": "ナノバナナスリー",
+    "Ultra": "ウルトラ",
+    "AI": "エーアイ",
+    "12月8日": "じゅうにがつようか",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "3つ": "みっつ",
+    "1つ": "ひとつ",
+    "4枚": "よんまい",
+    "10枚": "じゅうまい",
+    "18歳": "じゅうはっさい",
+    "一度": "いちど"
+  },
+  "footage": {
+    "design": {
+      "query": "graphic designer editing photo on computer"
+    },
+    "stickers": {
+      "query": "stickers laptop colorful"
+    },
+    "typing": {
+      "query": "typing laptop night office"
+    },
+    "flatlay": {
+      "query": "product flat lay colorful objects"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "one-object"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "Geminiの画像AIが、",
+          "caption": "{Gemini}の\n画像AIが",
+          "image": "p01-select.jpg",
+          "style": "heading"
+        },
+        {
+          "text": "画像の中の1つだけを、",
+          "caption": "画像の中の{1つだけ}を"
+        },
+        {
+          "text": "直せるようになりました。",
+          "caption": "直せるように\nなりました"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "release"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "12月8日、",
+          "image": "design.mp4"
+        },
+        {
+          "text": "Googleが、"
+        },
+        {
+          "text": "新しい画像AI、",
+          "caption": "新しい画像AI"
+        },
+        {
+          "text": "Nano Banana 3を、",
+          "caption": "{Nano Banana 3}を"
+        },
+        {
+          "text": "発表しました。",
+          "caption": "発表しました"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "できることは3つです。",
+          "caption": "できることは{3つ}"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "one-object"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1つ目、",
+          "caption": "{1つ目}",
+          "image": "p-one.jpg"
+        },
+        {
+          "text": "画像の中の物を、",
+          "caption": "画像の中の物を"
+        },
+        {
+          "text": "1つずつ見分けて、",
+          "caption": "1つずつ見分けて"
+        },
+        {
+          "text": "ほかはそのままで、",
+          "caption": "ほかはそのままで"
+        },
+        {
+          "text": "1つだけ直せます。",
+          "caption": "{1つだけ}直せます"
+        },
+        {
+          "text": "大きさを変えたり、",
+          "caption": "大きさを変えたり",
+          "image": "p-resize.jpg"
+        },
+        {
+          "text": "消したりもできます。",
+          "caption": "消したりも\nできます",
+          "image": "p-erase.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "transparent"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2つ目、",
+          "caption": "{2つ目}",
+          "image": "stickers.mp4"
+        },
+        {
+          "text": "背景が透明な画像を、",
+          "caption": "背景が{透明}な画像を"
+        },
+        {
+          "text": "そのまま作れます。",
+          "caption": "そのまま作れます"
+        },
+        {
+          "text": "ステッカーやアイコンに、",
+          "caption": "ステッカーや\nアイコンに",
+          "image": "p-transparent.jpg"
+        },
+        {
+          "text": "使えます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "count"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "3つ目、",
+          "caption": "{3つ目}",
+          "image": "p-count.jpg"
+        },
+        {
+          "text": "一度の指示で、",
+          "caption": "一度の指示で"
+        },
+        {
+          "text": "最大4枚。",
+          "caption": "最大4枚",
+          "style": "number"
+        },
+        {
+          "text": "Google AI Proと、",
+          "caption": "Google AI Proと"
+        },
+        {
+          "text": "Ultraなら、",
+          "caption": "Ultraなら"
+        },
+        {
+          "text": "最大10枚です。",
+          "caption": "最大10枚です",
+          "style": "number"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "who"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "使えるのは、",
+          "image": "p-age.jpg"
+        },
+        {
+          "text": "18歳以上の、",
+          "caption": "{18歳}以上の"
+        },
+        {
+          "text": "すべてのGeminiユーザー。",
+          "caption": "すべての\nGeminiユーザー"
+        },
+        {
+          "text": "使える回数は、",
+          "caption": "使える回数は"
+        },
+        {
+          "text": "プランで違います。",
+          "caption": "プランで\n違います",
+          "style": "warn"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "synthid"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "作った画像には、",
+          "image": "typing.mp4"
+        },
+        {
+          "text": "AIで作ったと分かる、",
+          "caption": "AIで作ったと分かる"
+        },
+        {
+          "text": "見えない透かしが入ります。",
+          "caption": "見えない{透かし}が\n入ります"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたなら、",
+          "image": "p-end.jpg"
+        },
+        {
+          "text": "最初に何を直しますか？",
+          "caption": "最初に何を\n直しますか？"
+        },
+        {
+          "text": "コメントで教えてください。",
+          "caption": "コメントで\n教えてください"
+        }
+      ]
+    }
+  ]
+}
