@@ -1,0 +1,163 @@
+{
+ "id": "space-moon-farside-trailer-20261209",
+ "voice": {
+  "speaker": 13,
+  "engine": "sbv2",
+  "model": "Kana-Giso",
+  "speakerName": "義奏 カナ",
+  "length": 0.83,
+  "credit": ""
+ },
+ "sentenceGap": 0.22,
+ "captionColor": "#c8102e",
+ "pronunciation": {
+  "アルテミスII": "アルテミスツー",
+  "2026年4月": "にせんにじゅうろくねんしがつ",
+  "裏側": "うらがわ",
+  "表側": "おもてがわ"
+ },
+ "sentences": [
+  {
+   "kind": "hook",
+   "factIds": [
+    "artemis2-photos"
+   ],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "月の向こうに、",
+     "caption": "月の向こうに",
+     "image": "earthset.jpg",
+     "attribution": [
+      "画像：NASA"
+     ]
+    },
+    {
+     "text": "地球がしずんでいく。",
+     "caption": "{地球}が\nしずんでいく"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "factIds": [
+    "artemis2",
+    "artemis2-photos"
+   ],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "2026年4月、",
+     "caption": "2026年4月",
+     "image": "vavilov.jpg",
+     "style": "heading",
+     "attribution": [
+      "画像：NASA"
+     ]
+    },
+    {
+     "text": "アルテミスIIが撮った、",
+     "caption": "アルテミスIIが\n撮った"
+    },
+    {
+     "text": "月の裏側です。",
+     "caption": "{月の裏側}です"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "factIds": [
+    "same-face"
+   ],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "月の裏側は、",
+     "caption": "月の裏側は",
+     "image": "fullmoon.jpg",
+     "attribution": [
+      "画像：NASA/SVS"
+     ]
+    },
+    {
+     "text": "地球からは、一度も見えません。",
+     "caption": "地球からは\n{一度も見えません}"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "factIds": [
+    "not-dark"
+   ],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "でも、真っ暗なわけじゃない。",
+     "caption": "でも真っ暗な\nわけじゃない",
+     "image": "farside.mp4",
+     "attribution": [
+      "映像：NASA/SVS（観測データから作成）"
+     ]
+    },
+    {
+     "text": "太陽に照らされて、光っています。",
+     "caption": "太陽に照らされて\n{光っています}"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "factIds": [
+    "farside-look"
+   ],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "しかも、表側とは、",
+     "caption": "しかも\n表側とは",
+     "image": "fullmoon.jpg",
+     "attribution": [
+      "画像：NASA/SVS"
+     ]
+    },
+    {
+     "text": "まるで別の顔なんです。",
+     "caption": "まるで\n{別の顔}なんです",
+     "image": "lrofar.jpg",
+     "attribution": [
+      "画像：NASA"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "factIds": [],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "なぜ裏側は見えないと思う？",
+     "caption": "なぜ裏側は\n見えないと思う？",
+     "image": "earthset.jpg",
+     "attribution": [
+      "画像：NASA"
+     ]
+    },
+    {
+     "text": "コメントで教えてね！",
+     "caption": "コメントで\n{教えてね}！"
+    }
+   ]
+  }
+ ],
+ "frame": "full",
+ "bgm": {
+  "file": "_shared/bgm/space-calm-pad-01.wav",
+  "gainDb": -12
+ },
+ "captionAccent": "#ffe6a3",
+ "headingColor": "#1b2a5e",
+ "warnColor": "#ffe6a3"
+}

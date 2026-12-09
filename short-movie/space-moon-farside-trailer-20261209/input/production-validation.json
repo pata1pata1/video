@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-09T07:09:43.532Z",
+  "requestId": "pr-space-moon-farside-20261209-trailer-202612090513",
+  "scriptSha256": "23baa7628e84779a9661d3d54c869b64baee845e4123192530faa4ca0726727b",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：dscovr・apollo8"
+    ],
+    "blockingWarnings": []
+  }
+}

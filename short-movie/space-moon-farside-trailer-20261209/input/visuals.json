@@ -1,0 +1,49 @@
+{
+ "images": [
+  {
+   "file": "earthset.jpg",
+   "category": "photo",
+   "description": "アルテミスIIの乗員が月の裏側で撮ったアースセット（NASA art002e021278、2026-04-06）",
+   "realness": "subject",
+   "motion": "still",
+   "showsIncidentLocation": false,
+   "onScreenText": []
+  },
+  {
+   "file": "fullmoon.jpg",
+   "category": "photo",
+   "description": "月の表側（NASA SVS 4253、LRO の観測データから作った映像の1コマ）",
+   "realness": "subject",
+   "motion": "still",
+   "showsIncidentLocation": false,
+   "onScreenText": []
+  },
+  {
+   "file": "vavilov.jpg",
+   "category": "photo",
+   "description": "アルテミスIIの乗員が撮った月の裏側のバビロフ・クレーター（NASA art002e009282）",
+   "realness": "subject",
+   "motion": "still",
+   "showsIncidentLocation": false,
+   "onScreenText": []
+  },
+  {
+   "file": "farside.mp4",
+   "category": "footage",
+   "description": "照らされた月の裏側（NASA SVS 4253、LRO の観測データから作った映像）",
+   "realness": "subject",
+   "motion": "video",
+   "showsIncidentLocation": false,
+   "onScreenText": []
+  },
+  {
+   "file": "lrofar.jpg",
+   "category": "photo",
+   "description": "LRO の月の裏側の全景（NASA/GSFC/ASU）",
+   "realness": "subject",
+   "motion": "still",
+   "showsIncidentLocation": false,
+   "onScreenText": []
+  }
+ ]
+}

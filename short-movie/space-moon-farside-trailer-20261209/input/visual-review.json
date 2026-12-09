@@ -1,0 +1,15 @@
+{
+  "mp4Sha256": "b4818f0fca99bbb4895aabf32e647ad81794e4448d38e07c63aad0fdd2fad5a2",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-09T06:50:00Z",
+  "judgments": {"thumbStopping": 78, "visualImpact": 80, "understandableWithoutAudio": true, "looksLikeSlidesOrCheapDiagram": false, "looksAiGeneric": false},
+  "strengths": [
+    "0秒からアルテミスIIの乗員が撮った実写のアースセット（月の地平線にしずむ地球）。画面全体が実写",
+    "バビロフ・クレーターの実写の接写、LRO の裏側の全景など、全編 NASA の実写・観測データの映像",
+    "照らされた裏側の映像（NASA SVS）で「真っ暗じゃない」を画で見せ、最後はアースセットに戻って問いで本編へ"
+  ],
+  "weaknesses": ["月の灰色が続き、色の変化は少ない（測定の『実写らしさ』は宇宙の黒背景で低く出る）"],
+  "strongestFrame": "1秒 アースセット（地球がしずんでいく）",
+  "weakestFrame": "15.5秒 表側の月の止め画",
+  "visualImpactAssessment": "実際に宇宙飛行士が月の裏側で撮った写真から入り、裏側の実写で問いを立てて本編へつなぐ"
+}

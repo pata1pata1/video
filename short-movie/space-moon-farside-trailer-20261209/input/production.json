@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "space-moon-farside-20261209",
+  "key": "trailer",
+  "requestId": "pr-space-moon-farside-20261209-trailer-202612090513",
+  "requestPath": "campaigns/space-moon-farside-20261209/production/video-trailer.json",
+  "productionId": "space-moon-farside-trailer-20261209",
+  "importedAt": "2026-12-09T05:33:40.406Z"
+}
