@@ -115,6 +115,7 @@
       "creditSize": 44,
       "illustrative": "※映像はイメージです",
       "illustrativePhoto": "※画像はイメージです（AI生成）",
+      "hideIllustrativeNotice": true,
       "source": "出典：",
       "dim": 0,
       "photoTop": 30,

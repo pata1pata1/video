@@ -114,6 +114,8 @@ const isIllustrative = (m: MediaSource) => m.usageType === "illustrative" || m.p
 
 const creditOf = (m: MediaSource): string => {
   const S = N().screen;
+  // pattern-05 (menkaku, 2026-12-09 user): no on-screen AI / image notice; it goes in the description only.
+  if (S.hideIllustrativeNotice && isIllustrative(m)) return "";
   if (m.onScreenCredit) return m.onScreenCredit;
   if (isIllustrative(m)) return m.mediaType === "video" ? S.illustrative : S.illustrativePhoto;
   return `${S.source}${m.sourceName}${m.creator ? ` / ${m.creator.trim()}` : ""}`;
@@ -130,9 +132,10 @@ const Picture: React.FC<{ mediaKey: string; from: number; startFrame: number; du
   const opacity = useCrossfade(startFrame, durationInFrames);
   const m = mediaOf(mediaKey);
   const S = N().screen;
-  const credit = (
+  const creditText = creditOf(m);
+  const credit = !creditText ? null : (
     <div style={{ position: "absolute", right: 36, top: 26, fontFamily: font.body, fontWeight: 700, fontSize: S.creditSize, color: "#FFFFFF", textShadow: outline(2, "rgba(0,0,0,0.8)") }}>
-      {creditOf(m)}
+      {creditText}
     </div>
   );
   if (m.mediaType === "video") {

@@ -66,7 +66,7 @@ type Design = Common<typeof design02, typeof design03> & {
 };
 export type NewsStatus = { label: string; color: string };
 export type News = {
-  screen: { creditSize: number; illustrative: string; illustrativePhoto: string; source: string; dim: number; photoTop: number; photoHeight: number };
+  screen: { creditSize: number; illustrative: string; illustrativePhoto: string; hideIllustrativeNotice?: boolean; source: string; dim: number; photoTop: number; photoHeight: number };
   label: { left: number; top: number; nameSize: number; subSize: number };
   status: Record<string, NewsStatus>;
   subtitle: { bottom: number; height: number };
