@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-09T05:29:53.672Z",
+  "requestId": "pr-news-mt-jolly-chonburi-20261209-main-202612090518",
+  "scriptSha256": "e22f0ebcb3e31440896982c3e0d5da18655a3464427b9010d27beabf46808547",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

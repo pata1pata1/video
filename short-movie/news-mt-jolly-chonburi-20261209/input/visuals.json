@@ -1,0 +1,107 @@
+{
+  "policy": "news-safe/1",
+  "images": [
+    {
+      "file": "c01-hook.jpg",
+      "category": "official-portrait",
+      "layout": "full-bleed",
+      "realness": "event",
+      "personRole": "BreakingDown 出身の格闘家（騒動の当事者・本人が X で訴えた）",
+      "source": "デイリースポーツ 2026-01-02 の記事の写真（RIZIN のリング上）https://www.daily.co.jp/ring/2026/01/02/0019872585.shtml",
+      "license": "press-user-responsibility",
+      "description": "当事者の格闘家の報道写真（RIZIN の試合後。BreakingDown の大会映像ではない）＋「続報」「タイ県警が動いた」",
+      "onScreenText": [
+        "続報",
+        "タイ県警が事実確認"
+      ]
+    },
+    {
+      "file": "c02-post.jpg",
+      "category": "text-card",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "source": "Wikimedia Commons「Pattaya, Walking Street at night, Thailand」Vyacheslav Argenberg / CC BY 4.0",
+      "license": "CC BY 4.0",
+      "description": "パタヤの夜の通り（イメージ）を暗くして、本人の X の投稿の言葉「助けてください」と日付",
+      "onScreenText": [
+        "「助けてください」",
+        "本人のX 12月7日"
+      ]
+    },
+    {
+      "file": "c03-order.jpg",
+      "category": "police-generic",
+      "layout": "full-bleed",
+      "realness": "real-object",
+      "source": "Wikimedia Commons「Royal Thai Police, Toyota Hilux patrol car.」Manrat Thiusthas / CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "description": "タイ警察のパトカー（一般的なイメージ。チョンブリー県警の車両とは限らない）",
+      "onScreenText": [
+        "チョンブリー県警",
+        "事実確認を指示"
+      ]
+    },
+    {
+      "file": "c04-nocomplaint.jpg",
+      "category": "police-generic",
+      "layout": "full-bleed",
+      "realness": "real-object",
+      "source": "Wikimedia Commons「Toyota Corolla Altis (E120) - Thai Police cars」Mattes / Public domain",
+      "license": "Public domain",
+      "description": "タイ警察の車両（一般的なイメージ）",
+      "onScreenText": [
+        "12月8日時点",
+        "被害届なし"
+      ]
+    },
+    {
+      "file": "c05-noarrest.jpg",
+      "category": "city-street",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "source": "Wikimedia Commons「Suvarnabhumi Airport Departures Hall Bangkok Thailand」Khaosaming / CC BY-SA 3.0",
+      "license": "CC BY-SA 3.0",
+      "description": "バンコクの空港の出発ロビー（一般的なイメージ）",
+      "onScreenText": [
+        "報道の時点",
+        "逮捕・拘束は確認されず"
+      ]
+    },
+    {
+      "file": "c07-end.jpg",
+      "category": "official-portrait",
+      "layout": "full-bleed",
+      "realness": "event",
+      "personRole": "BreakingDown 出身の格闘家（騒動の当事者）",
+      "source": "デイリースポーツ 2026-01-02 の記事の写真",
+      "license": "press-user-responsibility",
+      "description": "当事者の報道写真に「まだ分からない」「真相は？」",
+      "onScreenText": [
+        "まだ分からない",
+        "真相は？"
+      ]
+    },
+    {
+      "file": "police-lights.mp4",
+      "category": "night-city",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "夜の光のぼけ（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c06-denial.jpg",
+      "category": "text-card",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "source": "Wikimedia Commons「Pattaya, Walking Street at night, Thailand」Vyacheslav Argenberg / CC BY 4.0",
+      "license": "CC BY 4.0",
+      "description": "パタヤの夜の通り（イメージ）を暗くして「名指しされた格闘家」「関与を否定 検査も表明」",
+      "onScreenText": [
+        "名指しされた格闘家",
+        "関与を否定 検査も表明"
+      ]
+    }
+  ]
+}

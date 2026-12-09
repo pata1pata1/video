@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "news-mt-jolly-chonburi-20261209",
+  "key": "main",
+  "requestId": "pr-news-mt-jolly-chonburi-20261209-main-202612090518",
+  "requestPath": "campaigns/news-mt-jolly-chonburi-20261209/production/video-main.json",
+  "productionId": "news-mt-jolly-chonburi-20261209",
+  "importedAt": "2026-12-09T05:18:33.081Z"
+}

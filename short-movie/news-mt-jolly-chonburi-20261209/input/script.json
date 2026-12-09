@@ -1,0 +1,219 @@
+{
+  "id": "news-mt-jolly-chonburi-20261209",
+  "voice": {
+    "speaker": 13,
+    "name": "雪代 香乃",
+    "engine": "sbv2",
+    "model": "Kano-Yukishiro",
+    "speakerName": "雪代 香乃",
+    "length": 0.85,
+    "credit": "",
+    "speedScale": 1.25
+  },
+  "frame": "full",
+  "caption": "center",
+  "sentenceGap": 0.22,
+  "captionColor": "#c8102e",
+  "pronunciation": {
+    "BreakingDown": "ブレイキングダウン",
+    "X": "エックス",
+    "12月7日": "じゅうにがつなのか",
+    "12月8日": "じゅうにがつようか",
+    "本部長": "ほんぶちょう"
+  },
+  "footage": {
+    "police-lights": {
+      "query": "police siren lights blur night"
+    },
+    "plane-night": {
+      "query": "airplane takeoff night"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "order"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "続報です。",
+          "caption": "{続報}です",
+          "image": "c01-hook.jpg"
+        },
+        {
+          "text": "格闘家の訴えに、",
+          "caption": "格闘家の訴えに"
+        },
+        {
+          "text": "タイの警察が動きました。",
+          "caption": "タイの警察が\n{動きました}"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "post"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "12月7日、",
+          "caption": "{12月7日}",
+          "image": "c02-post.jpg"
+        },
+        {
+          "text": "BreakingDown出身の格闘家が、",
+          "caption": "ブレイキングダウン\n出身の格闘家が"
+        },
+        {
+          "text": "本人のXで、",
+          "caption": "本人の{X}で"
+        },
+        {
+          "text": "タイで薬物を大量に、",
+          "caption": "タイで薬物を大量に"
+        },
+        {
+          "text": "摂取させられたと訴え、",
+          "caption": "摂取させられたと訴え"
+        },
+        {
+          "text": "助けを求めました。",
+          "caption": "助けを求めました"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "order"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "12月8日、",
+          "caption": "{12月8日}",
+          "image": "police-lights.mp4"
+        },
+        {
+          "text": "チョンブリー県警の本部長が、",
+          "caption": "チョンブリー県警の\n本部長が",
+          "image": "c03-order.jpg"
+        },
+        {
+          "text": "事実確認を指示しました。",
+          "caption": "{事実確認}を\n指示しました"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "no-complaint"
+      ],
+      "attribution": [
+        "県警によると"
+      ],
+      "cards": [
+        {
+          "text": "ただ県警によると、",
+          "caption": "ただ県警によると",
+          "image": "c04-nocomplaint.jpg"
+        },
+        {
+          "text": "この時点で、",
+          "caption": "この時点で"
+        },
+        {
+          "text": "被害届は出ていません。",
+          "caption": "被害届は\n{出ていません}"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "no-arrest"
+      ],
+      "attribution": [
+        "報道の時点で"
+      ],
+      "cards": [
+        {
+          "text": "報道の時点で、",
+          "caption": "報道の時点で",
+          "image": "c05-noarrest.jpg"
+        },
+        {
+          "text": "逮捕や拘束は、",
+          "caption": "逮捕や拘束は"
+        },
+        {
+          "text": "確認されていません。",
+          "caption": "{確認されていません}"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "denial"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "名前を挙げられた格闘家は、",
+          "caption": "名前を挙げられた\n格闘家は",
+          "image": "police-lights.mp4"
+        },
+        {
+          "text": "関与を全面的に否定し、",
+          "caption": "関与を\n{全面的に否定}"
+        },
+        {
+          "text": "薬物検査を受けて、",
+          "caption": "薬物検査を受けて",
+          "image": "c06-denial.jpg"
+        },
+        {
+          "text": "公表するとしています。",
+          "caption": "公表するとしています"
+        }
+      ]
+    },
+    {
+      "kind": "unknown",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "本当に薬物を強いられたのかは、",
+          "caption": "本当に薬物を\n強いられたのかは",
+          "image": "c07-end.jpg"
+        },
+        {
+          "text": "まだ分かっていません。",
+          "caption": "まだ{分かっていません}"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたの考えを、",
+          "caption": "あなたの考えを"
+        },
+        {
+          "text": "コメントで教えてください。",
+          "caption": "コメントで\n教えてください"
+        }
+      ]
+    }
+  ]
+}
