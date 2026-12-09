@@ -1,0 +1,225 @@
+{
+  "id": "tsugumi-sanganichi-20261209",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.87,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "pronunciation": {
+    "元日": "がんじつ",
+    "三が日": "さんがにち",
+    "年神様": "としがみさま",
+    "荒神様": "こうじんさま",
+    "若水": "わかみず",
+    "汲んだ": "くんだ",
+    "お雑煮": "おぞうに",
+    "掃き出す": "はきだす",
+    "縁": "えん",
+    "家事": "かじ"
+  },
+  "footage": {
+    "broom": {
+      "query": "sweeping floor broom"
+    },
+    "shrine": {
+      "query": "japanese shrine night lantern"
+    },
+    "water": {
+      "query": "clear water stream sunlight"
+    },
+    "knife": {
+      "query": "knife cutting vegetables wooden board"
+    },
+    "sunrise": {
+      "query": "golden sunrise mist mountains"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "cleaning"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "元日の掃除、",
+          "image": "a01.jpg",
+          "style": "heading"
+        },
+        {
+          "text": "実は福を、",
+          "caption": "実は{福}を",
+          "image": "broom.mp4"
+        },
+        {
+          "text": "掃き出すと言われるんです。"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [
+        "varies"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "三が日に控えるとされる家事、",
+          "image": "a02.jpg"
+        },
+        {
+          "text": "あなたはいくつ、やっていますか？"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "cleaning"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ひとつめ、掃除。",
+          "caption": "1つ目、掃除",
+          "image": "a03.jpg"
+        },
+        {
+          "text": "来てくださった年神様を、",
+          "image": "shrine.mp4",
+          "caption": "来てくださった\n年神様を"
+        },
+        {
+          "text": "追い出してしまう、"
+        },
+        {
+          "text": "という言い伝えです。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "laundry"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ふたつめ、洗濯。",
+          "caption": "2つ目、洗濯",
+          "image": "a05.jpg"
+        },
+        {
+          "text": "水の神様に、",
+          "caption": "{水の神様}に",
+          "image": "water.mp4"
+        },
+        {
+          "text": "休んでもらうためと言われます。"
+        },
+        {
+          "text": "福を洗い流す、という説も。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "knife-fire",
+        "osechi-prepared"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "みっつめ、包丁と火の料理。",
+          "caption": "3つ目、包丁と火の料理",
+          "image": "a07.jpg"
+        },
+        {
+          "text": "刃物は縁を切る、",
+          "image": "knife.mp4"
+        },
+        {
+          "text": "火は荒神様が休めない、と言われます。",
+          "image": "a08.jpg"
+        },
+        {
+          "text": "だからおせちは、",
+          "image": "a09.jpg"
+        },
+        {
+          "text": "前もって作り置きするんですね。",
+          "caption": "前もって{作り置き}するんですね"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "zouni-exception"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ただし、新年に初めて汲んだ、",
+          "caption": "ただし、新年に初めて汲んだ",
+          "image": "a11.jpg",
+          "style": "warn"
+        },
+        {
+          "text": "若水で作るお雑煮は、",
+          "image": "a10.jpg"
+        },
+        {
+          "text": "例外とされます。",
+          "caption": "{例外}とされます"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [
+        "varies"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "地域や家によって違う、言い伝えです。",
+          "image": "sunrise.mp4"
+        },
+        {
+          "text": "あなたの家では、",
+          "image": "a12.jpg"
+        },
+        {
+          "text": "いくつ守っていましたか？"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "production": {
+    "campaignId": "tsugumi-sanganichi-20261209",
+    "key": "main",
+    "requestId": "pr-tsugumi-sanganichi-20261209-main-202612090509",
+    "generatedFrom": "allowedFacts+creative",
+    "note": "Claude が allowedFacts から書いた台本"
+  }
+}

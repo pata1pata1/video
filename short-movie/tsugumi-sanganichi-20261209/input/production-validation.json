@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-09T05:45:14.684Z",
+  "requestId": "pr-tsugumi-sanganichi-20261209-main-202612090509",
+  "scriptSha256": "e75baddef7c401c0877cf5857571fbf38edc4c2fc77319a484b4bf332a796a20",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "mp4Sha256": "ed6d4559517223a6622aeedc90c8cb7034e57434c889edf9ada1a1a34acf643a",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-09T05:59:27Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒から神社の提灯の実写と問いの見出し「福を掃き出す？」",
+    "導入を雲海の朝日の実写に（星空だけの画面をなくした）",
+    "ほうき・澄んだ水・包丁の動く映像と、歌麿・北斎の浮世絵・かまど・おせち・お雑煮の実物が次々に変わる",
+    "Codex の指摘で冒頭を問い形・お雑煮を「若水のお雑煮は例外とされる」・字幕の改行を直した"
+  ],
+  "weaknesses": [
+    "洗濯の水面が約5秒続く",
+    "番号カードの章名が上の字幕と下の見出しで重なる"
+  ],
+  "strongestFrame": "f00（提灯と「福を掃き出す」）",
+  "weakestFrame": "f09（水面）",
+  "visualImpactAssessment": "提灯・浮世絵・かまど・お雑煮の実物と動く映像で、正月の言い伝えの雰囲気がある"
+}

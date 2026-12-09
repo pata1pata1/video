@@ -1,0 +1,25 @@
+{
+  "mp4Sha256": "f7c072565647d261d60b5a6d443158154414ee9161e9f45cb3f2768b3746be85",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-09T05:59:27Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒から七草粥の実物と「実はお粥じゃなかった」、約2秒で寄りに切り替え",
+    "北岱の若菜・俊満の七草の道具の摺物で江戸の絵を見せる",
+    "満月と霧の朝日の動く映像で神秘的な世界観",
+    "七草の名前を2枚の字幕にまとめ、実物の七草の上に出す"
+  ],
+  "weaknesses": [
+    "七草粥の写真が3枚あり似て見える",
+    "締めの朝日が約4秒続く"
+  ],
+  "strongestFrame": "f00（七草粥と見出し）",
+  "weakestFrame": "f16（星空の締めのカード）",
+  "visualImpactAssessment": "七草と粥の実物・江戸の摺物・月と朝日で、季節の行事らしい落ち着いた画になっている"
+}

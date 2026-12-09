@@ -1,0 +1,160 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "a01.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "神社の提灯（Pexels の映像から、イメージ）に見出し",
+      "onScreenText": [
+        "元日の掃除で",
+        "福を掃き出す？"
+      ]
+    },
+    {
+      "file": "broom.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ほうきで床を掃く手元（Pexels・cottonbro studio、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "a02.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲海の朝日（Pexels の映像から、イメージ）に見出し",
+      "onScreenText": [
+        "三が日に控えるとされる",
+        "家事3つ"
+      ]
+    },
+    {
+      "file": "a03.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "ほうきとちりとり（Pexels の映像から）に番号",
+      "onScreenText": [
+        "1",
+        "掃除"
+      ]
+    },
+    {
+      "file": "shrine.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "神社の提灯（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "a05.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "subject",
+      "description": "喜多川歌麿「婦人手業操鏡」の洗濯（ブルックリン美術館、パブリックドメイン）",
+      "onScreenText": [
+        "2つ目",
+        "洗濯"
+      ]
+    },
+    {
+      "file": "water.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "光が差す澄んだ水（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "a07.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "古い家の土間のかまど、Commons パブリックドメイン Fg2",
+      "onScreenText": [
+        "3",
+        "包丁と火"
+      ]
+    },
+    {
+      "file": "knife.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "包丁で野菜を切る手元（Pexels・Mike Jones、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "a08.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "かまど、Commons CC BY 2.0 TANAKA Juuyoh",
+      "onScreenText": [
+        "かまどの神様",
+        "荒神様"
+      ]
+    },
+    {
+      "file": "a09.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "重箱のおせち、Commons CC0 Ocdp",
+      "onScreenText": [
+        "だから",
+        "おせちは作り置き"
+      ]
+    },
+    {
+      "file": "a10.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "お雑煮、Commons CC BY 2.0 atmo",
+      "onScreenText": [
+        "若水のお雑煮は",
+        "例外とされる"
+      ]
+    },
+    {
+      "file": "a11.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "subject",
+      "description": "葛飾北斎「若水の福茶」（米国議会図書館、パブリックドメイン）",
+      "onScreenText": [
+        "新年に初めて汲む",
+        "若水"
+      ]
+    },
+    {
+      "file": "sunrise.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲海の朝日（Pexels・Stanislav Gaberov、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "a12.jpg",
+      "category": "footage",
+      "layout": "text-card",
+      "realness": "drawn",
+      "description": "星空の締めのカード（音声のクレジット）",
+      "onScreenText": [
+        "あなたの家では",
+        "いくつ守ってた？"
+      ]
+    }
+  ]
+}

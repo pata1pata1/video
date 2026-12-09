@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-09T05:45:15.415Z",
+  "requestId": "pr-tsugumi-nanakusa-20261209-main-202612090509",
+  "scriptSha256": "9a73cd98c1faac291d5edf116baaaa959d67db2826c96e9d7321dfb15c53d741",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

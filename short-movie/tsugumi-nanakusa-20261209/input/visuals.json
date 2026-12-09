@@ -1,0 +1,155 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "n01.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "七草粥、Commons CC BY 2.0 Blue Lotus",
+      "onScreenText": [
+        "1月7日の七草粥",
+        "実はお粥じゃなかった"
+      ]
+    },
+    {
+      "file": "n01b.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "七草粥の寄り、Commons CC BY 2.0 Blue Lotus",
+      "onScreenText": [
+        "1月7日の七草粥",
+        "実はお粥じゃなかった"
+      ]
+    },
+    {
+      "file": "n02.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "霧の朝日（Pexels の映像から、イメージ）",
+      "onScreenText": [
+        "1月7日の前に",
+        "知りたい3つ"
+      ]
+    },
+    {
+      "file": "n03.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "drawn",
+      "description": "星空の番号カード",
+      "onScreenText": [
+        "1",
+        "人日の節句"
+      ]
+    },
+    {
+      "file": "moon.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲間の満月（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n05.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "鍋の七草粥、Commons CC BY-SA 4.0 そらみみ",
+      "onScreenText": [
+        "2",
+        "はじめは汁物"
+      ]
+    },
+    {
+      "file": "n06.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "subject",
+      "description": "葛飾北岱「若菜」の摺物（アムステルダム国立美術館、CC0）",
+      "onScreenText": [
+        "日本の",
+        "若菜摘み"
+      ]
+    },
+    {
+      "file": "n07.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "椀の七草粥、Commons CC BY 4.0 Nesnad",
+      "onScreenText": [
+        "のちに",
+        "お粥に"
+      ]
+    },
+    {
+      "file": "n08.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "subject",
+      "description": "窪俊満の七草の道具の摺物（アムステルダム国立美術館、CC0）",
+      "onScreenText": [
+        "江戸時代に",
+        "庶民にも"
+      ]
+    },
+    {
+      "file": "n09.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "七草のセット、Commons CC BY 4.0 Nesnad",
+      "onScreenText": [
+        "3",
+        "春の七草"
+      ]
+    },
+    {
+      "file": "n10.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "皿の上の七草、Commons CC BY-SA 3.0 Nissy-KITAQ",
+      "onScreenText": [
+        "せり なずな",
+        "ごぎょう はこべら"
+      ]
+    },
+    {
+      "file": "n11.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "七草がゆセット、Commons CC BY 2.0 David Pursehouse",
+      "onScreenText": [
+        "ほとけのざ",
+        "すずな すずしろ"
+      ]
+    },
+    {
+      "file": "sunrise.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "霧の野の朝日（Pexels・Matthias Groeneveld、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n12.jpg",
+      "category": "footage",
+      "layout": "text-card",
+      "realness": "drawn",
+      "description": "星空の締めのカード（音声のクレジット）",
+      "onScreenText": [
+        "あなたは",
+        "七草全部言えた？"
+      ]
+    }
+  ]
+}

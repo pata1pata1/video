@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-sanganichi-20261209",
+  "key": "main",
+  "requestId": "pr-tsugumi-sanganichi-20261209-main-202612090509",
+  "requestPath": "campaigns/tsugumi-sanganichi-20261209/production/video-main.json",
+  "productionId": "tsugumi-sanganichi-20261209",
+  "importedAt": "2026-12-09T05:10:10.433Z"
+}

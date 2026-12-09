@@ -1,0 +1,1071 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-09T05:41:37.791Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 91,
+      "scores": {
+        "hookQuality": 80,
+        "visualPacing": 100,
+        "visualVariety": 100,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 82,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 63,
+        "visualStrength": 83,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 80,
+          "findings": [
+            "最初の画面が 3.8 秒間変わらない（3秒以内に画を変える）"
+          ],
+          "fixes": [
+            "冒頭3秒の中で画面を1回以上変える（数字・キーワードのカット）"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 82,
+          "findings": [
+            "6 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 63,
+          "findings": [
+            "前置き・つなぎ・締めの文が 2/6 文"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 83,
+          "findings": [],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.65,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 0,
+              "measured": 16,
+              "maxDiff": 0.029
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 30.5,
+                "to": 33,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.256,
+                "colors": 230,
+                "flat": 0.416,
+                "contrast": 0.428,
+                "photoLike": true,
+                "motion": 0.015
+              },
+              {
+                "t": 1,
+                "edge": 0.261,
+                "colors": 234,
+                "flat": 0.408,
+                "contrast": 0.427,
+                "photoLike": true,
+                "motion": 0.016
+              },
+              {
+                "t": 2,
+                "edge": 0.285,
+                "colors": 254,
+                "flat": 0.393,
+                "contrast": 0.441,
+                "photoLike": true,
+                "motion": 0.029
+              },
+              {
+                "t": 3,
+                "edge": 0.308,
+                "colors": 279,
+                "flat": 0.372,
+                "contrast": 0.448,
+                "photoLike": true,
+                "motion": 0.005
+              },
+              {
+                "t": 5,
+                "edge": 0.135,
+                "colors": 200,
+                "flat": 0.432,
+                "contrast": 0.443,
+                "photoLike": true,
+                "motion": 0.014
+              },
+              {
+                "t": 8,
+                "edge": 0.132,
+                "colors": 152,
+                "flat": 0.712,
+                "contrast": 0.367,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 10.5,
+                "edge": 0.088,
+                "colors": 115,
+                "flat": 0.726,
+                "contrast": 0.261,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 13,
+                "edge": 0.098,
+                "colors": 148,
+                "flat": 0.86,
+                "contrast": 0.309,
+                "photoLike": false,
+                "motion": 0.009
+              },
+              {
+                "t": 15.5,
+                "edge": 0.26,
+                "colors": 228,
+                "flat": 0.437,
+                "contrast": 0.395,
+                "photoLike": true,
+                "motion": 0.014
+              },
+              {
+                "t": 18,
+                "edge": 0.231,
+                "colors": 214,
+                "flat": 0.483,
+                "contrast": 0.575,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 20.5,
+                "edge": 0.23,
+                "colors": 297,
+                "flat": 0.362,
+                "contrast": 0.482,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 23,
+                "edge": 0.22,
+                "colors": 198,
+                "flat": 0.454,
+                "contrast": 0.581,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 25.5,
+                "edge": 0.296,
+                "colors": 383,
+                "flat": 0.334,
+                "contrast": 0.423,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 28,
+                "edge": 0.336,
+                "colors": 272,
+                "flat": 0.337,
+                "contrast": 0.385,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 30.5,
+                "edge": 0.061,
+                "colors": 143,
+                "flat": 0.458,
+                "contrast": 0.421,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 33,
+                "edge": 0.06,
+                "colors": 170,
+                "flat": 0.451,
+                "contrast": 0.419,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 36.02,
+                "edge": 0.172,
+                "colors": 163,
+                "flat": 0.666,
+                "contrast": 0.332,
+                "photoLike": false,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "f00（七草粥と見出し）",
+            "weakestFrame": "f16（星空の締めのカード）",
+            "strengths": [
+              "冒頭0秒から七草粥の実物の寄りと「実はお粥じゃなかった」",
+              "北岱の若菜・俊満の七草の道具の摺物で江戸の絵を見せる",
+              "満月と霧の朝日の動く映像で神秘的な世界観",
+              "七草の名前を実物の七草の上に出す"
+            ],
+            "weaknesses": [
+              "冒頭の七草粥の画が約4.5秒続く",
+              "七草粥の写真が3枚あり似て見える"
+            ],
+            "visualImpactAssessment": "七草と粥の実物・江戸の摺物・月と朝日で、季節の行事らしい落ち着いた画になっている"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.65,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 0,
+          "measured": 16,
+          "maxDiff": 0.029
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 30.5,
+            "to": 33,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.256,
+            "colors": 230,
+            "flat": 0.416,
+            "contrast": 0.428,
+            "photoLike": true,
+            "motion": 0.015
+          },
+          {
+            "t": 1,
+            "edge": 0.261,
+            "colors": 234,
+            "flat": 0.408,
+            "contrast": 0.427,
+            "photoLike": true,
+            "motion": 0.016
+          },
+          {
+            "t": 2,
+            "edge": 0.285,
+            "colors": 254,
+            "flat": 0.393,
+            "contrast": 0.441,
+            "photoLike": true,
+            "motion": 0.029
+          },
+          {
+            "t": 3,
+            "edge": 0.308,
+            "colors": 279,
+            "flat": 0.372,
+            "contrast": 0.448,
+            "photoLike": true,
+            "motion": 0.005
+          },
+          {
+            "t": 5,
+            "edge": 0.135,
+            "colors": 200,
+            "flat": 0.432,
+            "contrast": 0.443,
+            "photoLike": true,
+            "motion": 0.014
+          },
+          {
+            "t": 8,
+            "edge": 0.132,
+            "colors": 152,
+            "flat": 0.712,
+            "contrast": 0.367,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 10.5,
+            "edge": 0.088,
+            "colors": 115,
+            "flat": 0.726,
+            "contrast": 0.261,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 13,
+            "edge": 0.098,
+            "colors": 148,
+            "flat": 0.86,
+            "contrast": 0.309,
+            "photoLike": false,
+            "motion": 0.009
+          },
+          {
+            "t": 15.5,
+            "edge": 0.26,
+            "colors": 228,
+            "flat": 0.437,
+            "contrast": 0.395,
+            "photoLike": true,
+            "motion": 0.014
+          },
+          {
+            "t": 18,
+            "edge": 0.231,
+            "colors": 214,
+            "flat": 0.483,
+            "contrast": 0.575,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 20.5,
+            "edge": 0.23,
+            "colors": 297,
+            "flat": 0.362,
+            "contrast": 0.482,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 23,
+            "edge": 0.22,
+            "colors": 198,
+            "flat": 0.454,
+            "contrast": 0.581,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 25.5,
+            "edge": 0.296,
+            "colors": 383,
+            "flat": 0.334,
+            "contrast": 0.423,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 28,
+            "edge": 0.336,
+            "colors": 272,
+            "flat": 0.337,
+            "contrast": 0.385,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 30.5,
+            "edge": 0.061,
+            "colors": 143,
+            "flat": 0.458,
+            "contrast": 0.421,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 33,
+            "edge": 0.06,
+            "colors": 170,
+            "flat": 0.451,
+            "contrast": 0.419,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 36.02,
+            "edge": 0.172,
+            "colors": 163,
+            "flat": 0.666,
+            "contrast": 0.332,
+            "photoLike": false,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "f00（七草粥と見出し）",
+        "weakestFrame": "f16（星空の締めのカード）",
+        "strengths": [
+          "冒頭0秒から七草粥の実物の寄りと「実はお粥じゃなかった」",
+          "北岱の若菜・俊満の七草の道具の摺物で江戸の絵を見せる",
+          "満月と霧の朝日の動く映像で神秘的な世界観",
+          "七草の名前を実物の七草の上に出す"
+        ],
+        "weaknesses": [
+          "冒頭の七草粥の画が約4.5秒続く",
+          "七草粥の写真が3枚あり似て見える"
+        ],
+        "visualImpactAssessment": "七草と粥の実物・江戸の摺物・月と朝日で、季節の行事らしい落ち着いた画になっている"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-09T06:36:41.696Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 93,
+      "scores": {
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "visualVariety": 100,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 91,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 63,
+        "visualStrength": 85,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [
+            "n01.jpg：文字を読むのに約 2.3 秒かかるのに 1.0 秒しか出ていない"
+          ],
+          "fixes": [
+            "画面は短いキーワード・数字・見出しだけ（例：ナレーション「警視庁は39歳の男を逮捕しました」→ 画面「39歳の男を逮捕」）。説明・出典・注記はナレーションか概要欄へ"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 91,
+          "findings": [
+            "3 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 63,
+          "findings": [
+            "前置き・つなぎ・締めの文が 2/6 文"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 85,
+          "findings": [
+            "映像の強さで overallQuality を 93 点までに抑えた（重み付きの平均 95）"
+          ],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.65,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 1,
+              "measured": 16,
+              "maxDiff": 0.078
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 30.5,
+                "to": 33,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.256,
+                "colors": 233,
+                "flat": 0.415,
+                "contrast": 0.429,
+                "photoLike": true,
+                "motion": 0.026
+              },
+              {
+                "t": 1,
+                "edge": 0.244,
+                "colors": 221,
+                "flat": 0.418,
+                "contrast": 0.413,
+                "photoLike": true,
+                "motion": 0.078
+              },
+              {
+                "t": 2,
+                "edge": 0.241,
+                "colors": 256,
+                "flat": 0.406,
+                "contrast": 0.399,
+                "photoLike": true,
+                "motion": 0.03
+              },
+              {
+                "t": 3,
+                "edge": 0.271,
+                "colors": 286,
+                "flat": 0.392,
+                "contrast": 0.409,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 5,
+                "edge": 0.135,
+                "colors": 195,
+                "flat": 0.426,
+                "contrast": 0.446,
+                "photoLike": true,
+                "motion": 0.014
+              },
+              {
+                "t": 8,
+                "edge": 0.136,
+                "colors": 153,
+                "flat": 0.706,
+                "contrast": 0.368,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 10.5,
+                "edge": 0.087,
+                "colors": 117,
+                "flat": 0.724,
+                "contrast": 0.261,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 13,
+                "edge": 0.098,
+                "colors": 155,
+                "flat": 0.865,
+                "contrast": 0.309,
+                "photoLike": false,
+                "motion": 0.009
+              },
+              {
+                "t": 15.5,
+                "edge": 0.258,
+                "colors": 223,
+                "flat": 0.438,
+                "contrast": 0.394,
+                "photoLike": true,
+                "motion": 0.015
+              },
+              {
+                "t": 18,
+                "edge": 0.224,
+                "colors": 213,
+                "flat": 0.479,
+                "contrast": 0.577,
+                "photoLike": true,
+                "motion": 0.01
+              },
+              {
+                "t": 20.5,
+                "edge": 0.232,
+                "colors": 308,
+                "flat": 0.368,
+                "contrast": 0.483,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 23,
+                "edge": 0.22,
+                "colors": 193,
+                "flat": 0.457,
+                "contrast": 0.581,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 25.5,
+                "edge": 0.301,
+                "colors": 382,
+                "flat": 0.333,
+                "contrast": 0.422,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 28,
+                "edge": 0.294,
+                "colors": 206,
+                "flat": 0.358,
+                "contrast": 0.319,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 30.5,
+                "edge": 0.063,
+                "colors": 145,
+                "flat": 0.461,
+                "contrast": 0.426,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 33,
+                "edge": 0.06,
+                "colors": 170,
+                "flat": 0.449,
+                "contrast": 0.415,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 36.02,
+                "edge": 0.169,
+                "colors": 169,
+                "flat": 0.667,
+                "contrast": 0.329,
+                "photoLike": false,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "f00（七草粥と見出し）",
+            "weakestFrame": "f16（星空の締めのカード）",
+            "strengths": [
+              "冒頭0秒から七草粥の実物と「実はお粥じゃなかった」、約2秒で寄りに切り替え",
+              "北岱の若菜・俊満の七草の道具の摺物で江戸の絵を見せる",
+              "満月と霧の朝日の動く映像で神秘的な世界観",
+              "七草の名前を2枚の字幕にまとめ、実物の七草の上に出す"
+            ],
+            "weaknesses": [
+              "七草粥の写真が3枚あり似て見える",
+              "締めの朝日が約4秒続く"
+            ],
+            "visualImpactAssessment": "七草と粥の実物・江戸の摺物・月と朝日で、季節の行事らしい落ち着いた画になっている"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.65,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 1,
+          "measured": 16,
+          "maxDiff": 0.078
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 30.5,
+            "to": 33,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.256,
+            "colors": 233,
+            "flat": 0.415,
+            "contrast": 0.429,
+            "photoLike": true,
+            "motion": 0.026
+          },
+          {
+            "t": 1,
+            "edge": 0.244,
+            "colors": 221,
+            "flat": 0.418,
+            "contrast": 0.413,
+            "photoLike": true,
+            "motion": 0.078
+          },
+          {
+            "t": 2,
+            "edge": 0.241,
+            "colors": 256,
+            "flat": 0.406,
+            "contrast": 0.399,
+            "photoLike": true,
+            "motion": 0.03
+          },
+          {
+            "t": 3,
+            "edge": 0.271,
+            "colors": 286,
+            "flat": 0.392,
+            "contrast": 0.409,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 5,
+            "edge": 0.135,
+            "colors": 195,
+            "flat": 0.426,
+            "contrast": 0.446,
+            "photoLike": true,
+            "motion": 0.014
+          },
+          {
+            "t": 8,
+            "edge": 0.136,
+            "colors": 153,
+            "flat": 0.706,
+            "contrast": 0.368,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 10.5,
+            "edge": 0.087,
+            "colors": 117,
+            "flat": 0.724,
+            "contrast": 0.261,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 13,
+            "edge": 0.098,
+            "colors": 155,
+            "flat": 0.865,
+            "contrast": 0.309,
+            "photoLike": false,
+            "motion": 0.009
+          },
+          {
+            "t": 15.5,
+            "edge": 0.258,
+            "colors": 223,
+            "flat": 0.438,
+            "contrast": 0.394,
+            "photoLike": true,
+            "motion": 0.015
+          },
+          {
+            "t": 18,
+            "edge": 0.224,
+            "colors": 213,
+            "flat": 0.479,
+            "contrast": 0.577,
+            "photoLike": true,
+            "motion": 0.01
+          },
+          {
+            "t": 20.5,
+            "edge": 0.232,
+            "colors": 308,
+            "flat": 0.368,
+            "contrast": 0.483,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 23,
+            "edge": 0.22,
+            "colors": 193,
+            "flat": 0.457,
+            "contrast": 0.581,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 25.5,
+            "edge": 0.301,
+            "colors": 382,
+            "flat": 0.333,
+            "contrast": 0.422,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 28,
+            "edge": 0.294,
+            "colors": 206,
+            "flat": 0.358,
+            "contrast": 0.319,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 30.5,
+            "edge": 0.063,
+            "colors": 145,
+            "flat": 0.461,
+            "contrast": 0.426,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 33,
+            "edge": 0.06,
+            "colors": 170,
+            "flat": 0.449,
+            "contrast": 0.415,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 36.02,
+            "edge": 0.169,
+            "colors": 169,
+            "flat": 0.667,
+            "contrast": 0.329,
+            "photoLike": false,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "f00（七草粥と見出し）",
+        "weakestFrame": "f16（星空の締めのカード）",
+        "strengths": [
+          "冒頭0秒から七草粥の実物と「実はお粥じゃなかった」、約2秒で寄りに切り替え",
+          "北岱の若菜・俊満の七草の道具の摺物で江戸の絵を見せる",
+          "満月と霧の朝日の動く映像で神秘的な世界観",
+          "七草の名前を2枚の字幕にまとめ、実物の七草の上に出す"
+        ],
+        "weaknesses": [
+          "七草粥の写真が3枚あり似て見える",
+          "締めの朝日が約4秒続く"
+        ],
+        "visualImpactAssessment": "七草と粥の実物・江戸の摺物・月と朝日で、季節の行事らしい落ち着いた画になっている"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 93,
+    "scores": {
+      "hookQuality": 100,
+      "visualPacing": 100,
+      "visualVariety": 100,
+      "onScreenTextLoad": 100,
+      "subtitleReadability": 91,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "informationDensity": 63,
+      "visualStrength": 85,
+      "retentionRisk": 100
+    },
+    "escalation": null
+  }
+}
