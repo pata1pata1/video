@@ -1,0 +1,12 @@
+{
+  "set": "space-family",
+  "license": "自作の生成音源（ffmpeg aevalsrc。外部の音源・サンプルを使っていない）。クレジット不要",
+  "made": "2026-12-09 Claude が作成（ユーザー「あと効果音も入れてもいいからね」）",
+  "use": "セット05 スペースファミリー専用。他のセットに使わない。驚かせる大きな音・暴力的な音は作らない",
+  "sounds": {
+    "star-twinkle": { "seconds": 1.8, "gainDb": -18, "for": "章（①〜⑤）の見出しが出る瞬間" },
+    "bubble": { "seconds": 0.45, "gainDb": -18, "for": "水の玉・浮かぶものが出る瞬間" },
+    "reveal-bell": { "seconds": 2.6, "gainDb": -18, "for": "意外な答え（丸い炎など）・締め" },
+    "drift": { "seconds": 0.9, "gainDb": -22, "for": "大きな場面の切り替え" }
+  }
+}
