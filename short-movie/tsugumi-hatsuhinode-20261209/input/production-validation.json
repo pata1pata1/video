@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-09T00:58:16.112Z",
+  "requestId": "pr-tsugumi-hatsuhinode-20261209-main-202612082334",
+  "scriptSha256": "2f882e86499db2e7a30620276f5919ab85fd6c857806409b6907874948fd10d3",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

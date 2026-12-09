@@ -1,0 +1,207 @@
+{
+  "id": "tsugumi-otoso-20261209",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.87,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "pronunciation": {
+    "お屠蘇": "おとそ",
+    "屠蘇散": "とそさん",
+    "一杯": "いっぱい",
+    "山椒": "さんしょう",
+    "桔梗": "ききょう",
+    "薬酒": "やくしゅ",
+    "元日": "がんじつ",
+    "年長者": "ねんちょうしゃ",
+    "家長": "かちょう",
+    "生気": "せいき",
+    "厄年": "やくどし",
+    "盃": "さかずき",
+    "真似": "まね"
+  },
+  "footage": {
+    "sunrise": {
+      "query": "golden sunrise clouds sky"
+    },
+    "shrine": {
+      "query": "japanese shrine morning light"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "young-first"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "お屠蘇の最初の一杯、",
+          "image": "o01.jpg",
+          "style": "heading"
+        },
+        {
+          "text": "実は一番若い人から、",
+          "caption": "実は{一番若い人}から",
+          "image": "o01c.jpg"
+        },
+        {
+          "text": "飲むんです。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "what"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "お屠蘇は、家族の健康を願う、",
+          "image": "o02.jpg"
+        },
+        {
+          "text": "元日の薬酒。"
+        },
+        {
+          "text": "山椒や桔梗などの屠蘇散を、",
+          "image": "o03.jpg"
+        },
+        {
+          "text": "お酒やみりんに浸して作ります。"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたの家の作法と、",
+          "image": "sunrise.mp4"
+        },
+        {
+          "text": "比べてみてください。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "young-first"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ひとつめ、若い人から年長者へ。",
+          "image": "o04.jpg",
+          "caption": "1つ目、若い人から年長者へ"
+        },
+        {
+          "text": "若い人の生気を、",
+          "image": "o05.jpg"
+        },
+        {
+          "text": "年長者に渡す意味が、"
+        },
+        {
+          "text": "あるとされます。"
+        },
+        {
+          "text": "家長から回す家もあります。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "yakudoshi-last"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ふたつめ、厄年の人は最後に。",
+          "image": "o06.jpg",
+          "caption": "2つ目、厄年の人は{最後}に"
+        },
+        {
+          "text": "厄年でない人が口をつけた盃に、",
+          "image": "o06b.jpg"
+        },
+        {
+          "text": "厄を払う力があると、",
+          "image": "shrine.mp4"
+        },
+        {
+          "text": "言われているからです。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "no-drink"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "みっつめ、子どもと、",
+          "image": "o08.jpg",
+          "caption": "3つ目、子どもと"
+        },
+        {
+          "text": "車を運転する人は、"
+        },
+        {
+          "text": "口をつける真似だけで大丈夫です。",
+          "caption": "口をつける、{真似だけ}で大丈夫",
+          "style": "warn"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたの家では、",
+          "image": "o01b.jpg"
+        },
+        {
+          "text": "誰から飲んでいましたか？"
+        },
+        {
+          "text": "コメントで教えてください。"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "production": {
+    "campaignId": "tsugumi-otoso-20261209",
+    "key": "main",
+    "requestId": "pr-tsugumi-otoso-20261209-main-202612082334",
+    "generatedFrom": "allowedFacts+creative",
+    "note": "Claude が allowedFacts から書いた台本"
+  }
+}

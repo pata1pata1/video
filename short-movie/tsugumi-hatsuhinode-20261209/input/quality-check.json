@@ -1,0 +1,1161 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-08T23:54:22.224Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 90,
+      "scores": {
+        "hookQuality": 70,
+        "visualPacing": 97,
+        "visualVariety": 100,
+        "onScreenTextLoad": 90,
+        "subtitleReadability": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 100,
+        "visualStrength": 83,
+        "retentionRisk": 90
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 70,
+          "findings": [
+            "最初の画面が 4.9 秒間変わらない（3秒以内に画を変える）",
+            "冒頭に続きを見たくなる仕掛け（問い・意外性）がない"
+          ],
+          "fixes": [
+            "冒頭3秒の中で画面を1回以上変える（数字・キーワードのカット）",
+            "冒頭に問いか意外な一点を入れる（報道にある事実の範囲で）"
+          ]
+        },
+        "visualPacing": {
+          "score": 97,
+          "findings": [
+            "画面の切り替えが平均 4.1 秒に1回（目安 4 秒以内）",
+            "同じ画面が最長 6.9 秒続く（clouds.mp4。目安 6 秒以内）"
+          ],
+          "fixes": [
+            "1文ごと（2〜4秒）に画を変える。同じ画像を続けるならズーム先・切り抜きを変えて別カットにする"
+          ]
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 90,
+          "findings": [
+            "h04.jpg：ナレーションの文をそのまま画面に出している（「東京より8分早い」）",
+            "h09.jpg：ナレーションの文をそのまま画面に出している（「国立天文台の計算」）"
+          ],
+          "fixes": [
+            "画面は短いキーワード・数字・見出しだけ（例：ナレーション「警視庁は39歳の男を逮捕しました」→ 画面「39歳の男を逮捕」）。説明・出典・注記はナレーションか概要欄へ"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 83,
+          "findings": [],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.79,
+            "diagramRatio": 0,
+            "cardRatio": 0.07,
+            "motionEvidence": {
+              "movingFrames": 0,
+              "measured": 18,
+              "maxDiff": 0.043
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 30.5,
+                "to": 35.5,
+                "frames": 3
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.201,
+                "colors": 239,
+                "flat": 0.506,
+                "contrast": 0.327,
+                "photoLike": true,
+                "motion": 0.043
+              },
+              {
+                "t": 1,
+                "edge": 0.243,
+                "colors": 269,
+                "flat": 0.429,
+                "contrast": 0.373,
+                "photoLike": true,
+                "motion": 0.004
+              },
+              {
+                "t": 2,
+                "edge": 0.216,
+                "colors": 242,
+                "flat": 0.481,
+                "contrast": 0.327,
+                "photoLike": true,
+                "motion": 0.027
+              },
+              {
+                "t": 3,
+                "edge": 0.244,
+                "colors": 266,
+                "flat": 0.446,
+                "contrast": 0.379,
+                "photoLike": true,
+                "motion": 0.023
+              },
+              {
+                "t": 5,
+                "edge": 0.233,
+                "colors": 212,
+                "flat": 0.398,
+                "contrast": 0.333,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 8,
+                "edge": 0.178,
+                "colors": 244,
+                "flat": 0.496,
+                "contrast": 0.533,
+                "photoLike": true,
+                "motion": 0.002
+              },
+              {
+                "t": 10.5,
+                "edge": 0.196,
+                "colors": 247,
+                "flat": 0.486,
+                "contrast": 0.529,
+                "photoLike": true,
+                "motion": 0.002
+              },
+              {
+                "t": 13,
+                "edge": 0.191,
+                "colors": 293,
+                "flat": 0.423,
+                "contrast": 0.422,
+                "photoLike": true,
+                "motion": 0.005
+              },
+              {
+                "t": 15.5,
+                "edge": 0.226,
+                "colors": 301,
+                "flat": 0.405,
+                "contrast": 0.449,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.202,
+                "colors": 265,
+                "flat": 0.356,
+                "contrast": 0.459,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 20.5,
+                "edge": 0.193,
+                "colors": 194,
+                "flat": 0.454,
+                "contrast": 0.358,
+                "photoLike": true,
+                "motion": 0.017
+              },
+              {
+                "t": 23,
+                "edge": 0.133,
+                "colors": 270,
+                "flat": 0.442,
+                "contrast": 0.307,
+                "photoLike": true,
+                "motion": 0.014
+              },
+              {
+                "t": 25.5,
+                "edge": 0.156,
+                "colors": 205,
+                "flat": 0.459,
+                "contrast": 0.393,
+                "photoLike": true,
+                "motion": 0.024
+              },
+              {
+                "t": 28,
+                "edge": 0.119,
+                "colors": 192,
+                "flat": 0.733,
+                "contrast": 0.3,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 30.5,
+                "edge": 0.084,
+                "colors": 119,
+                "flat": 0.517,
+                "contrast": 0.286,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 33,
+                "edge": 0.115,
+                "colors": 126,
+                "flat": 0.508,
+                "contrast": 0.304,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 35.5,
+                "edge": 0.12,
+                "colors": 141,
+                "flat": 0.555,
+                "contrast": 0.277,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 38,
+                "edge": 0.257,
+                "colors": 259,
+                "flat": 0.389,
+                "contrast": 0.414,
+                "photoLike": true,
+                "motion": 0.027
+              },
+              {
+                "t": 40.9,
+                "edge": 0.252,
+                "colors": 273,
+                "flat": 0.38,
+                "contrast": 0.403,
+                "photoLike": true,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "f00（鳥居と朝日・57分も違う）",
+            "weakestFrame": "f10（父島の曇りの浜）",
+            "strengths": [
+              "冒頭0秒から元日の鳥居と朝日の実写＋「57分も違う」の大きな数字",
+              "富士山頂・父島・沖縄の浜・東京の朝日と、場所ごとに実物の写真が変わる",
+              "金色の数字と時刻が大きく、音声なしでも何の比較か分かる",
+              "海の朝日・雲海の動く映像を挟む"
+            ],
+            "weaknesses": [
+              "冒頭の鳥居の画が約4.5秒続く",
+              "「東京より8分早いんです」の字幕が「んで/す」で2行に割れた",
+              "父島の写真は曇りの浜で朝の感じが弱い"
+            ],
+            "visualImpactAssessment": "朝日の実写が主役で神秘的な色味。数字の比較が分かりやすい"
+          }
+        },
+        "retentionRisk": {
+          "score": 90,
+          "findings": [
+            "最後が事務的な締め（「あなたの街の初日の出は、何時でしょうか？コメントで教えてください。」）。最後まで見る理由・コメントする理由がない"
+          ],
+          "fixes": [
+            "最後は本題の一番強い一言か、内容に合う問いかけで終える（無理に問いの形にしない。出典は概要欄にだけ書く）"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.79,
+        "diagramRatio": 0,
+        "cardRatio": 0.07,
+        "motionEvidence": {
+          "movingFrames": 0,
+          "measured": 18,
+          "maxDiff": 0.043
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 30.5,
+            "to": 35.5,
+            "frames": 3
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.201,
+            "colors": 239,
+            "flat": 0.506,
+            "contrast": 0.327,
+            "photoLike": true,
+            "motion": 0.043
+          },
+          {
+            "t": 1,
+            "edge": 0.243,
+            "colors": 269,
+            "flat": 0.429,
+            "contrast": 0.373,
+            "photoLike": true,
+            "motion": 0.004
+          },
+          {
+            "t": 2,
+            "edge": 0.216,
+            "colors": 242,
+            "flat": 0.481,
+            "contrast": 0.327,
+            "photoLike": true,
+            "motion": 0.027
+          },
+          {
+            "t": 3,
+            "edge": 0.244,
+            "colors": 266,
+            "flat": 0.446,
+            "contrast": 0.379,
+            "photoLike": true,
+            "motion": 0.023
+          },
+          {
+            "t": 5,
+            "edge": 0.233,
+            "colors": 212,
+            "flat": 0.398,
+            "contrast": 0.333,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 8,
+            "edge": 0.178,
+            "colors": 244,
+            "flat": 0.496,
+            "contrast": 0.533,
+            "photoLike": true,
+            "motion": 0.002
+          },
+          {
+            "t": 10.5,
+            "edge": 0.196,
+            "colors": 247,
+            "flat": 0.486,
+            "contrast": 0.529,
+            "photoLike": true,
+            "motion": 0.002
+          },
+          {
+            "t": 13,
+            "edge": 0.191,
+            "colors": 293,
+            "flat": 0.423,
+            "contrast": 0.422,
+            "photoLike": true,
+            "motion": 0.005
+          },
+          {
+            "t": 15.5,
+            "edge": 0.226,
+            "colors": 301,
+            "flat": 0.405,
+            "contrast": 0.449,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.202,
+            "colors": 265,
+            "flat": 0.356,
+            "contrast": 0.459,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 20.5,
+            "edge": 0.193,
+            "colors": 194,
+            "flat": 0.454,
+            "contrast": 0.358,
+            "photoLike": true,
+            "motion": 0.017
+          },
+          {
+            "t": 23,
+            "edge": 0.133,
+            "colors": 270,
+            "flat": 0.442,
+            "contrast": 0.307,
+            "photoLike": true,
+            "motion": 0.014
+          },
+          {
+            "t": 25.5,
+            "edge": 0.156,
+            "colors": 205,
+            "flat": 0.459,
+            "contrast": 0.393,
+            "photoLike": true,
+            "motion": 0.024
+          },
+          {
+            "t": 28,
+            "edge": 0.119,
+            "colors": 192,
+            "flat": 0.733,
+            "contrast": 0.3,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 30.5,
+            "edge": 0.084,
+            "colors": 119,
+            "flat": 0.517,
+            "contrast": 0.286,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 33,
+            "edge": 0.115,
+            "colors": 126,
+            "flat": 0.508,
+            "contrast": 0.304,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 35.5,
+            "edge": 0.12,
+            "colors": 141,
+            "flat": 0.555,
+            "contrast": 0.277,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 38,
+            "edge": 0.257,
+            "colors": 259,
+            "flat": 0.389,
+            "contrast": 0.414,
+            "photoLike": true,
+            "motion": 0.027
+          },
+          {
+            "t": 40.9,
+            "edge": 0.252,
+            "colors": 273,
+            "flat": 0.38,
+            "contrast": 0.403,
+            "photoLike": true,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "f00（鳥居と朝日・57分も違う）",
+        "weakestFrame": "f10（父島の曇りの浜）",
+        "strengths": [
+          "冒頭0秒から元日の鳥居と朝日の実写＋「57分も違う」の大きな数字",
+          "富士山頂・父島・沖縄の浜・東京の朝日と、場所ごとに実物の写真が変わる",
+          "金色の数字と時刻が大きく、音声なしでも何の比較か分かる",
+          "海の朝日・雲海の動く映像を挟む"
+        ],
+        "weaknesses": [
+          "冒頭の鳥居の画が約4.5秒続く",
+          "「東京より8分早いんです」の字幕が「んで/す」で2行に割れた",
+          "父島の写真は曇りの浜で朝の感じが弱い"
+        ],
+        "visualImpactAssessment": "朝日の実写が主役で神秘的な色味。数字の比較が分かりやすい"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-09T01:15:20.385Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 92,
+      "scores": {
+        "hookQuality": 90,
+        "visualPacing": 100,
+        "visualVariety": 100,
+        "onScreenTextLoad": 90,
+        "subtitleReadability": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 100,
+        "visualStrength": 83,
+        "retentionRisk": 90
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 90,
+          "findings": [
+            "冒頭に続きを見たくなる仕掛け（問い・意外性）がない"
+          ],
+          "fixes": [
+            "冒頭に問いか意外な一点を入れる（報道にある事実の範囲で）"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 90,
+          "findings": [
+            "h01.jpg：文字を読むのに約 2.1 秒かかるのに 2.0 秒しか出ていない",
+            "h04.jpg：ナレーションの文をそのまま画面に出している（「東京より8分早い」）",
+            "h09.jpg：ナレーションの文をそのまま画面に出している（「国立天文台の計算」）"
+          ],
+          "fixes": [
+            "画面は短いキーワード・数字・見出しだけ（例：ナレーション「警視庁は39歳の男を逮捕しました」→ 画面「39歳の男を逮捕」）。説明・出典・注記はナレーションか概要欄へ"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 83,
+          "findings": [
+            "映像の強さで overallQuality を 92 点までに抑えた（重み付きの平均 93）"
+          ],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.74,
+            "diagramRatio": 0,
+            "cardRatio": 0.17,
+            "motionEvidence": {
+              "movingFrames": 0,
+              "measured": 18,
+              "maxDiff": 0.047
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 8,
+                "to": 10.5,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.2,
+                "colors": 239,
+                "flat": 0.505,
+                "contrast": 0.327,
+                "photoLike": true,
+                "motion": 0.047
+              },
+              {
+                "t": 1,
+                "edge": 0.253,
+                "colors": 279,
+                "flat": 0.413,
+                "contrast": 0.376,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 2,
+                "edge": 0.212,
+                "colors": 206,
+                "flat": 0.404,
+                "contrast": 0.321,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 3,
+                "edge": 0.142,
+                "colors": 150,
+                "flat": 0.382,
+                "contrast": 0.517,
+                "photoLike": true,
+                "motion": 0.026
+              },
+              {
+                "t": 5,
+                "edge": 0.143,
+                "colors": 134,
+                "flat": 0.355,
+                "contrast": 0.437,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 8,
+                "edge": 0.156,
+                "colors": 142,
+                "flat": 0.686,
+                "contrast": 0.374,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 10.5,
+                "edge": 0.181,
+                "colors": 138,
+                "flat": 0.68,
+                "contrast": 0.375,
+                "photoLike": false,
+                "motion": 0.002
+              },
+              {
+                "t": 13,
+                "edge": 0.193,
+                "colors": 292,
+                "flat": 0.418,
+                "contrast": 0.422,
+                "photoLike": true,
+                "motion": 0.005
+              },
+              {
+                "t": 15.5,
+                "edge": 0.227,
+                "colors": 313,
+                "flat": 0.42,
+                "contrast": 0.448,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.199,
+                "colors": 270,
+                "flat": 0.353,
+                "contrast": 0.459,
+                "photoLike": true,
+                "motion": 0.005
+              },
+              {
+                "t": 20.5,
+                "edge": 0.193,
+                "colors": 193,
+                "flat": 0.452,
+                "contrast": 0.358,
+                "photoLike": true,
+                "motion": 0.017
+              },
+              {
+                "t": 23,
+                "edge": 0.133,
+                "colors": 275,
+                "flat": 0.44,
+                "contrast": 0.307,
+                "photoLike": true,
+                "motion": 0.014
+              },
+              {
+                "t": 25.5,
+                "edge": 0.156,
+                "colors": 203,
+                "flat": 0.462,
+                "contrast": 0.393,
+                "photoLike": true,
+                "motion": 0.024
+              },
+              {
+                "t": 28,
+                "edge": 0.118,
+                "colors": 185,
+                "flat": 0.733,
+                "contrast": 0.3,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 30.5,
+                "edge": 0.085,
+                "colors": 118,
+                "flat": 0.518,
+                "contrast": 0.286,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 33,
+                "edge": 0.153,
+                "colors": 234,
+                "flat": 0.541,
+                "contrast": 0.551,
+                "photoLike": true,
+                "motion": 0.036
+              },
+              {
+                "t": 35.5,
+                "edge": 0.138,
+                "colors": 240,
+                "flat": 0.584,
+                "contrast": 0.473,
+                "photoLike": false,
+                "motion": 0.036
+              },
+              {
+                "t": 38,
+                "edge": 0.266,
+                "colors": 275,
+                "flat": 0.378,
+                "contrast": 0.411,
+                "photoLike": true,
+                "motion": 0.027
+              },
+              {
+                "t": 40.9,
+                "edge": 0.27,
+                "colors": 275,
+                "flat": 0.376,
+                "contrast": 0.398,
+                "photoLike": true,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "f00（鳥居と朝日・57分も違う）",
+            "weakestFrame": "f10（父島の曇りの浜）",
+            "strengths": [
+              "冒頭0秒から元日の鳥居と朝日の実写＋「57分も違う」の大きな数字",
+              "富士山頂・父島・沖縄の浜・東京の朝日と、場所ごとに実物の写真が変わる",
+              "金色の数字と時刻が大きく、音声なしでも何の比較か分かる",
+              "海の朝日・雲海の動く映像を挟む",
+              "Codex の指摘で冒頭2秒・東京・終盤の長い画を切り替え、音声のクレジットを締めの画面に追加"
+            ],
+            "weaknesses": [
+              "東京の写真は字幕と重なる短い間だけで、時刻は字幕と星空のカードで伝える",
+              "父島の写真は曇りの浜で朝の感じが弱い"
+            ],
+            "visualImpactAssessment": "朝日の実写が主役で神秘的な色味。数字の比較が分かりやすい"
+          }
+        },
+        "retentionRisk": {
+          "score": 90,
+          "findings": [
+            "最後が事務的な締め（「あなたの街の初日の出は、何時でしょうか？コメントで教えてください。」）。最後まで見る理由・コメントする理由がない"
+          ],
+          "fixes": [
+            "最後は本題の一番強い一言か、内容に合う問いかけで終える（無理に問いの形にしない。出典は概要欄にだけ書く）"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.74,
+        "diagramRatio": 0,
+        "cardRatio": 0.17,
+        "motionEvidence": {
+          "movingFrames": 0,
+          "measured": 18,
+          "maxDiff": 0.047
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 8,
+            "to": 10.5,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.2,
+            "colors": 239,
+            "flat": 0.505,
+            "contrast": 0.327,
+            "photoLike": true,
+            "motion": 0.047
+          },
+          {
+            "t": 1,
+            "edge": 0.253,
+            "colors": 279,
+            "flat": 0.413,
+            "contrast": 0.376,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 2,
+            "edge": 0.212,
+            "colors": 206,
+            "flat": 0.404,
+            "contrast": 0.321,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 3,
+            "edge": 0.142,
+            "colors": 150,
+            "flat": 0.382,
+            "contrast": 0.517,
+            "photoLike": true,
+            "motion": 0.026
+          },
+          {
+            "t": 5,
+            "edge": 0.143,
+            "colors": 134,
+            "flat": 0.355,
+            "contrast": 0.437,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 8,
+            "edge": 0.156,
+            "colors": 142,
+            "flat": 0.686,
+            "contrast": 0.374,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 10.5,
+            "edge": 0.181,
+            "colors": 138,
+            "flat": 0.68,
+            "contrast": 0.375,
+            "photoLike": false,
+            "motion": 0.002
+          },
+          {
+            "t": 13,
+            "edge": 0.193,
+            "colors": 292,
+            "flat": 0.418,
+            "contrast": 0.422,
+            "photoLike": true,
+            "motion": 0.005
+          },
+          {
+            "t": 15.5,
+            "edge": 0.227,
+            "colors": 313,
+            "flat": 0.42,
+            "contrast": 0.448,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.199,
+            "colors": 270,
+            "flat": 0.353,
+            "contrast": 0.459,
+            "photoLike": true,
+            "motion": 0.005
+          },
+          {
+            "t": 20.5,
+            "edge": 0.193,
+            "colors": 193,
+            "flat": 0.452,
+            "contrast": 0.358,
+            "photoLike": true,
+            "motion": 0.017
+          },
+          {
+            "t": 23,
+            "edge": 0.133,
+            "colors": 275,
+            "flat": 0.44,
+            "contrast": 0.307,
+            "photoLike": true,
+            "motion": 0.014
+          },
+          {
+            "t": 25.5,
+            "edge": 0.156,
+            "colors": 203,
+            "flat": 0.462,
+            "contrast": 0.393,
+            "photoLike": true,
+            "motion": 0.024
+          },
+          {
+            "t": 28,
+            "edge": 0.118,
+            "colors": 185,
+            "flat": 0.733,
+            "contrast": 0.3,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 30.5,
+            "edge": 0.085,
+            "colors": 118,
+            "flat": 0.518,
+            "contrast": 0.286,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 33,
+            "edge": 0.153,
+            "colors": 234,
+            "flat": 0.541,
+            "contrast": 0.551,
+            "photoLike": true,
+            "motion": 0.036
+          },
+          {
+            "t": 35.5,
+            "edge": 0.138,
+            "colors": 240,
+            "flat": 0.584,
+            "contrast": 0.473,
+            "photoLike": false,
+            "motion": 0.036
+          },
+          {
+            "t": 38,
+            "edge": 0.266,
+            "colors": 275,
+            "flat": 0.378,
+            "contrast": 0.411,
+            "photoLike": true,
+            "motion": 0.027
+          },
+          {
+            "t": 40.9,
+            "edge": 0.27,
+            "colors": 275,
+            "flat": 0.376,
+            "contrast": 0.398,
+            "photoLike": true,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "f00（鳥居と朝日・57分も違う）",
+        "weakestFrame": "f10（父島の曇りの浜）",
+        "strengths": [
+          "冒頭0秒から元日の鳥居と朝日の実写＋「57分も違う」の大きな数字",
+          "富士山頂・父島・沖縄の浜・東京の朝日と、場所ごとに実物の写真が変わる",
+          "金色の数字と時刻が大きく、音声なしでも何の比較か分かる",
+          "海の朝日・雲海の動く映像を挟む",
+          "Codex の指摘で冒頭2秒・東京・終盤の長い画を切り替え、音声のクレジットを締めの画面に追加"
+        ],
+        "weaknesses": [
+          "東京の写真は字幕と重なる短い間だけで、時刻は字幕と星空のカードで伝える",
+          "父島の写真は曇りの浜で朝の感じが弱い"
+        ],
+        "visualImpactAssessment": "朝日の実写が主役で神秘的な色味。数字の比較が分かりやすい"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 92,
+    "scores": {
+      "hookQuality": 90,
+      "visualPacing": 100,
+      "visualVariety": 100,
+      "onScreenTextLoad": 90,
+      "subtitleReadability": 100,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "informationDensity": 100,
+      "visualStrength": 83,
+      "retentionRisk": 90
+    },
+    "escalation": null
+  }
+}

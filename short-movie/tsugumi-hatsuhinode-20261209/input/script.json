@@ -1,0 +1,241 @@
+{
+  "id": "tsugumi-hatsuhinode-20261209",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.87,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "pronunciation": {
+    "2027年": "にせんにじゅうななねん",
+    "初日の出": "はつひので",
+    "6時50分": "ろくじごじゅっぷん",
+    "6時42分": "ろくじよんじゅうにふん",
+    "8分": "はっぷん",
+    "6時20分": "ろくじにじゅっぷん",
+    "30分": "さんじゅっぷん",
+    "7時17分": "しちじじゅうななふん",
+    "57分": "ごじゅうななふん",
+    "7時05分": "しちじごふん",
+    "7時06分": "しちじろっぷん",
+    "父島": "ちちじま",
+    "那覇": "ナハ",
+    "小笠原": "おがさわら",
+    "国立天文台": "こくりつてんもんだい",
+    "富士山頂": "ふじさんちょう",
+    "3つ": "みっつ"
+  },
+  "footage": {
+    "sea": {
+      "query": "ocean sunrise golden"
+    },
+    "clouds": {
+      "query": "sunrise clouds timelapse"
+    },
+    "dawn": {
+      "query": "sunrise timelapse golden sky"
+    },
+    "mist": {
+      "query": "mountain sunrise mist"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "chichijima",
+        "naha"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2027年の初日の出、",
+          "image": "h01.jpg",
+          "caption": "2027年の初日の出",
+          "style": "heading"
+        },
+        {
+          "text": "同じ日本なのに、",
+          "image": "dawn.mp4"
+        },
+        {
+          "text": "57分も違うんです。",
+          "caption": "{57分}も違うんです"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "tokyo"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "東京は6時50分。",
+          "image": "h02.jpg",
+          "caption": "東京は{6時50分}"
+        },
+        {
+          "text": "富士山頂と父島と那覇で、",
+          "image": "h02b.jpg"
+        },
+        {
+          "text": "あなたの街と比べてみてください。",
+          "caption": "あなたの街と、比べてみてください"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "fuji"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ひとつめ、富士山頂。",
+          "image": "h03.jpg",
+          "caption": "1つ目、富士山頂"
+        },
+        {
+          "text": "6時42分で、",
+          "caption": "{6時42分}で"
+        },
+        {
+          "text": "東京より8分早いんです。",
+          "caption": "東京より{8分}\n早いんです"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "elevation"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "高い場所ほど、",
+          "image": "h04.jpg"
+        },
+        {
+          "text": "日の出は早くなります。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "chichijima"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ふたつめ、小笠原の父島。",
+          "image": "h05.jpg",
+          "caption": "2つ目、小笠原の父島"
+        },
+        {
+          "text": "6時20分。",
+          "caption": "{6時20分}"
+        },
+        {
+          "text": "東京より30分も早い朝です。",
+          "image": "sea.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "naha"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "みっつめ、沖縄の那覇。",
+          "image": "h07.jpg",
+          "caption": "3つ目、沖縄の那覇"
+        },
+        {
+          "text": "7時17分。",
+          "caption": "{7時17分}"
+        },
+        {
+          "text": "父島とは、",
+          "image": "h08.jpg"
+        },
+        {
+          "text": "57分も違います。",
+          "caption": "{57分}も違います"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "others",
+        "calc"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "大阪は7時05分、",
+          "image": "clouds.mp4"
+        },
+        {
+          "text": "札幌は7時06分。"
+        },
+        {
+          "text": "時刻は国立天文台の計算で、",
+          "image": "mist.mp4"
+        },
+        {
+          "text": "山や天気で変わります。",
+          "style": "warn"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたの街の初日の出は、",
+          "image": "h09.jpg"
+        },
+        {
+          "text": "何時でしょうか？"
+        },
+        {
+          "text": "コメントで教えてください。"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "production": {
+    "campaignId": "tsugumi-hatsuhinode-20261209",
+    "key": "main",
+    "requestId": "pr-tsugumi-hatsuhinode-20261209-main-202612082334",
+    "generatedFrom": "allowedFacts+creative",
+    "note": "Claude が allowedFacts から書いた台本"
+  }
+}

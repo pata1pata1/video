@@ -1,0 +1,140 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "h01.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "元日の初日の出と鳥居（2017年元日）、Commons CC BY 4.0 観光・CP課",
+      "onScreenText": [
+        "2027年 元日",
+        "初日の出57分も違う"
+      ]
+    },
+    {
+      "file": "h02.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "東京の日の出（皇居外苑から）、Commons CC BY 4.0 Don Ramey Logan",
+      "onScreenText": [
+        "東京",
+        "6時50分"
+      ]
+    },
+    {
+      "file": "h03.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "富士山頂からの日の出、Commons CC BY-SA 2.0 Ludovic Lubeigt",
+      "onScreenText": [
+        "1",
+        "富士山頂6時42分"
+      ]
+    },
+    {
+      "file": "h04.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "富士山からの日の出の空、Commons CC0 Photos of Japan",
+      "onScreenText": [
+        "東京より8分早い",
+        "高いほど早い朝"
+      ]
+    },
+    {
+      "file": "h05.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "小笠原・父島の前浜、Commons CC BY-SA 3.0 takeakisky homma",
+      "onScreenText": [
+        "2",
+        "小笠原 父島6時20分"
+      ]
+    },
+    {
+      "file": "sea.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "海の日の出（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "h07.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "沖縄の浜の日の出、Commons CC BY-SA 3.0 VKaeru",
+      "onScreenText": [
+        "3",
+        "沖縄 那覇7時17分"
+      ]
+    },
+    {
+      "file": "h08.jpg",
+      "category": "text-card",
+      "layout": "text-card",
+      "realness": "drawn",
+      "description": "星空の上の差のカード",
+      "onScreenText": [
+        "父島と那覇",
+        "57分の差"
+      ]
+    },
+    {
+      "file": "clouds.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲海と空（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "h09.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "2020年元日の諏訪湖の初日の出、Commons CC BY-SA 2.0 Big Ben in Japan",
+      "onScreenText": [
+        "国立天文台の計算",
+        "あなたの街は何時？"
+      ]
+    },
+    {
+      "file": "dawn.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲の上の朝日（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "h02b.jpg",
+      "category": "text-card",
+      "layout": "text-card",
+      "realness": "drawn",
+      "description": "星空の上の比べる地点のカード",
+      "onScreenText": [
+        "富士山頂・父島・那覇",
+        "あなたの街は？"
+      ]
+    },
+    {
+      "file": "mist.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲海と山の朝（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

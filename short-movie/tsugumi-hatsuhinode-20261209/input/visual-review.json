@@ -1,0 +1,26 @@
+{
+  "mp4Sha256": "316351c0614c94937c2939e9953ba1280700e11a004a8fd2de287cbca9b96d1a",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-09T01:15:07.196Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒から元日の鳥居と朝日の実写＋「57分も違う」の大きな数字",
+    "富士山頂・父島・沖縄の浜・東京の朝日と、場所ごとに実物の写真が変わる",
+    "金色の数字と時刻が大きく、音声なしでも何の比較か分かる",
+    "海の朝日・雲海の動く映像を挟む",
+    "Codex の指摘で冒頭2秒・東京・終盤の長い画を切り替え、音声のクレジットを締めの画面に追加"
+  ],
+  "weaknesses": [
+    "東京の写真は字幕と重なる短い間だけで、時刻は字幕と星空のカードで伝える",
+    "父島の写真は曇りの浜で朝の感じが弱い"
+  ],
+  "strongestFrame": "f00（鳥居と朝日・57分も違う）",
+  "weakestFrame": "f10（父島の曇りの浜）",
+  "visualImpactAssessment": "朝日の実写が主役で神秘的な色味。数字の比較が分かりやすい"
+}

@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-otoso-20261209",
+  "key": "main",
+  "requestId": "pr-tsugumi-otoso-20261209-main-202612082334",
+  "requestPath": "campaigns/tsugumi-otoso-20261209/production/video-main.json",
+  "productionId": "tsugumi-otoso-20261209",
+  "importedAt": "2026-12-08T23:34:29.907Z"
+}

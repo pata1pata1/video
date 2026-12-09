@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-hatsuhinode-20261209",
+  "key": "main",
+  "requestId": "pr-tsugumi-hatsuhinode-20261209-main-202612082334",
+  "requestPath": "campaigns/tsugumi-hatsuhinode-20261209/production/video-main.json",
+  "productionId": "tsugumi-hatsuhinode-20261209",
+  "importedAt": "2026-12-08T23:34:29.638Z"
+}

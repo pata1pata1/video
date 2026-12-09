@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-09T00:58:17.983Z",
+  "requestId": "pr-tsugumi-otoso-20261209-main-202612082334",
+  "scriptSha256": "2f1be96ba0fab824bd9fa5c71b7b75c0826130814216f8e61edbc9194ea5ef03",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

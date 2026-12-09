@@ -1,0 +1,26 @@
+{
+  "mp4Sha256": "65822832d0c901d6c029b418e67e6d184cd64d442ac893a67f03d3cf1c558206",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-09T01:15:07.216Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒から朱塗りの屠蘇器の実物と「実は一番若い人」",
+    "江戸時代の摺物・屠蘇散の袋・蒔絵の盃と、本物の道具が次々に変わる",
+    "厳島の大鳥居・霧の朝日の動く映像で神秘的な世界観",
+    "3つ目の注意を枠の字幕で見せる",
+    "Codex の指摘で冒頭を盃の寄りに切り替え、「口をつけた盃に」を盃の画に合わせ、音声のクレジットを締めの画面に追加"
+  ],
+  "weaknesses": [
+    "1つ目・3つ目の数字カードが同じ系統の朱色で似て見える",
+    "盃の画（o05）が約5秒続く"
+  ],
+  "strongestFrame": "f00（屠蘇器のアップ）",
+  "weakestFrame": "f09（蒔絵の盃の枠）",
+  "visualImpactAssessment": "朱と金の実物が映え、朝日と鳥居で開運の雰囲気がある"
+}

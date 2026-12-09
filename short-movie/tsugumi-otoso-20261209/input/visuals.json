@@ -1,0 +1,127 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "o01.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "朱塗りの屠蘇器とおせち、Commons CC BY 2.0 yugoQ",
+      "onScreenText": [
+        "お屠蘇の最初の一杯",
+        "実は一番若い人"
+      ]
+    },
+    {
+      "file": "o02.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "subject",
+      "description": "屠蘇器を描いた江戸時代の摺物（窪俊満、メトロポリタン美術館）、Commons CC0",
+      "onScreenText": [
+        "元日を祝う薬酒",
+        "家族の健康を願う"
+      ]
+    },
+    {
+      "file": "o03.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "屠蘇散の袋、Commons CC BY-SA 4.0 江口高正",
+      "onScreenText": [
+        "山椒や桔梗など",
+        "屠蘇散をお酒やみりんに"
+      ]
+    },
+    {
+      "file": "sunrise.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "霧の朝日（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "o04.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "屠蘇器の三つ組の盃、Commons CC BY-SA 2.0 Hyougushi",
+      "onScreenText": [
+        "1",
+        "若い人から"
+      ]
+    },
+    {
+      "file": "o05.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "subject",
+      "description": "蓬莱蒔絵の盃（メトロポリタン美術館）、Commons CC0",
+      "onScreenText": [
+        "若い人の生気を年長者へ",
+        "家長からの家も"
+      ]
+    },
+    {
+      "file": "o06.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "屠蘇器、Commons CC BY 2.0 Shinichi Morita",
+      "onScreenText": [
+        "2",
+        "厄年の人は最後"
+      ]
+    },
+    {
+      "file": "shrine.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "厳島神社の大鳥居（Pexels・イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "o08.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "屠蘇器の盃、Commons CC BY 2.0 yugoQ",
+      "onScreenText": [
+        "3",
+        "子どもと運転は真似だけ"
+      ]
+    },
+    {
+      "file": "o01b.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "元日の初日の出と鳥居、Commons CC BY 4.0 観光・CP課",
+      "onScreenText": [
+        "元日の朝",
+        "あなたの家は誰から？"
+      ]
+    },
+    {
+      "file": "o01c.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "屠蘇器の三つ組の盃の寄り、Commons CC BY-SA 2.0 Hyougushi",
+      "onScreenText": []
+    },
+    {
+      "file": "o06b.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "subject",
+      "description": "蓬莱蒔絵の盃（メトロポリタン美術館）、Commons CC0",
+      "onScreenText": []
+    }
+  ]
+}
