@@ -1,7 +1,7 @@
 // @ts-check
 // 公開前の品質ゲート healing-v1（ヒーリング音楽の長尺 healing-long、2026-11-23、セット02）。
 // 語りがないので long-v2（冒頭3秒・注意書き・ナレーションの速さ）は使わない。測るのは：尺・音量・暗転と無音の切れ目・場面の変化（繰り返しの量産に見せない）・
-// 素材の出どころ・効果の断定と煽り・サムネイル（mystic 型）・映像の目視（神秘的な世界観、visual-review.json）。
+// 素材の出どころ（pexels・self・openai〈2026-12-10、短いヒーリングの OpenAI で生成した架空のイラスト〉）・効果の断定と煽り・サムネイル（mystic 型）・映像の目視（神秘的な世界観、visual-review.json）。
 
 import { claimIssues } from "../../healing.mjs";
 
@@ -62,7 +62,7 @@ export function scoreHealingQuality(i) {
 
   const thumbs = (i.script?.thumbnails ?? []).filter((/** @type {any} */ t) => t.layout === "mystic");
   const used = [...new Set([...keys, ...thumbs.map((/** @type {any} */ t) => t.photo)])];
-  const unlicensed = used.filter((k) => !i.ledger[k] || !["pexels", "self"].includes(i.ledger[k].provider));
+  const unlicensed = used.filter((k) => !i.ledger[k] || !["pexels", "self", "openai"].includes(i.ledger[k].provider));
   put("licensing", unlicensed.length ? 0 : 100, unlicensed.map((k) => `${k} の出どころが台帳にない・使ってよい素材でない`), unlicensed.length ? ["mt.mjs pexels pick で使ってよい映像に替える"] : [], true);
 
   const thumbText = thumbs.map((/** @type {any} */ t) => [t.ribbon, ...(t.lines ?? []), t.accent, t.question].filter(Boolean).join(" ")).join("\n");

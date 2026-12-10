@@ -222,3 +222,22 @@ test("ヒーリング音楽の長尺 healing-v1（2026-11-23）：効果の断�
   assert.ok(healingIssues(same).some((x) => x.includes("同じ映像")));
   assert.ok(bad({ healing: same }).scores.variety < 100);
 });
+
+test("短いヒーリング（2026-12-10）：3分前後は場面 10〜60 秒・イラスト（provider openai）・music.style pop を通す。効果の断定は同じく止める", async () => {
+  const { scoreHealingQuality } = await import("../lib/production/healing-quality.mjs");
+  const { healingIssues, popSong } = await import("../healing.mjs");
+  const scenes = Array.from({ length: 8 }, (_, i) => ({ footage: `cat${i}`, seconds: 26.375 }));
+  const healing = { template: "healing-01", title: "子猫と星のおまじない 幸運を願う3分間のヒーリング", description: "", durationSec: 190, fadeSec: 3, music: { style: "pop" }, scenes };
+  assert.deepEqual(healingIssues(healing), []);
+  assert.ok(healingIssues({ ...healing, scenes: scenes.map((s) => ({ ...s, seconds: 120 })) }).some((x) => x.includes("10〜60")));
+  assert.ok(healingIssues({ ...healing, music: { style: "rock" } }).some((x) => x.includes("music.style")));
+  assert.ok(healingIssues({ ...healing, title: "即効で特大幸運 運気が上がる417Hz" }).length > 0);
+  const ledger = Object.fromEntries(scenes.map((s) => [s.footage, { provider: "openai", mediaType: "image" }]));
+  const script = { thumbnails: [{ id: "A", layout: "mystic", photo: "cat0", lines: ["子猫と星の"], accent: "おまじない" }] };
+  const q = scoreHealingQuality({ healing, script, ledger, mp4Duration: 190, audio: { integratedLufs: -16, truePeakDb: -2 }, gaps: { black: [], silence: [] }, thumbnails: ["thumbnail-A.png"], visualReview: { mystic: true, score: 85 } });
+  assert.equal(q.gate, "pass");
+  let seed = 1;
+  const { L } = popSong(12, () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296));
+  assert.equal(L.length, 12 * 48000);
+  assert.ok(L.some((x) => Math.abs(x) > 0.01), "音が入っている");
+});

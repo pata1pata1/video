@@ -9,6 +9,10 @@
 //   node scripts/healing.mjs music  --project=<id> [--force]       audio/music.wav（healing.json の durationSec。楽章ごとに調・響きを変える）
 //   node scripts/healing.mjs render --project=<id> [--force]       output/<id>.mp4（場面ごとに映像を整え、溶かしてつなぎ、曲を重ねる。関所を通す）
 //   node scripts/healing.mjs frames --project=<id>                 intermediate/review/（目視の確認用のコマ。場面ごと＋一覧）
+//
+// 3分前後の短いヒーリング（2026-12-10、ユーザーが参考に見せた「ポップな曲＋可愛い猫たちの開運おまじない」型）：
+//   durationSec 120〜599 では場面は 10〜60 秒。footage は映像のほか、台帳の mediaType "image"（OpenAI で生成した架空のイラスト、provider "openai"）も使える
+//   （4K に拡大してからゆっくり横に動かし、1080p に戻す：zoompan の揺れを避ける）。曲は music.style "pop"（軽いビート・はじく音・鈴のメロディ）
 
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
@@ -59,14 +63,17 @@ export function healingIssues(h) {
   if (!h || typeof h !== "object") return ["healing.json の形が違います"];
   if (h.template !== HEALING_TEMPLATE) issues.push(`template が ${h.template}（${HEALING_TEMPLATE}）`);
   if (typeof h.title !== "string" || !h.title.trim()) issues.push("title がありません");
-  if (!(h.durationSec >= 600 && h.durationSec <= 7200)) issues.push("durationSec は 600〜7200 秒");
+  if (!(h.durationSec >= 120 && h.durationSec <= 7200)) issues.push("durationSec は 120〜7200 秒");
+  const short = h.durationSec < 600;
+  const [minScene, maxScene] = short ? [10, 60] : [60, 300];
+  if (h.music?.style !== undefined && !["calm", "pop"].includes(h.music.style)) issues.push(`music.style は calm | pop（${h.music.style}）`);
   if (!Array.isArray(h.scenes) || h.scenes.length === 0) return [...issues, "scenes がありません"];
   const fade = h.fadeSec ?? 6;
   const total = h.scenes.reduce((a, /** @type {any} */ s) => a + s.seconds, 0) - fade * (h.scenes.length - 1);
   if (Math.abs(total - h.durationSec) > h.durationSec * 0.03) issues.push(`場面の合計 ${Math.round(total)} 秒（溶かしの重なりを除く）が durationSec ${h.durationSec} 秒と合わない（±3%）`);
   h.scenes.forEach((/** @type {any} */ s, /** @type {number} */ i) => {
     if (typeof s.footage !== "string") issues.push(`scenes[${i}]：footage がない`);
-    if (!(s.seconds >= 60 && s.seconds <= 300)) issues.push(`scenes[${i}]：seconds は 60〜300（同じ画を長く続けない）`);
+    if (!(s.seconds >= minScene && s.seconds <= maxScene)) issues.push(`scenes[${i}]：seconds は ${minScene}〜${maxScene}（同じ画を長く続けない）`);
     if (i > 0 && h.scenes[i - 1].footage === s.footage) issues.push(`scenes[${i}]：前の場面と同じ映像（${s.footage}）`);
   });
   issues.push(...claimIssues(`${h.title}\n${h.description ?? ""}`));
@@ -213,6 +220,139 @@ function movement(seconds, m, rnd) {
   return { L, R };
 }
 
+/**
+ * ポップで明るい短い曲（music.style "pop"、2026-12-10）。96 BPM・長調の I–V–vi–IV。
+ * 前奏（パッド＋鈴）→ A（ビート・はじく音の分散和音・低音）→ B（鈴のメロディ）→ A' → B' → 後奏（パッド＋鈴）。全部コードで作る（外部の曲・サンプルなし）。
+ * @param {number} seconds @param {() => number} rnd
+ */
+export function popSong(seconds, rnd) {
+  const N = Math.round(seconds * SR);
+  const L = new Float32Array(N);
+  const R = new Float32Array(N);
+  const bpm = 96;
+  const beat = 60 / bpm;
+  const bar = beat * 4;
+  const root = 62; // D
+  const prog = [[0, 4, 7], [7, 11, 14], [9, 12, 16], [5, 9, 12]]; // I V vi IV
+  const bars = Math.floor(seconds / bar);
+  const intro = 4;
+  const outro = 4;
+  const body = bars - intro - outro;
+  const sectionOf = (/** @type {number} */ b) => {
+    if (b < intro) return "intro";
+    if (b >= bars - outro) return "outro";
+    const k = Math.floor(((b - intro) / body) * 4); // A B A' B'
+    return ["A", "B", "A", "B"][Math.min(3, k)];
+  };
+  const add = (/** @type {number} */ i, /** @type {number} */ s, /** @type {number} */ pan) => {
+    if (i < 0 || i >= N) return;
+    L[i] += s * (1 - pan);
+    R[i] += s * pan;
+  };
+  /** 減衰する音（sine＋倍音）。 */
+  const tone = (/** @type {number} */ t, /** @type {number} */ f, /** @type {number} */ len, /** @type {number} */ vol, /** @type {number} */ pan, /** @type {number} */ decay, /** @type {number} */ h2 = 0.3, /** @type {number} */ inharm = 0) => {
+    const a0 = Math.round(t * SR);
+    const n = Math.round(len * SR);
+    for (let k = 0; k < n; k++) {
+      const tt = k / SR;
+      const env = Math.min(1, tt / 0.006) * Math.exp(-tt * decay);
+      let v = Math.sin(2 * Math.PI * f * tt) + h2 * Math.sin(4 * Math.PI * f * tt) * Math.exp(-tt * decay * 2);
+      if (inharm) v += inharm * Math.sin(2 * Math.PI * f * 2.76 * tt) * Math.exp(-tt * decay * 2.5);
+      add(a0 + k, v * env * vol, pan);
+    }
+  };
+  // 長調のペンタトニック（鈴のメロディ）。2小節のモチーフを seed で作り、B と B' で少し変える
+  const penta = [0, 2, 4, 7, 9, 12, 14, 16];
+  const motif = Array.from({ length: 8 }, () => penta[Math.floor(rnd() * penta.length)]);
+  const rests = Array.from({ length: 8 }, (_, k) => k % 4 === 3 && rnd() < 0.6);
+  for (let b = 0; b < bars; b++) {
+    const t0 = b * bar;
+    const sec = sectionOf(b);
+    const chord = prog[b % 4];
+    // パッド（どの部分も。前奏・後奏は少し大きく）
+    const padVol = sec === "intro" || sec === "outro" ? 0.03 : 0.018;
+    for (const [ni, iv] of chord.entries()) {
+      const f = midi(root + iv);
+      const a0 = Math.round(t0 * SR);
+      const n = Math.round(bar * SR);
+      const pan = 0.35 + ni * 0.15;
+      for (let k = 0; k < n + SR * 0.4; k++) {
+        const tt = k / SR;
+        const env = Math.min(1, tt / 0.4) * Math.min(1, Math.max(0, (bar + 0.4 - tt) / 0.6));
+        const v = Math.sin(2 * Math.PI * f * tt) + 0.25 * Math.sin(2 * Math.PI * f * 2.003 * tt) + 0.12 * Math.sin(2 * Math.PI * f * 3 * tt);
+        add(a0 + k, v * env * padVol, pan);
+      }
+    }
+    if (sec === "intro" || sec === "outro") {
+      // 鈴（ゆっくり）
+      for (let q = 0; q < 4; q += 2) tone(t0 + q * beat, midi(root + 12 + chord[Math.floor(rnd() * 3)]), 2.5, 0.05, 0.3 + rnd() * 0.4, 1.6, 0.2, 0.3);
+      continue;
+    }
+    // ビート：やわらかいキック（1・3拍）、手拍子のような音（2・4拍）、8分のシェイカー
+    for (let q = 0; q < 4; q++) {
+      const tb = t0 + q * beat;
+      if (q % 2 === 0) {
+        const a0 = Math.round(tb * SR);
+        let ph = 0;
+        for (let k = 0; k < SR * 0.3; k++) {
+          const tt = k / SR;
+          const f = 50 + 90 * Math.exp(-tt * 30);
+          ph += (2 * Math.PI * f) / SR;
+          add(a0 + k, Math.sin(ph) * Math.exp(-tt * 12) * 0.22, 0.5);
+        }
+      } else {
+        const a0 = Math.round(tb * SR);
+        let hp = 0;
+        let prev = 0;
+        for (let k = 0; k < SR * 0.18; k++) {
+          const x = rnd() * 2 - 1;
+          hp = 0.7 * (hp + x - prev);
+          prev = x;
+          add(a0 + k, hp * Math.exp(-(k / SR) * 28) * 0.07, 0.55);
+        }
+      }
+      for (const e of [0, 0.5]) {
+        const a0 = Math.round((tb + e * beat) * SR);
+        let hp = 0;
+        let prev = 0;
+        for (let k = 0; k < SR * 0.05; k++) {
+          const x = rnd() * 2 - 1;
+          hp = 0.92 * (hp + x - prev);
+          prev = x;
+          add(a0 + k, hp * Math.exp(-(k / SR) * 70) * (e ? 0.022 : 0.03), 0.62);
+        }
+      }
+    }
+    // 低音（ルート、1拍目・2拍目の裏・3拍目）
+    for (const q of [0, 1.5, 2]) tone(t0 + q * beat, midi(root + chord[0] - 24), beat * 0.9, 0.11, 0.5, 3.2, 0.25);
+    // はじく音の分散和音（8分）
+    const arp = [0, 1, 2, 1, 0, 1, 2, 1].map((k) => chord[k] + (k === 2 ? 12 : 0));
+    for (let e = 0; e < 8; e++) tone(t0 + e * beat * 0.5, midi(root + 12 + arp[e]), 0.6, 0.032, e % 2 ? 0.35 : 0.65, 7, 0.45);
+    // 鈴のメロディ（B の部分）
+    if (sec === "B") {
+      const varied = b % 8 >= 4;
+      for (let k = 0; k < 4; k++) {
+        const idx = (b % 2) * 4 + k;
+        if (rests[idx]) continue;
+        const note = motif[idx] + (varied && k === 3 ? 2 : 0);
+        tone(t0 + k * beat, midi(root + 24 + note), 1.4, 0.06, 0.45 + (k % 2) * 0.1, 2.4, 0.15, 0.35);
+      }
+    }
+  }
+  // 残響（軽く）
+  for (const [buf, delays] of /** @type {[Float32Array, number[]][]} */ ([[L, [0.0297, 0.0371, 0.0411]], [R, [0.0311, 0.0353, 0.0423]]])) {
+    const src = Float32Array.from(buf);
+    for (const d of delays) {
+      const n = Math.round(d * SR * 5);
+      const g = 0.35;
+      const comb = new Float32Array(N);
+      for (let i = 0; i < N; i++) comb[i] = src[i] + (i >= n ? comb[i - n] * g : 0);
+      for (let i = 0; i < N; i++) buf[i] += comb[i] * 0.07;
+    }
+  }
+  return { L, R };
+}
+
 /** @param {string} file @param {Float32Array} L @param {Float32Array} R */
 function writeWav(file, L, R) {
   const N = L.length;
@@ -244,6 +384,7 @@ function cmdMusic(id, force) {
   const f = healingFiles(id);
   const h = readJson(f.healing);
   if (fs.existsSync(f.music) && !force) throw new Error(`${id}/audio/music.wav があります（--force で作り直す）`);
+  if (h.music?.style === "pop") return cmdMusicPop(id, h, f);
   const total = h.durationSec + 2;
   const xf = 8;
   const per = h.music?.movementSec ?? 300;
@@ -283,6 +424,24 @@ function cmdMusic(id, force) {
   console.log(`wrote ${id}/audio/music.wav（${count} 楽章・${Math.round(duration(f.music))} 秒）`);
 }
 
+/** music.style "pop"：1曲を通しで作る（楽章に分けない）。音量は -16 LUFS・True Peak -2 dB。 @param {string} id @param {any} h @param {ReturnType<typeof healingFiles>} f */
+function cmdMusicPop(id, h, f) {
+  let seed = h.music?.seed ?? 20261210;
+  const rnd = () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
+  const dir = path.join(f.work, "music");
+  fs.mkdirSync(dir, { recursive: true });
+  const raw = path.join(dir, "pop.wav");
+  const { L, R } = popSong(h.durationSec + 2, rnd);
+  writeWav(raw, L, R);
+  fs.mkdirSync(path.dirname(f.music), { recursive: true });
+  run("ffmpeg", ["-y", "-i", raw, "-af", `atrim=0:${h.durationSec},afade=t=in:d=2,afade=t=out:st=${h.durationSec - 6}:d=6,loudnorm=I=-16:TP=-2:LRA=9`, "-ar", String(SR), "-c:a", "pcm_s16le", f.music]);
+  fs.writeFileSync(
+    path.join(path.dirname(f.music), "music.json"),
+    `${JSON.stringify({ file: "audio/music.wav", seconds: h.durationSec, style: "pop", bpm: 96, seed: h.music?.seed ?? 20261210, generator: "movie-trivia/scripts/healing.mjs music（popSong）", license: "自作の生成音源（外部の曲・サンプルを使っていない）。著作権の制限なく使える。クレジット不要", createdAt: new Date().toISOString() }, null, 2)}\n`,
+  );
+  console.log(`wrote ${id}/audio/music.wav（pop・${Math.round(duration(f.music))} 秒）`);
+}
+
 // ---------------------------------------------------------------- render
 
 /** 色と光：影を紺、明るいところを少し金に、彩度を少し落とし、やわらかな発光と周辺減光。 */
@@ -309,6 +468,18 @@ async function cmdRender(id, force) {
   const sceneFiles = [];
   for (const [i, s] of h.scenes.entries()) {
     const entry = ledger[s.footage];
+    if (entry?.mediaType === "image") {
+      // イラスト（短いヒーリング）：4K に拡大してゆっくり横に動かし（左右は場面ごとに交互）、1080p に戻す。色は絵のまま、やわらかな発光だけ足す
+      const src = path.join(f.assets, entry.localFile);
+      const out = path.join(dir, `s${i + 1}.mp4`);
+      const travel = 300;
+      const x = i % 2 ? `${travel}-${travel}*t/${s.seconds}` : `${travel}*t/${s.seconds}`;
+      const vf = `scale=4224:2376:force_original_aspect_ratio=increase,crop=4224:2376,crop=3840:2160:x='${x}':y=108,scale=1920:1080:flags=lanczos,fps=30,${GLOW.replace("0.28", "0.18")}`;
+      run("ffmpeg", ["-y", "-loop", "1", "-framerate", "30", "-t", String(s.seconds), "-i", src, "-filter_complex", `[0:v]${vf}[v]`, "-map", "[v]", ...enc, out]);
+      sceneFiles.push(out);
+      process.stdout.write(`\r場面 ${i + 1}/${h.scenes.length}（${((Date.now() - t0) / 1000).toFixed(0)} 秒）`);
+      continue;
+    }
     if (!entry || entry.mediaType !== "video") throw new Error(`scenes[${i}]：${s.footage} の映像が台帳にありません（mt.mjs pexels pick）`);
     const src = path.join(f.assets, entry.localFile);
     const sp = s.speed ?? speed;
@@ -350,7 +521,7 @@ async function cmdRender(id, force) {
     last = out;
   }
   const total = offset + h.scenes[h.scenes.length - 1].seconds;
-  graph += `${last}fade=t=in:d=3,fade=t=out:st=${Math.min(total, h.durationSec) - 5}:d=5,format=yuv420p[vout]`;
+  graph += `${last}fade=t=in:d=${h.fadeInSec ?? 3},fade=t=out:st=${Math.min(total, h.durationSec) - 5}:d=5,format=yuv420p[vout]`;
   if (sceneFiles.length === 1) graph = graph.replace("[0:v]fade", "[0:v]fade");
   fs.mkdirSync(path.dirname(f.mp4), { recursive: true });
   const inputs = sceneFiles.flatMap((p) => ["-i", p]);
