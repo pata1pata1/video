@@ -56,10 +56,16 @@ export function scoreLiveQuality(i) {
   m.rights = i.rightsConfirmed ? { score: 100, findings: [], fixes: [] } : { score: 0, findings: [`本人の撮影の確認がない（${i.rightsNote}）`], fixes: ["content-ops で production input --id=source-rights --by=user を記録する"] };
   m.credit = String(i.script.credit ?? "").trim() ? { score: 100, findings: [], fixes: [] } : { score: 0, findings: ["出典（credit）がない"], fixes: ["script の credit に台本の出典を書く"] };
   {
-    const t = (i.timeline?.cards ?? []).find((/** @type {any} */ c) => c.style === "title");
+    // 画面の下の黒い帯の要約（layout.band、2026-12-11 本人のショートから学習）があれば、それがタイトルの役
+    const band = i.script.layout?.band;
+    const t = band?.text ? { start: 0, text: String(band.text), band: true } : (i.timeline?.cards ?? []).find((/** @type {any} */ c) => c.style === "title");
     const f = [];
     let s = 100;
-    if (!t) (s = 0), f.push("タイトル（style: title）がない");
+    if (!t) (s = 0), f.push("タイトル（下の帯の要約 layout.band か style: title）がない");
+    else if (t.band) {
+      const rows = t.text.split("\n");
+      if (rows.length > 4 || rows.some((/** @type {string} */ l) => chars(l) > 16)) (s -= 30), f.push(`帯の要約「${rows.join("／")}」が長い（4行・1行16字まで）`);
+    }
     else {
       if (Number(t.start) > R.titleAtMax) (s -= 40), f.push(`タイトルが ${t.start} 秒から（${R.titleAtMax} 秒以内）`);
       const lines = String(t.text ?? "").split("\n");

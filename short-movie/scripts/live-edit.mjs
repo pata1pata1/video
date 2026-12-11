@@ -2,14 +2,17 @@
 // テンプレートは x-clip-narration（ナレーションなし・lines に台本どおりの字幕・赤いタイトル・出典）。品質ゲートは live-v1。
 // やり方の正本は content-ops の workspaces/yuta-live/creative-rules.md 1章「実写の編集のしかた」。
 //
-//   node scripts/live-edit.mjs cut --project=<id> --source=<元動画> [--drop=開始-終了,…] [--pad=0.15]
+//   node scripts/live-edit.mjs cut --project=<id> --source=<元動画> [--drop=開始-終了,…] [--pad=0.15] [--bgm=_shared/bgm/yuta-live-pad-01.wav] [--bgm-below=14]
 //       無音（-35 dB・0.4 秒以上）で話している区間を出し、前後 pad 秒を残して詰める。--drop は元動画の秒で切る範囲
-//       （言い直しの前のテイク・つぶやき・最後の「はい」やカメラを止める動き）。→ assets/video/source.mp4（1080×1920・30fps）・intermediate/live-cut.json
+//       （言い直しの前のテイク・つぶやき・最後の「はい」やカメラを止める動き）。BGM は声より --bgm-below LU 下で全編に敷く（ゆたてぃ本人のショートは無音がない）。
+//       → assets/video/source.mp4（1080×1920・30fps）・intermediate/live-cut.json
 //   node scripts/live-edit.mjs transcribe --project=<id>
 //       切った動画を文字起こし（共通remotion の video:transcribe）→ intermediate/live-transcript.json。文の区間を表示
-//   node scripts/live-edit.mjs captions --project=<id> --title="1行目/2行目" --credit="出典：…"
+//   node scripts/live-edit.mjs captions --project=<id> --band="1行目/2行目/3行目" --credit="出典：…"
 //       input/live-captions.json（文ごとの字幕の配列。文字起こしの文の数と同じ。台本どおりの正しい言葉・1枚2行・1行12字まで・改行は \n）
-//       → input/script.json（live: true）・audio/timeline.json（タイトルだけ）・audio/narration.wav（無音）
+//       → input/script.json（live: true）・audio/timeline.json・audio/narration.wav（無音）
+// 見た目（2026-12-11、チャンネル @yuta_lasty の本人のショート8本から学習）：字幕は大きく（最大 110px）白文字＋濃い赤の縁、顔の下（captionY 1190）、
+// 1行8字ほどで話す区切りごとに切り替える。画面の下 30%（top 1340）に黒い帯と白い要約（2〜4行）を全編。赤いタイトルを髪の上に置かない
 // 元動画は読むだけ（ドライブのファイルを変えない）。
 
 import { execFileSync } from "node:child_process";
@@ -78,19 +81,34 @@ if (cmd === "cut") {
     else merged.push([r[0], r[1]]);
   }
   const parts = merged.map(([a, b], i) => `[0:v]trim=${a}:${b},setpts=PTS-STARTPTS[v${i}];[0:a]atrim=${a}:${b},asetpts=PTS-STARTPTS,afade=t=in:d=0.03,afade=t=out:st=${(b - a - 0.03).toFixed(3)}:d=0.03[a${i}]`).join(";");
-  const cat = `${merged.map((_, i) => `[v${i}][a${i}]`).join("")}concat=n=${merged.length}:v=1:a=1[cv][ca];[cv]scale=1080:1920:flags=lanczos,fps=30[vo]`;
+  const bgm = opt("bgm") ? path.resolve(ROOT, /** @type {string} */ (opt("bgm"))) : null;
+  if (bgm && !fs.existsSync(bgm)) throw new Error(`BGM がありません：${bgm}（node scripts/make-bgm.mjs --name=yuta-live-pad-01）`);
+  let mix = "[ca]anull[ao]";
+  const inputs = ["-i", src];
+  if (bgm) {
+    // 声（切った後の音）と BGM の音量を測って、BGM を声より --bgm-below LU 下に置く
+    const lufs = (/** @type {string} */ f, /** @type {string[]} */ pre = []) => Number(/I:\s+(-?[\d.]+) LUFS/.exec(execFileSync("sh", ["-c", `ffmpeg -hide_banner -nostats ${pre.join(" ")} -i "$0" -af ebur128 -f null - 2>&1 | tail -12`, f], { encoding: "utf8" }))?.[1]);
+    const keepSec = merged.reduce((a, [x, y]) => a + (y - x), 0);
+    const voice = lufs(src);
+    const music = lufs(bgm);
+    const gain = (voice - Number(opt("bgm-below") ?? 14)) - music;
+    inputs.push("-stream_loop", "-1", "-i", bgm);
+    mix = `[1:a]atrim=0:${keepSec.toFixed(3)},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono,volume=${gain.toFixed(1)}dB,afade=t=in:d=1,afade=t=out:st=${Math.max(0, keepSec - 1.5).toFixed(3)}:d=1.5[bg];[ca]aformat=sample_rates=48000:channel_layouts=mono[vc];[vc][bg]amix=inputs=2:duration=first:normalize=0[ao]`;
+    console.log(`BGM ${path.basename(bgm)}：声 ${voice} LUFS・曲 ${music} LUFS → ${gain.toFixed(1)} dB（声より ${opt("bgm-below") ?? 14} LU 下）`);
+  }
+  const cat = `${merged.map((_, i) => `[v${i}][a${i}]`).join("")}concat=n=${merged.length}:v=1:a=1[cv][ca];[cv]scale=1080:1920:flags=lanczos,fps=30[vo];${mix}`;
   fs.mkdirSync(path.dirname(P.source), { recursive: true });
-  execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-i", src, "-filter_complex", `${parts};${cat}`, "-map", "[vo]", "-map", "[ca]", "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", P.source], { stdio: "inherit" });
+  execFileSync("ffmpeg", ["-loglevel", "error", "-y", ...inputs, "-filter_complex", `${parts};${cat}`, "-map", "[vo]", "-map", "[ao]", "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", P.source], { stdio: "inherit" });
   const out = duration(P.source);
-  writeJson(P.cut, { source: path.basename(src), sourceSeconds: +dur.toFixed(3), pad, drops, keep: merged.map((r) => r.map((v) => +v.toFixed(3))), seconds: +out.toFixed(3) });
+  writeJson(P.cut, { source: path.basename(src), sourceSeconds: +dur.toFixed(3), pad, drops, bgm: bgm ? path.relative(ROOT, bgm) : null, keep: merged.map((r) => r.map((v) => +v.toFixed(3))), seconds: +out.toFixed(3) });
   console.log(`${path.basename(src)} ${dur.toFixed(1)} 秒 → ${out.toFixed(1)} 秒（${merged.length} 区間）→ ${path.relative(ROOT, P.source)}`);
 } else if (cmd === "transcribe") {
   execFileSync("npm", ["run", "-s", "video:transcribe", "--", P.source, `--out=${P.transcript}`, "--language=ja", "--force"], { cwd: REMOTION, stdio: ["ignore", "ignore", "inherit"] });
   readJson(P.transcript).segments.forEach((/** @type {any} */ s, /** @type {number} */ i) => console.log(`${String(i).padStart(2)} ${s.start.toFixed(2)}-${s.end.toFixed(2)} ${s.text}`));
   console.log(`次：${path.relative(ROOT, P.captions)} に文ごとの字幕を書く（上の文の数だけ。台本どおりの言葉）→ captions`);
 } else if (cmd === "captions") {
-  const title = opt("title"), credit = opt("credit");
-  if (!title || !credit) throw new Error('--title="1行目/2行目" と --credit="出典：…" が要ります');
+  const band = opt("band"), credit = opt("credit");
+  if (!band || !credit) throw new Error('--band="1行目/2行目/3行目"（画面の下の黒い帯の要約）と --credit="出典：…" が要ります');
   const segs = readJson(P.transcript).segments;
   const chunks = readJson(P.captions);
   if (!Array.isArray(chunks) || chunks.length !== segs.length) throw new Error(`live-captions.json の文の数 ${chunks?.length} が文字起こしの ${segs.length} と違います（transcribe の表示に合わせる）`);
@@ -137,16 +155,17 @@ if (cmd === "cut") {
     live: true,
     source: { file: cut.source ?? old.source?.file ?? null, note: "本人の撮影（Google ドライブ ゆたてぃ_撮影）" },
     clip: { file: "source.mp4", start: 0, end: +dur.toFixed(3), width: 1080, height: 1920 },
-    layout: { fit: "cover", titleY: 560, titleMaxFont: 96, captionY: 1450 },
+    layout: { fit: "cover", captionY: 1190, lineMaxFont: 110, lineColor: "#ffffff", lineStroke: "#9b0a14", band: { text: band.split("/").join("\n"), top: 1340, fontSize: 58 } },
     mix: { sourceGainDb: 0 },
     voice: { speaker: 3, name: "なし（本人の声だけ）", speedScale: 1 },
     pronunciation: {},
-    sentences: [{ at: 0, style: "title", cards: [{ text: title.split("/").join(""), caption: title.split("/").join("\n") }] }],
+    // 帯の要約がタイトルの役（timeline に title のカードは置かない）。sentences は台本の形の確認用に1つだけ
+    sentences: [{ at: 0, style: "title", cards: [{ text: band.split("/").join(""), caption: band.split("/").join("\n") }] }],
     lines,
     credit,
   };
   writeJson(P.script, script);
-  writeJson(P.timeline, { duration: dur, cards: [{ sentence: 0, style: "title", text: title.split("/").join("\n"), start: 0, end: dur }] });
+  writeJson(P.timeline, { duration: dur, cards: [] });
   execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", String(dur), "-c:a", "pcm_s16le", P.narration]);
   for (const l of lines) console.log(`${l.start.toFixed(2)}-${l.end.toFixed(2)}${l.end - l.start < 0.8 ? " ※短い" : ""} ${l.text.replace(/\n/g, "／")}`);
   console.log(`書きました：input/script.json（字幕 ${lines.length} 枚）・audio/timeline.json・audio/narration.wav（無音 ${dur.toFixed(1)} 秒）→ production.mjs validate → sm.mjs render / encode → quality-check`);

@@ -12,7 +12,20 @@ type Line = { text: string; start: number; end: number };
 type Script = {
   clip?: { file: string; start?: number; end: number; width: number; height: number };
   /** contain = whole clip, blurred copy behind it; cover = fill the screen (crops the sides). */
-  layout?: { fit?: "contain" | "cover"; videoCenterY?: number; titleY?: number; captionY?: number; zoom?: number; titleMaxFont?: number };
+  layout?: {
+    fit?: "contain" | "cover";
+    videoCenterY?: number;
+    titleY?: number;
+    captionY?: number;
+    zoom?: number;
+    titleMaxFont?: number;
+    /** dialogue (lines) look, optional (defaults: white, black outline, 84 px). Set 06 live shorts: white + dark-red outline, bigger (2026-12-11) */
+    lineColor?: string;
+    lineStroke?: string;
+    lineMaxFont?: number;
+    /** optional band across the bottom with a summary text, shown the whole video (set 06 live shorts, learned from the channel's own Shorts) */
+    band?: { text: string; top: number; color?: string; textColor?: string; fontSize?: number };
+  };
   /** what people in the clip say (absolute seconds of the video), drawn white with a black outline */
   lines?: Line[];
   credit?: string;
@@ -32,8 +45,8 @@ const STYLES = {
 const MAX_WIDTH = WIDTH - 100;
 const ems = (line: string) => [...line].reduce((w, ch) => w + (/[\x20-\x7e]/.test(ch) ? 0.6 : 1), 0);
 
-const Telop: React.FC<{ text: string; kind: keyof typeof STYLES; y: number; maxFont?: number }> = ({ text, kind, y, maxFont }) => {
-  const st = STYLES[kind];
+const Telop: React.FC<{ text: string; kind: keyof typeof STYLES; y: number; maxFont?: number; color?: string; stroke?: string }> = ({ text, kind, y, maxFont, color, stroke }) => {
+  const st = { ...STYLES[kind], ...(color ? { color } : {}), ...(stroke ? { stroke } : {}) };
   const fontSize = Math.min(maxFont ?? st.maxFont, Math.floor(MAX_WIDTH / Math.max(...text.split("\n").map(ems))));
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -117,9 +130,32 @@ export const ClipShort: React.FC<ClipShortProps> = ({ script: raw, timeline }) =
   return (
     <AbsoluteFill>
       <Clip script={script} />
+      {script.layout?.band ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            top: script.layout.band.top,
+            width: WIDTH,
+            height: HEIGHT - script.layout.band.top,
+            backgroundColor: script.layout.band.color ?? "#000000",
+            color: script.layout.band.textColor ?? "#ffffff",
+            fontFamily,
+            fontWeight: 900,
+            fontSize: script.layout.band.fontSize ?? 56,
+            lineHeight: 1.3,
+            whiteSpace: "pre-line",
+            textAlign: "center",
+            paddingTop: 48,
+            boxSizing: "border-box",
+          }}
+        >
+          {script.layout.band.text}
+        </div>
+      ) : null}
       {(script.lines ?? []).filter((l) => !covered(l)).map((l, i) => (
         <Sequence key={`l${i}`} from={f(l.start)} durationInFrames={Math.max(1, f(l.end) - f(l.start))}>
-          <Telop text={l.text} kind="line" y={y} />
+          <Telop text={l.text} kind="line" y={y} maxFont={script.layout?.lineMaxFont} color={script.layout?.lineColor} stroke={script.layout?.lineStroke} />
         </Sequence>
       ))}
       {cards.map((c, i) => (
