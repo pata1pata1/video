@@ -2,7 +2,7 @@
 // テンプレートは x-clip-narration（ナレーションなし・lines に台本どおりの字幕・赤いタイトル・出典）。品質ゲートは live-v1。
 // やり方の正本は content-ops の workspaces/yuta-live/creative-rules.md 1章「実写の編集のしかた」。
 //
-//   node scripts/live-edit.mjs cut --project=<id> --source=<元動画> [--drop=開始-終了,…] [--pad=0.15] [--bgm=_shared/bgm/yuta-live-pad-01.wav] [--bgm-below=8]
+//   node scripts/live-edit.mjs cut --project=<id> --source=<元動画> [--drop=開始-終了,…] [--pad=0.15] [--min-speech=0.35] [--bgm=_shared/bgm/yuta-live-pad-01.wav] [--bgm-below=8]
 //       無音（-35 dB・0.4 秒以上）で話している区間を出し、前後 pad 秒を残して詰める。--drop は元動画の秒で切る範囲
 //       （言い直しの前のテイク・つぶやき・最後の「はい」やカメラを止める動き）。BGM は声より --bgm-below LU 下で全編に敷く（ゆたてぃ本人のショートは無音がない）。
 //       → assets/video/source.mp4（1080×1920・30fps）・intermediate/live-cut.json
@@ -22,6 +22,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const REMOTION = path.resolve(ROOT, "..", "..", "remotion");
+// Windows は npm.cmd を shell 経由で呼ぶ（Node は .cmd を shell なしで起動しない）
+const NPM = process.platform === "win32" ? "npm.cmd" : "npm";
 const args = process.argv.slice(2);
 const cmd = args[0];
 const opt = (/** @type {string} */ n) => args.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3);
@@ -69,7 +71,8 @@ if (cmd === "cut") {
     t = b;
   }
   if (t < dur) speech.push([t, dur]);
-  speech = speech.filter(([a, b]) => b - a >= 0.35);
+  // --min-speech：これより短い声は雑音として落とす（既定 0.35 秒。「でも」など短いつなぎの言葉が落ちたら下げる、2026-12-11 台本04）
+  speech = speech.filter(([a, b]) => b - a >= Number(opt("min-speech") ?? 0.35));
   /** @type {[number, number][]} */
   let keep = speech.map(([a, b]) => [Math.max(0, a - pad), Math.min(dur, b + pad)]);
   for (const [x, y] of drops) keep = keep.flatMap(([p, q]) => (q <= x || p >= y ? [[p, q]] : /** @type {[number, number][]} */ ([[p, Math.min(q, x)], [Math.max(p, y), q]]).filter(([u, v]) => v - u > 0.3)));
@@ -127,7 +130,7 @@ if (cmd === "cut") {
 } else if (cmd === "transcribe") {
   const voice = path.join(dir, "intermediate", "voice.wav");
   const input = fs.existsSync(voice) ? voice : P.source;
-  execFileSync("npm", ["run", "-s", "video:transcribe", "--", input, `--out=${P.transcript}`, "--language=ja", "--force"], { cwd: REMOTION, stdio: ["ignore", "ignore", "inherit"] });
+  execFileSync(NPM, ["run", "-s", "video:transcribe", "--", input, `--out=${P.transcript}`, "--language=ja", "--force"], { cwd: REMOTION, shell: process.platform === "win32", stdio: ["ignore", "ignore", "inherit"] });
   // 声のかたまりごとの文字起こし（2026-12-11 字幕のずれ対策）：文全体の文字起こしは時刻が 0.4〜0.9 秒早く付くことがあったので、
   // 声の間（0.15 秒以上、0.15 秒未満の音は息としてつなぐ）で区切ったかたまりを1つずつ文字起こしし、かたまりの始まり・終わりを正確な時刻にする
   const cut = readJson(P.cut);
@@ -154,7 +157,7 @@ if (cmd === "cut") {
     execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-ss", String(Math.max(0, a - 0.05)), "-to", String(b + 0.05), "-i", input, "-ar", "16000", "-ac", "1", tmpWav]);
     let text = "";
     try {
-      execFileSync("npm", ["run", "-s", "video:transcribe", "--", tmpWav, `--out=${tmpJson}`, "--language=ja", "--force"], { cwd: REMOTION, stdio: ["ignore", "ignore", "ignore"] });
+      execFileSync(NPM, ["run", "-s", "video:transcribe", "--", tmpWav, `--out=${tmpJson}`, "--language=ja", "--force"], { cwd: REMOTION, shell: process.platform === "win32", stdio: ["ignore", "ignore", "ignore"] });
       text = readJson(tmpJson).text ?? "";
     } catch {}
     runs.push({ start: +a.toFixed(3), end: +b.toFixed(3), text });
