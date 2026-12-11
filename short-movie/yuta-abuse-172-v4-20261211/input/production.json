@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "yuta-abuse-172-20261211",
-  "key": "v4",
-  "requestId": "pr-yuta-abuse-172-20261211-v4-202612110935",
-  "requestPath": "campaigns/yuta-abuse-172-20261211/production/video-v4.json",
-  "productionId": "yuta-abuse-172-v4-20261211",
-  "importedAt": "2026-12-11T09:35:43.116Z"
-}
