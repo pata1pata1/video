@@ -18,6 +18,8 @@ type Script = {
     titleY?: number;
     captionY?: number;
     zoom?: number;
+    /** cover only: move the video up by this many px (set 06 live shorts, so the face sits above the bottom band; 2026-12-11) */
+    videoOffsetY?: number;
     titleMaxFont?: number;
     /** dialogue (lines) look, optional (defaults: white, black outline, 84 px). Set 06 live shorts: white + dark-red outline, bigger (2026-12-11) */
     lineColor?: string;
@@ -108,7 +110,7 @@ const Clip: React.FC<{ script: Script }> = ({ script }) => {
           />
         </>
       ) : (
-        <OffthreadVideo src={src} muted trimBefore={trimBefore} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})` }} />
+        <OffthreadVideo src={src} muted trimBefore={trimBefore} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `translateY(${-(layout.videoOffsetY ?? 0)}px) scale(${zoom})` }} />
       )}
     </AbsoluteFill>
   );
