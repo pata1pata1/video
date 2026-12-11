@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-11T06:47:41.506Z",
+  "requestId": "pr-yuta-abuse-172-20261211-v3-202612110647",
+  "scriptSha256": "09b0616ffa8bd92090b978d51931d39805abbba262c2c712aff4cb57f9fa51cd",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

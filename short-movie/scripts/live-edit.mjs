@@ -2,7 +2,7 @@
 // テンプレートは x-clip-narration（ナレーションなし・lines に台本どおりの字幕・赤いタイトル・出典）。品質ゲートは live-v1。
 // やり方の正本は content-ops の workspaces/yuta-live/creative-rules.md 1章「実写の編集のしかた」。
 //
-//   node scripts/live-edit.mjs cut --project=<id> --source=<元動画> [--drop=開始-終了,…] [--pad=0.15] [--bgm=_shared/bgm/yuta-live-pad-01.wav] [--bgm-below=14]
+//   node scripts/live-edit.mjs cut --project=<id> --source=<元動画> [--drop=開始-終了,…] [--pad=0.15] [--bgm=_shared/bgm/yuta-live-pad-01.wav] [--bgm-below=12]
 //       無音（-35 dB・0.4 秒以上）で話している区間を出し、前後 pad 秒を残して詰める。--drop は元動画の秒で切る範囲
 //       （言い直しの前のテイク・つぶやき・最後の「はい」やカメラを止める動き）。BGM は声より --bgm-below LU 下で全編に敷く（ゆたてぃ本人のショートは無音がない）。
 //       → assets/video/source.mp4（1080×1920・30fps）・intermediate/live-cut.json
@@ -91,10 +91,10 @@ if (cmd === "cut") {
     const keepSec = merged.reduce((a, [x, y]) => a + (y - x), 0);
     const voice = lufs(src);
     const music = lufs(bgm);
-    const gain = (voice - Number(opt("bgm-below") ?? 14)) - music;
+    const gain = (voice - Number(opt("bgm-below") ?? 12)) - music;
     inputs.push("-stream_loop", "-1", "-i", bgm);
     mix = `[1:a]atrim=0:${keepSec.toFixed(3)},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono,volume=${gain.toFixed(1)}dB,afade=t=in:d=1,afade=t=out:st=${Math.max(0, keepSec - 1.5).toFixed(3)}:d=1.5[bg];[ca]aformat=sample_rates=48000:channel_layouts=mono[vc];[vc][bg]amix=inputs=2:duration=first:normalize=0[ao]`;
-    console.log(`BGM ${path.basename(bgm)}：声 ${voice} LUFS・曲 ${music} LUFS → ${gain.toFixed(1)} dB（声より ${opt("bgm-below") ?? 14} LU 下）`);
+    console.log(`BGM ${path.basename(bgm)}：声 ${voice} LUFS・曲 ${music} LUFS → ${gain.toFixed(1)} dB（声より ${opt("bgm-below") ?? 12} LU 下）`);
   }
   const cat = `${merged.map((_, i) => `[v${i}][a${i}]`).join("")}concat=n=${merged.length}:v=1:a=1[cv][ca];[cv]scale=1080:1920:flags=lanczos,fps=30[vo];${mix}`;
   fs.mkdirSync(path.dirname(P.source), { recursive: true });
@@ -112,9 +112,17 @@ if (cmd === "cut") {
   let bandImageRel = null;
   // 場面ごとに下の部分を切り替える（任意）：input/live-band.json = [{ "start": 秒, "end": 秒, "image": "<画像>" | "text": "172件", "fontSize": 200, "textColor": "#ffd400" }]
   //  秒は切った後の動画の時間（captions が出す字幕の時刻）。画像は assets/video/band-<n>.<ext> に写す。権利を確かめた画像・自分で作った図解だけ
+//  映像は { "video": "<ファイル>", "from": 元の何秒目から, "text": 重ねる文字（任意） }（2026-12-11 ユーザー「犬とか猫の画像や映像も入れていいからね」）
   const itemsFile = path.join(ROOT, /** @type {string} */ (id), "input", "live-band.json");
   const items = fs.existsSync(itemsFile)
     ? JSON.parse(fs.readFileSync(itemsFile, "utf8")).map((/** @type {any} */ it, /** @type {number} */ n) => {
+        if (it.video) {
+          // 犬・猫などの映像（Pexels など利用条件のはっきりしたもの）：場面の長さだけ切り出し、1080 幅・音なしにして assets/video/band-<n>.mp4 へ
+          const dst = path.join(path.dirname(P.source), `band-${n}.mp4`);
+          execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-ss", String(it.from ?? 0), "-i", path.resolve(path.dirname(itemsFile), it.video), "-t", String(it.end - it.start + 0.2), "-vf", "scale=1080:-2,fps=30", "-an", "-c:v", "libx264", "-crf", "20", "-pix_fmt", "yuv420p", dst]);
+          const { from, ...rest } = it;
+          return { ...rest, video: `video/band-${n}.mp4` };
+        }
         if (!it.image) return it;
         const ext = path.extname(it.image) || ".png";
         fs.copyFileSync(path.resolve(path.dirname(itemsFile), it.image), path.join(path.dirname(P.source), `band-${n}${ext}`));
@@ -173,7 +181,7 @@ if (cmd === "cut") {
     live: true,
     source: { file: cut.source ?? old.source?.file ?? null, note: "本人の撮影（Google ドライブ ゆたてぃ_撮影）" },
     clip: { file: "source.mp4", start: 0, end: +dur.toFixed(3), width: 1080, height: 1920 },
-    layout: { fit: "cover", videoOffsetY: Number(opt("video-up") ?? 370), captionY: Number(opt("caption-y") ?? 960), lineMaxFont: 100, lineColor: "#ffffff", lineStroke: "#cc2c20", band: { ...(band ? { text: band.split("/").join("\n") } : {}), ...(bandImageRel ? { image: bandImageRel } : {}), ...(items.length ? { items } : {}), top: 1308, fontSize: 58 } },
+    layout: { fit: "cover", videoOffsetY: Number(opt("video-up") ?? 370), captionY: Number(opt("caption-y") ?? 960), lineMaxFont: 100, lineColor: "#ffffff", lineStroke: "#cc2c20", band: { ...(band ? { text: band.split("/").join("\n") } : {}), ...(bandImageRel ? { image: bandImageRel } : {}), ...(items.length ? { items } : {}), top: 1308, fontSize: 84 } },
     mix: { sourceGainDb: 0 },
     voice: { speaker: 3, name: "なし（本人の声だけ）", speedScale: 1 },
     pronunciation: {},

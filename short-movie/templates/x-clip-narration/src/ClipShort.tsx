@@ -28,7 +28,7 @@ type Script = {
     /** optional band across the bottom with a summary text, shown the whole video (set 06 live shorts, learned from the channel's own Shorts) */
     band?: { text?: string; top: number; color?: string; textColor?: string; fontSize?: number; /** an image (under public/, e.g. "video/band.png") filling the band instead of / under the text (2026-12-11) */ image?: string;
       /** what the band shows at given times (seconds), replacing the default text/image then: a picture, a diagram or a big number (2026-12-11) */
-      items?: { start: number; end: number; image?: string; text?: string; fontSize?: number; textColor?: string }[] };
+      items?: { start: number; end: number; image?: string; video?: string; text?: string; fontSize?: number; textColor?: string }[] };
   };
   /** what people in the clip say (absolute seconds of the video), drawn white with a black outline */
   lines?: Line[];
@@ -119,44 +119,51 @@ const Clip: React.FC<{ script: Script }> = ({ script }) => {
 };
 
 type BandSpec = NonNullable<NonNullable<Script["layout"]>["band"]>;
-const Band: React.FC<{ band: BandSpec }> = ({ band }) => {
-  const frame = useCurrentFrame();
-  const t = frame / FPS;
-  const item = (band.items ?? []).find((i) => i.start <= t && t < i.end);
-  const image = item ? item.image : band.image;
-  const text = item ? item.text : band.text;
-  const fontSize = item?.fontSize ?? band.fontSize ?? 56;
-  const big = !!item?.text && !item.image;
+const BandPanel: React.FC<{ band: BandSpec; image?: string; video?: string; text?: string; fontSize?: number; textColor?: string }> = ({ band, image, video, text, fontSize, textColor }) => {
+  const over = !!(image || video);
   return (
-    <div
+    <AbsoluteFill
       style={{
-        position: "absolute",
-        left: 0,
-        top: band.top,
-        width: WIDTH,
-        height: HEIGHT - band.top,
         backgroundColor: band.color ?? "#000000",
-        color: item?.textColor ?? band.textColor ?? "#ffffff",
+        color: textColor ?? band.textColor ?? "#ffffff",
         fontFamily,
         fontWeight: 900,
-        fontSize,
+        fontSize: fontSize ?? band.fontSize ?? 56,
         lineHeight: 1.3,
         whiteSpace: "pre-line",
         textAlign: "center",
         display: "flex",
         flexDirection: "column",
-        justifyContent: big ? "center" : "flex-start",
-        paddingTop: big ? 0 : 48,
-        paddingBottom: big ? 60 : 0,
+        // text is centred in the band, above the Shorts overlay at the very bottom (2026-12-11: the summary was 58px and top-aligned, the user found it too small)
+        justifyContent: "center",
+        paddingTop: 40,
+        paddingBottom: 140,
         boxSizing: "border-box",
         overflow: "hidden",
       }}
     >
-      {image ? <Img src={staticFile(image)} style={{ position: "absolute", left: 0, top: 0, width: "100%", height: "100%", objectFit: "contain", backgroundColor: band.color ?? "#000000" }} /> : null}
-      {text ? <div style={{ position: "relative" }}>{text}</div> : null}
-    </div>
+      {image ? <Img src={staticFile(image)} style={{ position: "absolute", left: 0, top: 0, width: "100%", height: "100%", objectFit: "cover" }} /> : null}
+      {video ? <OffthreadVideo src={staticFile(video)} muted style={{ position: "absolute", left: 0, top: 0, width: "100%", height: "100%", objectFit: "cover" }} /> : null}
+      {text ? (
+        <div style={{ position: "relative", ...(over ? { WebkitTextStroke: "14px #000", paintOrder: "stroke fill", textShadow: "0 4px 12px rgba(0,0,0,0.8)" } : {}) }}>{text}</div>
+      ) : null}
+    </AbsoluteFill>
   );
 };
+
+/** the bottom band: the default summary (text / image), replaced by items (picture, footage, diagram, big number) at their times (2026-12-11) */
+const Band: React.FC<{ band: BandSpec }> = ({ band }) => (
+  <div style={{ position: "absolute", left: 0, top: band.top, width: WIDTH, height: HEIGHT - band.top }}>
+    <BandPanel band={band} image={band.image} text={band.text} />
+    {(band.items ?? []).map((it, n) => (
+      <Sequence key={n} from={Math.round(it.start * FPS)} durationInFrames={Math.max(1, Math.round((it.end - it.start) * FPS))} layout="none">
+        <div style={{ position: "absolute", inset: 0 }}>
+          <BandPanel band={band} image={it.image} video={it.video} text={it.text} fontSize={it.fontSize} textColor={it.textColor} />
+        </div>
+      </Sequence>
+    ))}
+  </div>
+);
 
 export const ClipShort: React.FC<ClipShortProps> = ({ script: raw, timeline }) => {
   const script = raw as Script;

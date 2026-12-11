@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-11T06:56:46.157Z",
+  "requestId": "pr-yuta-petcost-41man-20261211-v3-202612110647",
+  "scriptSha256": "1879faacc304a0332c2cd5798d61d5596a029125eebcacc957af3bc18bd5e6f7",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

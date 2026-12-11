@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "yuta-petcost-41man-20261211",
+  "key": "v3",
+  "requestId": "pr-yuta-petcost-41man-20261211-v3-202612110647",
+  "requestPath": "campaigns/yuta-petcost-41man-20261211/production/video-v3.json",
+  "productionId": "yuta-petcost-41man-v3-20261211",
+  "importedAt": "2026-12-11T06:56:35.474Z"
+}
