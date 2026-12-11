@@ -8,10 +8,10 @@
 //       → assets/video/source.mp4（1080×1920・30fps）・intermediate/live-cut.json
 //   node scripts/live-edit.mjs transcribe --project=<id>
 //       切った動画を文字起こし（共通remotion の video:transcribe）→ intermediate/live-transcript.json。文の区間を表示
-//   node scripts/live-edit.mjs captions --project=<id> --band="1行目/2行目/3行目" --credit="出典：…" [--video-up=320] [--caption-y=1000]
+//   node scripts/live-edit.mjs captions --project=<id> --band="1行目/2行目/3行目" --credit="出典：…" [--video-up=370] [--caption-y=960]
 //       input/live-captions.json（文ごとの字幕の配列。文字起こしの文の数と同じ。台本どおりの正しい言葉・1枚2行・1行12字まで・改行は \n）
 //       → input/script.json（live: true）・audio/timeline.json・audio/narration.wav（無音）
-// 見た目（2026-12-11、チャンネル @yuta_lasty の本人のショート8本から学習）：字幕は大きく（最大 110px）白文字＋濃い赤の縁、顔の下（captionY 1000）。元の動画は 320px 上げて顔を帯の上に（2026-12-11 ユーザー「元動画をもっと上に」）、
+// 見た目（2026-12-11、チャンネル @yuta_lasty の本人のショート8本から学習）：字幕は大きく（最大 110px）白文字＋濃い赤の縁、あごの下（captionY 960）。元の動画は 370px 上げて顔を帯の上に。帯は top 1308・縁の赤 #cc2c20・最大 100px（2026-12-11 ユーザーが見本の画像で示した配置「私ならこのバランス」）、
 // 1行8字ほどで話す区切りごとに切り替える。画面の下 30%（top 1340）に黒い帯と白い要約（2〜4行）を全編。赤いタイトルを髪の上に置かない
 // 元動画は読むだけ（ドライブのファイルを変えない）。
 
@@ -155,7 +155,7 @@ if (cmd === "cut") {
     live: true,
     source: { file: cut.source ?? old.source?.file ?? null, note: "本人の撮影（Google ドライブ ゆたてぃ_撮影）" },
     clip: { file: "source.mp4", start: 0, end: +dur.toFixed(3), width: 1080, height: 1920 },
-    layout: { fit: "cover", videoOffsetY: Number(opt("video-up") ?? 320), captionY: Number(opt("caption-y") ?? 1000), lineMaxFont: 110, lineColor: "#ffffff", lineStroke: "#9b0a14", band: { text: band.split("/").join("\n"), top: 1340, fontSize: 58 } },
+    layout: { fit: "cover", videoOffsetY: Number(opt("video-up") ?? 370), captionY: Number(opt("caption-y") ?? 960), lineMaxFont: 100, lineColor: "#ffffff", lineStroke: "#cc2c20", band: { text: band.split("/").join("\n"), top: 1308, fontSize: 58 } },
     mix: { sourceGainDb: 0 },
     voice: { speaker: 3, name: "なし（本人の声だけ）", speedScale: 1 },
     pronunciation: {},
