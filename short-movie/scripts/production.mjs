@@ -23,6 +23,8 @@ import { checkVisuals, draftVisuals } from "./lib/production/visuals.mjs";
 import { appendAttempt, checkOnScreenTextRules, compareHumanReview, measureAudio, qualityProfileOf, scoreQuality } from "./lib/production/quality.mjs";
 import { analyzeVideo } from "./lib/production/frames.mjs";
 import { CLIP_QUALITY_RULES, scoreClipQuality } from "./lib/production/clipQuality.mjs";
+import { LIVE_QUALITY_RULES, scoreLiveQuality, silencesOf } from "./lib/production/liveQuality.mjs";
+import { execFileSync } from "node:child_process";
 import { DEMO_SHORT_RULES, captureSummaries, loadCaptures, precheckDemoScript, scoreDemoShort } from "./lib/production/demo.mjs";
 
 /** x-clip-narration の台本の事前確認：テンプレート・素材の範囲（clip）・出典・文の開始秒（at）・字幕。 @param {any} script */
@@ -32,7 +34,10 @@ export function precheckClipScript(script) {
   if (script?.template !== "x-clip-narration") issues.push({ sentence: -1, problem: `template が ${script?.template}（x-clip-narration のはず）` });
   const c = script?.clip ?? {};
   if (!c.file || !(Number(c.end) > Number(c.start ?? 0))) issues.push({ sentence: -1, problem: "clip（file・start・end）がない" });
-  if (!/^https?:\/\//.test(String(script?.source?.url ?? ""))) issues.push({ sentence: -1, problem: "source.url（素材の投稿 URL）がない" });
+  // 本人の実写（live: true）は投稿 URL ではなく、ドライブの元動画のファイル名（source.file）
+  if (script?.live === true) {
+    if (!String(script?.source?.file ?? "").trim()) issues.push({ sentence: -1, problem: "source.file（本人の撮影の元動画のファイル名）がない" });
+  } else if (!/^https?:\/\//.test(String(script?.source?.url ?? ""))) issues.push({ sentence: -1, problem: "source.url（素材の投稿 URL）がない" });
   if (!String(script?.credit ?? "").trim()) issues.push({ sentence: -1, problem: "credit（画面の出典表記）がない" });
   let prev = -1;
   (script?.sentences ?? []).forEach((/** @type {any} */ s, /** @type {number} */ i) => {
@@ -160,7 +165,7 @@ const COMMANDS = {
     const { f, link, request: r } = linked(id);
     if (!fs.existsSync(f.script)) throw new HandoffError(`${id}/input/script.json がありません`);
     const script = readJson(f.script);
-    const clip = r.productionType === "x-clip";
+    const clip = r.productionType === "x-clip" || r.productionType === "live-short";
     // tool-demo-short：実際に操作した画面の録画が主役（画像の登録はない）。録画の記録にある成功した操作だけを使っているかを確かめる
     const demo = r.productionType === "tool-demo-short";
     // x-clip：素材の X 動画が主役なので、画像の登録（visuals.json）はない。台本の形・出典を確かめ、content-ops で禁止表現・人名を調べる
@@ -220,6 +225,34 @@ const COMMANDS = {
       console.log(`overallQuality ${q.overallQuality}・QUALITY_GATE = ${q.gate}${q.blocking.length ? `（${q.blocking.join("・")}）` : ""}`);
       const visualReview = fs.existsSync(f.visualReview) ? readJson(f.visualReview) : null;
       const rec = appendAttempt(o.out ?? f.quality, { rulesVersion: q.rulesVersion, gate: q.gate, overallQuality: q.overallQuality, scores: q.scores, blocking: q.blocking, metrics: q.metrics, reviewNotes: visualReview?.notes ?? [], visualEvidence: null, humanComparison: null, rules: DEMO_SHORT_RULES, weights: q.weights });
+      console.log(`試行 ${rec.latest.attempt}/${rec.maxAttempts}${rec.latest.escalation === "human-review" ? "・上限に達したので人の確認へ（公開しない）" : rec.latest.escalation === "auto-fix" ? "・修正して再レンダリング → quality-check をやり直す" : ""}`);
+      return q.gate === "pass" ? 0 : 1;
+    }
+    // 本人の実写（content-ops の live-short、script.live: true）：live-v1（本人の撮影・出典・タイトル・字幕・無音・尺・音量）
+    if (fs.existsSync(f.script) && readJson(f.script).template === "x-clip-narration" && readJson(f.script).live === true) {
+      if (!fs.existsSync(f.timeline)) throw new HandoffError(`${id}/audio/timeline.json がありません（live-edit.mjs captions の後）`);
+      if (!fs.existsSync(f.mp4)) throw new HandoffError(`${id}/output/${id}.mp4 がありません（encode の後）`);
+      const { request: r } = linked(id);
+      const rights = rightsOf(r);
+      const R = LIVE_QUALITY_RULES;
+      const duration = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f.mp4], { encoding: "utf8" }).trim());
+      const q = scoreLiveQuality({
+        script: readJson(f.script),
+        timeline: readJson(f.timeline),
+        audio: measureAudio(f.mp4),
+        duration,
+        silences: silencesOf(f.mp4, R.silence.noiseDb, R.silence.maxSeconds),
+        speechGaps: silencesOf(f.mp4, R.silence.noiseDb, 0.4),
+        rightsConfirmed: rights.confirmed,
+        rightsNote: rights.note,
+      });
+      for (const [k, v] of Object.entries(q.metrics)) {
+        console.log(`  ${String(v.score).padStart(3)} ${k}`);
+        for (const x of v.findings) console.log(`        - ${x}`);
+      }
+      console.log(`overallQuality ${q.overallQuality}・QUALITY_GATE = ${q.gate}${q.blocking.length ? `（${q.blocking.join("・")}）` : ""}`);
+      const visualReview = fs.existsSync(f.visualReview) ? readJson(f.visualReview) : null;
+      const rec = appendAttempt(o.out ?? f.quality, { rulesVersion: q.rulesVersion, gate: q.gate, overallQuality: q.overallQuality, scores: q.scores, blocking: q.blocking, metrics: q.metrics, reviewNotes: visualReview?.notes ?? [], visualEvidence: null, humanComparison: null, rules: LIVE_QUALITY_RULES });
       console.log(`試行 ${rec.latest.attempt}/${rec.maxAttempts}${rec.latest.escalation === "human-review" ? "・上限に達したので人の確認へ（公開しない）" : rec.latest.escalation === "auto-fix" ? "・修正して再レンダリング → quality-check をやり直す" : ""}`);
       return q.gate === "pass" ? 0 : 1;
     }

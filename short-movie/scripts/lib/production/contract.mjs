@@ -19,6 +19,8 @@ export const SUPPORTED = {
   "story-short": { targetProject: "short-movie", targetTemplate: "news-short-top" },
   // AIツールの実演ショート（2026-11-22、セット03 なぎちょAI）：実際に操作した画面の録画が主役（templates/tool-demo-short）
   "tool-demo-short": { targetProject: "short-movie", targetTemplate: "tool-demo-short" },
+  // 本人が撮った実写のショート（2026-12-11、セット06 ゆたてぃ）：x-clip-narration の lines に台本どおりの字幕・ナレーションなし（scripts/live-edit.mjs・品質ゲート live-v1）
+  "live-short": { targetProject: "short-movie", targetTemplate: "x-clip-narration" },
 };
 
 /** 依頼が題材の事実確認のある種類か（workflow がない古い依頼は news-short＝あり）。 @param {any} r */
