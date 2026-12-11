@@ -2,7 +2,7 @@
 // テンプレートは x-clip-narration（ナレーションなし・lines に台本どおりの字幕・赤いタイトル・出典）。品質ゲートは live-v1。
 // やり方の正本は content-ops の workspaces/yuta-live/creative-rules.md 1章「実写の編集のしかた」。
 //
-//   node scripts/live-edit.mjs cut --project=<id> --source=<元動画> [--drop=開始-終了,…] [--pad=0.15] [--bgm=_shared/bgm/yuta-live-pad-01.wav] [--bgm-below=12]
+//   node scripts/live-edit.mjs cut --project=<id> --source=<元動画> [--drop=開始-終了,…] [--pad=0.15] [--bgm=_shared/bgm/yuta-live-pad-01.wav] [--bgm-below=8]
 //       無音（-35 dB・0.4 秒以上）で話している区間を出し、前後 pad 秒を残して詰める。--drop は元動画の秒で切る範囲
 //       （言い直しの前のテイク・つぶやき・最後の「はい」やカメラを止める動き）。BGM は声より --bgm-below LU 下で全編に敷く（ゆたてぃ本人のショートは無音がない）。
 //       → assets/video/source.mp4（1080×1920・30fps）・intermediate/live-cut.json
@@ -91,19 +91,77 @@ if (cmd === "cut") {
     const keepSec = merged.reduce((a, [x, y]) => a + (y - x), 0);
     const voice = lufs(src);
     const music = lufs(bgm);
-    const gain = (voice - Number(opt("bgm-below") ?? 12)) - music;
+    const gain = (voice - Number(opt("bgm-below") ?? 8)) - music;
     inputs.push("-stream_loop", "-1", "-i", bgm);
     mix = `[1:a]atrim=0:${keepSec.toFixed(3)},asetpts=PTS-STARTPTS,aformat=sample_rates=48000:channel_layouts=mono,volume=${gain.toFixed(1)}dB,afade=t=in:d=1,afade=t=out:st=${Math.max(0, keepSec - 1.5).toFixed(3)}:d=1.5[bg];[ca]aformat=sample_rates=48000:channel_layouts=mono[vc];[vc][bg]amix=inputs=2:duration=first:normalize=0[ao]`;
-    console.log(`BGM ${path.basename(bgm)}：声 ${voice} LUFS・曲 ${music} LUFS → ${gain.toFixed(1)} dB（声より ${opt("bgm-below") ?? 12} LU 下）`);
+    console.log(`BGM ${path.basename(bgm)}：声 ${voice} LUFS・曲 ${music} LUFS → ${gain.toFixed(1)} dB（声より ${opt("bgm-below") ?? 8} LU 下）`);
   }
   const cat = `${merged.map((_, i) => `[v${i}][a${i}]`).join("")}concat=n=${merged.length}:v=1:a=1[cv][ca];[cv]scale=1080:1920:flags=lanczos,fps=30[vo];${mix}`;
   fs.mkdirSync(path.dirname(P.source), { recursive: true });
   execFileSync("ffmpeg", ["-loglevel", "error", "-y", ...inputs, "-filter_complex", `${parts};${cat}`, "-map", "[vo]", "-map", "[ao]", "-c:v", "libx264", "-crf", "16", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", P.source], { stdio: "inherit" });
   const out = duration(P.source);
-  writeJson(P.cut, { source: path.basename(src), sourceSeconds: +dur.toFixed(3), pad, drops, bgm: bgm ? path.relative(ROOT, bgm) : null, keep: merged.map((r) => r.map((v) => +v.toFixed(3))), seconds: +out.toFixed(3) });
+  // 声の短い間（字幕を切り替える場所の候補、2026-12-11 字幕のずれ対策）：元の音声で 0.08 秒以上の間を探し、切った後の時間に直す
+  /** @type {number[][]} */
+  const pauses = [];
+  {
+    const log = execFileSync("sh", ["-c", `ffmpeg -hide_banner -nostats -i "$0" -af highpass=f=120,silencedetect=noise=-40dB:d=0.08 -f null - 2>&1 | grep -E "silence_(start|end)"`, src], { encoding: "utf8" });
+    const ev = [...log.matchAll(/silence_(start|end): ([\d.]+)/g)].map((m) => [m[1], Number(m[2])]);
+    let at = 0;
+    for (const [a, b] of merged) {
+      for (let k = 0; k < ev.length; k++) {
+        if (ev[k][0] !== "start") continue;
+        const ps = /** @type {number} */ (ev[k][1]), pe = /** @type {number} */ (ev[k + 1]?.[1] ?? dur);
+        const x = Math.max(ps, a), y = Math.min(pe, b);
+        if (y - x >= 0.08) pauses.push([+(at + x - a).toFixed(3), +(at + y - a).toFixed(3)]);
+      }
+      at += b - a;
+    }
+  }
+  // 声だけ（BGM なし）の音声：文字起こし用（intermediate/voice.wav、16kHz モノラル）
+  {
+    const ap = merged.map(([a, b], i) => `[0:a]atrim=${a}:${b},asetpts=PTS-STARTPTS[a${i}]`).join(";");
+    execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-i", src, "-filter_complex", `${ap};${merged.map((_, i) => `[a${i}]`).join("")}concat=n=${merged.length}:v=0:a=1[ao]`, "-map", "[ao]", "-ar", "16000", "-ac", "1", path.join(dir, "intermediate", "voice.wav")]);
+  }
+  writeJson(P.cut, { source: path.basename(src), sourceSeconds: +dur.toFixed(3), pad, drops, bgm: bgm ? path.relative(ROOT, bgm) : null, keep: merged.map((r) => r.map((v) => +v.toFixed(3))), seconds: +out.toFixed(3), pauses });
   console.log(`${path.basename(src)} ${dur.toFixed(1)} 秒 → ${out.toFixed(1)} 秒（${merged.length} 区間）→ ${path.relative(ROOT, P.source)}`);
 } else if (cmd === "transcribe") {
-  execFileSync("npm", ["run", "-s", "video:transcribe", "--", P.source, `--out=${P.transcript}`, "--language=ja", "--force"], { cwd: REMOTION, stdio: ["ignore", "ignore", "inherit"] });
+  const voice = path.join(dir, "intermediate", "voice.wav");
+  const input = fs.existsSync(voice) ? voice : P.source;
+  execFileSync("npm", ["run", "-s", "video:transcribe", "--", input, `--out=${P.transcript}`, "--language=ja", "--force"], { cwd: REMOTION, stdio: ["ignore", "ignore", "inherit"] });
+  // 声のかたまりごとの文字起こし（2026-12-11 字幕のずれ対策）：文全体の文字起こしは時刻が 0.4〜0.9 秒早く付くことがあったので、
+  // 声の間（0.15 秒以上、0.15 秒未満の音は息としてつなぐ）で区切ったかたまりを1つずつ文字起こしし、かたまりの始まり・終わりを正確な時刻にする
+  const cut = readJson(P.cut);
+  /** @type {number[][]} */
+  const pz = [];
+  for (const [a, b] of cut.pauses ?? []) {
+    const l = pz.at(-1);
+    if (l && a - l[1] < 0.15) l[1] = b;
+    else pz.push([a, b]);
+  }
+  const gaps = pz.filter(([a, b]) => b - a >= 0.15);
+  /** @type {number[][]} */
+  const spans = [];
+  let t0 = 0;
+  for (const [a, b] of gaps) {
+    if (a - t0 >= 0.15) spans.push([t0, a]);
+    t0 = b;
+  }
+  if (cut.seconds - t0 >= 0.15) spans.push([t0, cut.seconds]);
+  const tmpWav = path.join(dir, "intermediate", "run.wav"), tmpJson = path.join(dir, "intermediate", "run.json");
+  /** @type {{ start: number, end: number, text: string }[]} */
+  const runs = [];
+  for (const [a, b] of spans) {
+    execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-ss", String(Math.max(0, a - 0.05)), "-to", String(b + 0.05), "-i", input, "-ar", "16000", "-ac", "1", tmpWav]);
+    let text = "";
+    try {
+      execFileSync("npm", ["run", "-s", "video:transcribe", "--", tmpWav, `--out=${tmpJson}`, "--language=ja", "--force"], { cwd: REMOTION, stdio: ["ignore", "ignore", "ignore"] });
+      text = readJson(tmpJson).text ?? "";
+    } catch {}
+    runs.push({ start: +a.toFixed(3), end: +b.toFixed(3), text });
+  }
+  for (const f of [tmpWav, tmpJson]) fs.rmSync(f, { force: true });
+  writeJson(path.join(dir, "intermediate", "live-runs.json"), runs);
+  console.log(`声のかたまり ${runs.length} 個を文字起こし → intermediate/live-runs.json`);
   readJson(P.transcript).segments.forEach((/** @type {any} */ s, /** @type {number} */ i) => console.log(`${String(i).padStart(2)} ${s.start.toFixed(2)}-${s.end.toFixed(2)} ${s.text}`));
   console.log(`次：${path.relative(ROOT, P.captions)} に文ごとの字幕を書く（上の文の数だけ。台本どおりの言葉）→ captions`);
 } else if (cmd === "captions") {
@@ -144,28 +202,170 @@ if (cmd === "cut") {
   const wt = (/** @type {string} */ c) => [...norm(c)].reduce((a, ch) => a + (/[0-9]/.test(ch) ? 1.6 : /[A-Za-z.]/.test(ch) ? 0.8 : 1), 0);
   /** @type {{ start: number, end: number, text: string }[]} */
   const lines = [];
-  segs.forEach((/** @type {any} */ seg, /** @type {number} */ i) => {
-    const words = (seg.words ?? []).filter((/** @type {any} */ w) => typeof w.start === "number");
-    const wtxt = words.map((/** @type {any} */ w) => norm(w.word ?? w.text ?? ""));
-    const wTotal = wtxt.join("").length || 1;
-    const timeAt = (/** @type {number} */ frac) => {
+  // 字幕の切り替えを声に合わせる（2026-12-11 ユーザー「字幕声とずれてる」）：文字起こしの1文字ごとの時刻と、字幕の文字を
+  // 最長共通部分列で対応させ、各字幕の最初の文字を話し始めた時刻で出す（対応しない文字は前後の対応から割り振る）。
+  // 文字の違い（検疫→検挙・一→1・5,494→5494）があっても、周りの文字で位置が決まる
+  const nz = (/** @type {string} */ t) =>
+    t
+      .normalize("NFKC")
+      .replace(/[\s、。，,．.！!？?・「」『』（）()〜~ー―\-：:]/g, "")
+      .toLowerCase();
+  const pausesAll = /** @type {number[][]} */ ((fs.existsSync(P.cut) ? readJson(P.cut) : {}).pauses ?? []);
+  const runsFile = path.join(dir, "intermediate", "live-runs.json");
+  if (fs.existsSync(runsFile)) {
+    // 声のかたまりの文字起こし（正確な始まり・終わり）に、字幕の文字を最長共通部分列で対応させる（動画全体で1回）
+    const runs = readJson(runsFile);
+    /** @type {{ c: string, t: number, first: boolean }[]} */
+    const src = [];
+    for (const r of runs) {
+      // かたまりの中は読む長さで割り振る：数字は1文字が長い（「89120」＝はちまんきゅうせんひゃくにじゅう）ので 2.4 文字分
+      const t = nz(r.text);
+      const w = [...t].map((ch) => (/[0-9]/.test(ch) ? 2.4 : 1));
+      const total = w.reduce((a, b) => a + b, 0) || 1;
       let acc = 0;
-      for (let k = 0; k < words.length; k++) {
-        acc += wtxt[k].length;
-        if (acc / wTotal >= frac - 1e-6) return words[k + 1]?.start ?? seg.end;
+      for (let k = 0; k < t.length; k++) {
+        src.push({ c: t[k], t: r.start + ((r.end - r.start) * acc) / total, first: k === 0 });
+        acc += w[k];
       }
-      return seg.end;
+    }
+    const flat = chunks.flat();
+    const tgt = flat.map((/** @type {string} */ c) => nz(c));
+    const T = tgt.join("");
+    const n = T.length, m = src.length;
+    const dp = Array.from({ length: n + 1 }, () => new Int16Array(m + 1));
+    for (let x = n - 1; x >= 0; x--) for (let y = m - 1; y >= 0; y--) dp[x][y] = T[x] === src[y].c ? dp[x + 1][y + 1] + 1 : Math.max(dp[x + 1][y], dp[x][y + 1]);
+    /** @type {(number|null)[]} */
+    const map = new Array(n).fill(null);
+    for (let x = 0, y = 0; x < n && y < m; ) {
+      if (T[x] === src[y].c) (map[x] = y), x++, y++;
+      else if (dp[x + 1][y] >= dp[x][y + 1]) x++;
+      else y++;
+    }
+    // 字幕の最初の文字の時刻：対応する文字の時刻。対応がなければ、前後の対応から文字数で割り振る
+    const timeAt = (/** @type {number} */ x) => {
+      if (map[x] != null) return src[/** @type {number} */ (map[x])].t;
+      let a = x - 1, b = x + 1;
+      while (a >= 0 && map[a] == null) a--;
+      while (b < n && map[b] == null) b++;
+      const ta = a >= 0 ? src[/** @type {number} */ (map[a])].t : runs[0]?.start ?? 0, tb = b < n ? src[/** @type {number} */ (map[b])].t : runs.at(-1)?.end ?? dur;
+      return ta + ((tb - ta) * (x - (a >= 0 ? a : -1))) / ((b < n ? b : n) - (a >= 0 ? a : -1));
     };
-    const lin = (/** @type {number} */ f) => seg.start + f * (seg.end - seg.start);
-    const at = (/** @type {number} */ f) => (Math.abs(lin(f) - timeAt(f)) > 0.6 ? lin(f) : (lin(f) + timeAt(f)) / 2);
+    // 字幕の出だしが、かたまりの最初の数文字なら、かたまりの始まりに合わせる（間の直後に切り替える）
+    const startOf = (/** @type {number} */ x) => {
+      const y = map[x];
+      if (y != null) {
+        let k = y;
+        while (k > 0 && !src[k].first && y - k < 3) k--;
+        if (src[k].first) return runs.find((/** @type {any} */ r) => Math.abs(r.start - src[k].t) < 1e-6)?.start ?? src[y].t;
+      }
+      return timeAt(x);
+    };
+    let off = 0;
+    const starts = flat.map((/** @type {string} */ _c, /** @type {number} */ k) => {
+      const v = startOf(off);
+      off += tgt[k].length;
+      return v;
+    });
+    const lastEnd = (runs.at(-1)?.end ?? dur) + 0.3;
+    flat.forEach((/** @type {string} */ c, /** @type {number} */ k) => {
+      const st = Math.max(0, k === 0 ? Math.min(starts[0], 0) : starts[k] - 0.05);
+      const en = k === flat.length - 1 ? lastEnd : starts[k + 1] - 0.05;
+      lines.push({ start: +st.toFixed(2), end: +Math.max(en, st + 0.3).toFixed(2), text: c });
+    });
+  } else segs.forEach((/** @type {any} */ seg, /** @type {number} */ i) => {
+    /** @type {{ c: string, t: number }[]} */
+    const src = [];
+    for (const w of (seg.words ?? []).filter((/** @type {any} */ w) => typeof w.start === "number")) {
+      const t = nz(w.word ?? w.text ?? "");
+      for (let k = 0; k < t.length; k++) src.push({ c: t[k], t: w.start + ((w.end - w.start) * k) / t.length });
+    }
     const cs = chunks[i];
-    const total = cs.reduce((/** @type {number} */ a, /** @type {string} */ c) => a + wt(c), 0);
-    let acc = 0;
+    const tgt = cs.map((/** @type {string} */ c) => nz(c));
+    const T = tgt.join("");
+    // LCS
+    const n = T.length, m = src.length;
+    const dp = Array.from({ length: n + 1 }, () => new Int16Array(m + 1));
+    for (let x = n - 1; x >= 0; x--) for (let y = m - 1; y >= 0; y--) dp[x][y] = T[x] === src[y].c ? dp[x + 1][y + 1] + 1 : Math.max(dp[x + 1][y], dp[x][y + 1]);
+    /** @type {(number|null)[]} */
+    const map = new Array(n).fill(null);
+    for (let x = 0, y = 0; x < n && y < m; ) {
+      if (T[x] === src[y].c) (map[x] = src[y].t), x++, y++;
+      else if (dp[x + 1][y] >= dp[x][y + 1]) x++;
+      else y++;
+    }
+    // 対応しない文字は前後の対応の間を文字数で割り振る（端は文の始め・終わり）
+    const timeOf = (/** @type {number} */ x) => {
+      if (map[x] != null) return /** @type {number} */ (map[x]);
+      let a = x - 1, b = x + 1;
+      while (a >= 0 && map[a] == null) a--;
+      while (b < n && map[b] == null) b++;
+      const ta = a >= 0 ? /** @type {number} */ (map[a]) : seg.start, tb = b < n ? /** @type {number} */ (map[b]) : seg.end;
+      const xa = a >= 0 ? a : -1, xb = b < n ? b : n;
+      return ta + ((tb - ta) * (x - xa)) / (xb - xa);
+    };
+    // 声の間で切り替える（2026-12-11 ユーザー「字幕声とずれてる」）：文の中の声の間（0.1 秒以上・間に挟まる 0.15 秒未満の音は息やノイズとしてつなぐ）の終わりを候補に、
+    // 字幕の文字の割合（数字は 1.6 文字分）と、声が出ている時間の割合がいちばん合う組み合わせを選ぶ。合う間がない切れ目は文字起こしの時刻
+    /** @type {(number|null)[]} */
+    const snap = new Array(cs.length).fill(null);
+    {
+      /** @type {number[][]} */
+      const pz = [];
+      for (const [a, b] of pausesAll) {
+        if (b <= seg.start - 0.3 || a >= seg.end) continue;
+        const l = pz.at(-1);
+        if (l && a - l[1] < 0.15) l[1] = b;
+        else pz.push([a, b]);
+      }
+      const ps = pz.filter(([a, b]) => b - a >= 0.1);
+      const sp0 = Math.max(seg.start, ps.find(([a, b]) => a <= seg.start + 0.05 && b > seg.start)?.[1] ?? seg.start);
+      const voiced = (/** @type {number} */ t) => {
+        let v = t - sp0;
+        for (const [a, b] of ps) v -= Math.max(0, Math.min(b, t) - Math.max(a, sp0));
+        return Math.max(0, v);
+      };
+      const segEnd = Math.min(seg.end + 0.3, ps.find(([a]) => a >= seg.end - 0.3)?.[0] ?? seg.end);
+      const V = voiced(segEnd) || 1;
+      const cand = ps.map(([, b]) => b).filter((b) => b > sp0 + 0.2 && b < segEnd - 0.2);
+      const W = cs.reduce((/** @type {number} */ x, /** @type {string} */ c) => x + wt(c), 0) || 1;
+      const F = [];
+      for (let k = 1, acc = 0; k < cs.length; k++) (acc += wt(cs[k - 1])), F.push(acc / W);
+      const fc = cand.map((c) => voiced(c) / V);
+      const NONE = 0.02;
+      // dp[j][q]：j 番目までの切れ目を決め、最後に使った候補が q（-1 は始め）のときの最小のずれ
+      const K = F.length, Q = cand.length;
+      /** @type {number[][]} */
+      const dp = Array.from({ length: K + 1 }, () => new Array(Q + 1).fill(Infinity));
+      /** @type {number[][][]} */
+      const from = Array.from({ length: K + 1 }, () => Array.from({ length: Q + 1 }, () => [-1, -1, -1]));
+      dp[0][0] = 0;
+      for (let j = 0; j < K; j++)
+        for (let q = 0; q <= Q; q++) {
+          if (dp[j][q] === Infinity) continue;
+          // 候補を使わない
+          if (dp[j][q] + NONE < dp[j + 1][q]) (dp[j + 1][q] = dp[j][q] + NONE), (from[j + 1][q] = [q, -1, j]);
+          // 候補 r（前に使った q より後）を使う
+          for (let r = q; r < Q; r++) {
+            const cost = dp[j][q] + (fc[r] - F[j]) ** 2;
+            if (cost < dp[j + 1][r + 1]) (dp[j + 1][r + 1] = cost), (from[j + 1][r + 1] = [q, r, j]);
+          }
+        }
+      let q = 0;
+      for (let x = 1; x <= Q; x++) if (dp[K][x] < dp[K][q]) q = x;
+      for (let j = K; j > 0; j--) {
+        const [pq, r] = from[j][q];
+        if (r >= 0) snap[j] = cand[r];
+        q = pq;
+      }
+    }
+    let off = 0;
     cs.forEach((/** @type {string} */ c, /** @type {number} */ k) => {
-      const start = k === 0 ? seg.start : at(acc / total);
-      acc += wt(c);
-      const end = k === cs.length - 1 ? seg.end + 0.25 : at(acc / total);
-      lines.push({ start: +start.toFixed(2), end: +end.toFixed(2), text: c });
+      // 文字起こしの時刻が文の頭でまとめて早く付くことがある（「皆さんはこの罰重い」が同じ時刻）ので、文字数で割った時刻と 0.6 秒以上違えば文字数の方
+      const lin = seg.start + ((seg.end - seg.start) * off) / Math.max(1, n);
+      const est = timeOf(off) - 0.05;
+      const start = k === 0 ? Math.min(seg.start, timeOf(0)) : snap[k] != null ? /** @type {number} */ (snap[k]) - 0.05 : Math.abs(est - lin) > 0.6 ? lin : est;
+      off += tgt[k].length;
+      const end = k === cs.length - 1 ? seg.end + 0.25 : snap[k + 1] != null ? /** @type {number} */ (snap[k + 1]) - 0.05 : timeOf(off) - 0.05;
+      lines.push({ start: +Math.max(0, start).toFixed(2), end: +end.toFixed(2), text: c });
     });
   });
   for (let k = 0; k < lines.length - 1; k++) {

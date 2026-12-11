@@ -1,0 +1,9 @@
+[
+ { "start": 0, "end": 3.4, "text": "犬1頭\n年41万円", "fontSize": 170, "textColor": "#ffd400" },
+ { "start": 3.6, "end": 11.2, "video": "band/pexels-20620181.mp4", "from": 2 },
+ { "start": 11.2, "end": 14.2, "video": "band/pexels-13925469.mp4", "from": 1, "text": "猫1匹\n年19万5427円", "fontSize": 130, "textColor": "#ffd400" },
+ { "start": 16.78, "end": 21.5, "text": "猫の治療費\n1.45倍", "fontSize": 150, "textColor": "#ffd400" },
+ { "start": 21.62, "end": 26.52, "text": "犬の治療費\n約1割増", "fontSize": 150, "textColor": "#ffd400" },
+ { "start": 26.54, "end": 30.3, "video": "band/pexels-4106998.mp4", "from": 3 },
+ { "start": 30.34, "end": 37.9, "video": "band/pexels-11534028.mp4", "from": 2 }
+]

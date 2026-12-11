@@ -1,0 +1,234 @@
+{
+  "id": "yuta-petcost-41man-v4-20261211",
+  "template": "x-clip-narration",
+  "live": true,
+  "source": {
+    "file": "prompter_20261211_131148.mp4",
+    "note": "本人の撮影（Google ドライブ ゆたてぃ_撮影）"
+  },
+  "clip": {
+    "file": "source.mp4",
+    "start": 0,
+    "end": 47.169,
+    "width": 1080,
+    "height": 1920
+  },
+  "layout": {
+    "fit": "cover",
+    "videoOffsetY": 370,
+    "captionY": 960,
+    "lineMaxFont": 100,
+    "lineColor": "#ffffff",
+    "lineStroke": "#cc2c20",
+    "band": {
+      "text": "犬1頭に年41万円\n猫の病院代は1.45倍に\nあなたのペットは？",
+      "items": [
+        {
+          "start": 0,
+          "end": 3.4,
+          "text": "犬1頭\n年41万円",
+          "fontSize": 170,
+          "textColor": "#ffd400"
+        },
+        {
+          "start": 3.6,
+          "end": 11.2,
+          "video": "video/band-1.mp4"
+        },
+        {
+          "start": 11.2,
+          "end": 14.2,
+          "video": "video/band-2.mp4",
+          "text": "猫1匹\n年19万5427円",
+          "fontSize": 130,
+          "textColor": "#ffd400"
+        },
+        {
+          "start": 16.78,
+          "end": 21.5,
+          "text": "猫の治療費\n1.45倍",
+          "fontSize": 150,
+          "textColor": "#ffd400"
+        },
+        {
+          "start": 21.62,
+          "end": 26.52,
+          "text": "犬の治療費\n約1割増",
+          "fontSize": 150,
+          "textColor": "#ffd400"
+        },
+        {
+          "start": 26.54,
+          "end": 30.3,
+          "video": "video/band-5.mp4"
+        },
+        {
+          "start": 30.34,
+          "end": 37.9,
+          "video": "video/band-6.mp4"
+        }
+      ],
+      "top": 1308,
+      "fontSize": 84
+    }
+  },
+  "mix": {
+    "sourceGainDb": 0
+  },
+  "voice": {
+    "speaker": 3,
+    "name": "なし（本人の声だけ）",
+    "speedScale": 1
+  },
+  "pronunciation": {},
+  "sentences": [
+    {
+      "at": 0,
+      "style": "title",
+      "cards": [
+        {
+          "text": "犬1頭に年41万円猫の病院代は1.45倍にあなたのペットは？",
+          "caption": "犬1頭に年41万円\n猫の病院代は1.45倍に\nあなたのペットは？"
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "start": 0,
+      "end": 1.73,
+      "text": "犬1頭に\nかかるお金"
+    },
+    {
+      "start": 1.73,
+      "end": 3.57,
+      "text": "1年で\n41万円です"
+    },
+    {
+      "start": 3.57,
+      "end": 4.88,
+      "text": "アニコム\n損害保険が"
+    },
+    {
+      "start": 4.88,
+      "end": 5.97,
+      "text": "ペット保険の\n契約者"
+    },
+    {
+      "start": 5.97,
+      "end": 8.71,
+      "text": "5494人に\n聞いた"
+    },
+    {
+      "start": 8.71,
+      "end": 10.34,
+      "text": "2025年の"
+    },
+    {
+      "start": 10.34,
+      "end": 11.33,
+      "text": "年間の\n支出です"
+    },
+    {
+      "start": 11.33,
+      "end": 14.22,
+      "text": "猫は19万5427円\nでした"
+    },
+    {
+      "start": 14.22,
+      "end": 15.52,
+      "text": "特に\n増えているのが"
+    },
+    {
+      "start": 15.52,
+      "end": 16.5,
+      "text": "猫の病院代"
+    },
+    {
+      "start": 16.5,
+      "end": 19.5,
+      "text": "治療費は\n4万7130円で"
+    },
+    {
+      "start": 19.5,
+      "end": 21.69,
+      "text": "前の年の\n1.45倍です"
+    },
+    {
+      "start": 21.69,
+      "end": 24.17,
+      "text": "犬の治療費も\n8万9120円で"
+    },
+    {
+      "start": 24.17,
+      "end": 25.46,
+      "text": "前の年より\n1割ほど"
+    },
+    {
+      "start": 25.46,
+      "end": 26.3,
+      "text": "増えています"
+    },
+    {
+      "start": 26.3,
+      "end": 27.99,
+      "text": "ペットのごはんも\n病院も"
+    },
+    {
+      "start": 27.99,
+      "end": 30.12,
+      "text": "どんどん\n高くなってるんです"
+    },
+    {
+      "start": 30.12,
+      "end": 32.79,
+      "text": "かわいいから\n飼うは大事"
+    },
+    {
+      "start": 32.79,
+      "end": 34.42,
+      "text": "でも\n10年以上"
+    },
+    {
+      "start": 34.42,
+      "end": 36.4,
+      "text": "毎年\nこのお金がかかる"
+    },
+    {
+      "start": 36.4,
+      "end": 38.05,
+      "text": "覚悟も\n同じくらい大事"
+    },
+    {
+      "start": 38.05,
+      "end": 39.26,
+      "text": "飼えなくなって"
+    },
+    {
+      "start": 39.26,
+      "end": 40.25,
+      "text": "手放される子を"
+    },
+    {
+      "start": 40.25,
+      "end": 42.77,
+      "text": "これ以上増やしたくない\nんですよね"
+    },
+    {
+      "start": 42.77,
+      "end": 43.92,
+      "text": "あなたのペット"
+    },
+    {
+      "start": 43.92,
+      "end": 45.63,
+      "text": "1年でいくら\nかかってますか？"
+    },
+    {
+      "start": 45.63,
+      "end": 47.17,
+      "text": "コメント欄で\n教えてください"
+    }
+  ],
+  "credit": "出典：アニコム損害保険の調査"
+}

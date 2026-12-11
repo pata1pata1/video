@@ -1,0 +1,117 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-11T09:44:38.059Z",
+      "rulesVersion": "live-v1",
+      "gate": "pass",
+      "overallQuality": 100,
+      "scores": {
+        "rights": 100,
+        "credit": 100,
+        "title": 100,
+        "captionCoverage": 100,
+        "captionReadability": 100,
+        "silence": 100,
+        "duration": 100,
+        "audioQuality": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "rights": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "credit": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "title": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "captionCoverage": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "captionReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "silence": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": null,
+      "humanComparison": null,
+      "rules": {
+        "version": "live-v1",
+        "duration": {
+          "ideal": [
+            20,
+            60
+          ],
+          "max": 90
+        },
+        "titleAtMax": 0.5,
+        "captionCoverageMin": 0.9,
+        "subtitle": {
+          "maxCharsPerLine": 12,
+          "maxLines": 2
+        },
+        "silence": {
+          "noiseDb": -35,
+          "maxSeconds": 1.2
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "gate": {
+          "overall": 75,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 1,
+    "gate": "pass",
+    "overallQuality": 100,
+    "scores": {
+      "rights": 100,
+      "credit": 100,
+      "title": 100,
+      "captionCoverage": 100,
+      "captionReadability": 100,
+      "silence": 100,
+      "duration": 100,
+      "audioQuality": 100
+    },
+    "escalation": null
+  }
+}
