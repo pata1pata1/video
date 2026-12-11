@@ -58,12 +58,12 @@ export function scoreLiveQuality(i) {
   {
     // 画面の下の黒い帯の要約（layout.band、2026-12-11 本人のショートから学習）があれば、それがタイトルの役
     const band = i.script.layout?.band;
-    const t = band?.text ? { start: 0, text: String(band.text), band: true } : (i.timeline?.cards ?? []).find((/** @type {any} */ c) => c.style === "title");
+    const t = band?.text || band?.image ? { start: 0, text: String(band.text ?? ""), band: true } : (i.timeline?.cards ?? []).find((/** @type {any} */ c) => c.style === "title");
     const f = [];
     let s = 100;
     if (!t) (s = 0), f.push("タイトル（下の帯の要約 layout.band か style: title）がない");
     else if (t.band) {
-      const rows = t.text.split("\n");
+      const rows = t.text ? t.text.split("\n") : [];
       if (rows.length > 4 || rows.some((/** @type {string} */ l) => chars(l) > 16)) (s -= 30), f.push(`帯の要約「${rows.join("／")}」が長い（4行・1行16字まで）`);
     }
     else {

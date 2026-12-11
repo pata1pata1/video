@@ -8,7 +8,7 @@
 //       → assets/video/source.mp4（1080×1920・30fps）・intermediate/live-cut.json
 //   node scripts/live-edit.mjs transcribe --project=<id>
 //       切った動画を文字起こし（共通remotion の video:transcribe）→ intermediate/live-transcript.json。文の区間を表示
-//   node scripts/live-edit.mjs captions --project=<id> --band="1行目/2行目/3行目" --credit="出典：…" [--video-up=370] [--caption-y=960]
+//   node scripts/live-edit.mjs captions --project=<id> --band="1行目/2行目/3行目" | --band-image=<画像 1080×612> --credit="出典：…" [--video-up=370] [--caption-y=960]
 //       input/live-captions.json（文ごとの字幕の配列。文字起こしの文の数と同じ。台本どおりの正しい言葉・1枚2行・1行12字まで・改行は \n）
 //       → input/script.json（live: true）・audio/timeline.json・audio/narration.wav（無音）
 // 見た目（2026-12-11、チャンネル @yuta_lasty の本人のショート8本から学習）：字幕は大きく（最大 110px）白文字＋濃い赤の縁、あごの下（captionY 960）。元の動画は 370px 上げて顔を帯の上に。帯は top 1308・縁の赤 #cc2c20・最大 100px（2026-12-11 ユーザーが見本の画像で示した配置「私ならこのバランス」）、
@@ -107,8 +107,26 @@ if (cmd === "cut") {
   readJson(P.transcript).segments.forEach((/** @type {any} */ s, /** @type {number} */ i) => console.log(`${String(i).padStart(2)} ${s.start.toFixed(2)}-${s.end.toFixed(2)} ${s.text}`));
   console.log(`次：${path.relative(ROOT, P.captions)} に文ごとの字幕を書く（上の文の数だけ。台本どおりの言葉）→ captions`);
 } else if (cmd === "captions") {
-  const band = opt("band"), credit = opt("credit");
-  if (!band || !credit) throw new Error('--band="1行目/2行目/3行目"（画面の下の黒い帯の要約）と --credit="出典：…" が要ります');
+  const band = opt("band") ?? "", credit = opt("credit"), bandImage = opt("band-image");
+  if ((!band && !bandImage) || !credit) throw new Error('--band="1行目/2行目/3行目"（画面の下の黒い帯の要約）か --band-image=<画像>（下の部分に入れる画像）と、--credit="出典：…" が要ります');
+  let bandImageRel = null;
+  // 場面ごとに下の部分を切り替える（任意）：input/live-band.json = [{ "start": 秒, "end": 秒, "image": "<画像>" | "text": "172件", "fontSize": 200, "textColor": "#ffd400" }]
+  //  秒は切った後の動画の時間（captions が出す字幕の時刻）。画像は assets/video/band-<n>.<ext> に写す。権利を確かめた画像・自分で作った図解だけ
+  const itemsFile = path.join(ROOT, /** @type {string} */ (id), "input", "live-band.json");
+  const items = fs.existsSync(itemsFile)
+    ? JSON.parse(fs.readFileSync(itemsFile, "utf8")).map((/** @type {any} */ it, /** @type {number} */ n) => {
+        if (!it.image) return it;
+        const ext = path.extname(it.image) || ".png";
+        fs.copyFileSync(path.resolve(path.dirname(itemsFile), it.image), path.join(path.dirname(P.source), `band-${n}${ext}`));
+        return { ...it, image: `video/band-${n}${ext}` };
+      })
+    : [];
+  if (bandImage) {
+    // 下の部分（1080×612）に入れる画像。assets/video/ に写して public から読む（権利を確かめた画像だけ：本人が作ったもの・出典を明記できる公式の画像など）
+    const ext = path.extname(bandImage) || ".png";
+    fs.copyFileSync(path.resolve(bandImage), path.join(path.dirname(P.source), `band${ext}`));
+    bandImageRel = `video/band${ext}`;
+  }
   const segs = readJson(P.transcript).segments;
   const chunks = readJson(P.captions);
   if (!Array.isArray(chunks) || chunks.length !== segs.length) throw new Error(`live-captions.json の文の数 ${chunks?.length} が文字起こしの ${segs.length} と違います（transcribe の表示に合わせる）`);
@@ -155,7 +173,7 @@ if (cmd === "cut") {
     live: true,
     source: { file: cut.source ?? old.source?.file ?? null, note: "本人の撮影（Google ドライブ ゆたてぃ_撮影）" },
     clip: { file: "source.mp4", start: 0, end: +dur.toFixed(3), width: 1080, height: 1920 },
-    layout: { fit: "cover", videoOffsetY: Number(opt("video-up") ?? 370), captionY: Number(opt("caption-y") ?? 960), lineMaxFont: 100, lineColor: "#ffffff", lineStroke: "#cc2c20", band: { text: band.split("/").join("\n"), top: 1308, fontSize: 58 } },
+    layout: { fit: "cover", videoOffsetY: Number(opt("video-up") ?? 370), captionY: Number(opt("caption-y") ?? 960), lineMaxFont: 100, lineColor: "#ffffff", lineStroke: "#cc2c20", band: { ...(band ? { text: band.split("/").join("\n") } : {}), ...(bandImageRel ? { image: bandImageRel } : {}), ...(items.length ? { items } : {}), top: 1308, fontSize: 58 } },
     mix: { sourceGainDb: 0 },
     voice: { speaker: 3, name: "なし（本人の声だけ）", speedScale: 1 },
     pronunciation: {},

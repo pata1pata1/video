@@ -1,5 +1,5 @@
 import { loadFont } from "@remotion/google-fonts/NotoSansJP";
-import { AbsoluteFill, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
 const { fontFamily } = loadFont("normal", { weights: ["900"] });
 
@@ -26,7 +26,9 @@ type Script = {
     lineStroke?: string;
     lineMaxFont?: number;
     /** optional band across the bottom with a summary text, shown the whole video (set 06 live shorts, learned from the channel's own Shorts) */
-    band?: { text: string; top: number; color?: string; textColor?: string; fontSize?: number };
+    band?: { text?: string; top: number; color?: string; textColor?: string; fontSize?: number; /** an image (under public/, e.g. "video/band.png") filling the band instead of / under the text (2026-12-11) */ image?: string;
+      /** what the band shows at given times (seconds), replacing the default text/image then: a picture, a diagram or a big number (2026-12-11) */
+      items?: { start: number; end: number; image?: string; text?: string; fontSize?: number; textColor?: string }[] };
   };
   /** what people in the clip say (absolute seconds of the video), drawn white with a black outline */
   lines?: Line[];
@@ -116,6 +118,46 @@ const Clip: React.FC<{ script: Script }> = ({ script }) => {
   );
 };
 
+type BandSpec = NonNullable<NonNullable<Script["layout"]>["band"]>;
+const Band: React.FC<{ band: BandSpec }> = ({ band }) => {
+  const frame = useCurrentFrame();
+  const t = frame / FPS;
+  const item = (band.items ?? []).find((i) => i.start <= t && t < i.end);
+  const image = item ? item.image : band.image;
+  const text = item ? item.text : band.text;
+  const fontSize = item?.fontSize ?? band.fontSize ?? 56;
+  const big = !!item?.text && !item.image;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 0,
+        top: band.top,
+        width: WIDTH,
+        height: HEIGHT - band.top,
+        backgroundColor: band.color ?? "#000000",
+        color: item?.textColor ?? band.textColor ?? "#ffffff",
+        fontFamily,
+        fontWeight: 900,
+        fontSize,
+        lineHeight: 1.3,
+        whiteSpace: "pre-line",
+        textAlign: "center",
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: big ? "center" : "flex-start",
+        paddingTop: big ? 0 : 48,
+        paddingBottom: big ? 60 : 0,
+        boxSizing: "border-box",
+        overflow: "hidden",
+      }}
+    >
+      {image ? <Img src={staticFile(image)} style={{ position: "absolute", left: 0, top: 0, width: "100%", height: "100%", objectFit: "contain", backgroundColor: band.color ?? "#000000" }} /> : null}
+      {text ? <div style={{ position: "relative" }}>{text}</div> : null}
+    </div>
+  );
+};
+
 export const ClipShort: React.FC<ClipShortProps> = ({ script: raw, timeline }) => {
   const script = raw as Script;
   if (!script.clip) return <AbsoluteFill style={{ backgroundColor: "#000" }} />;
@@ -132,29 +174,7 @@ export const ClipShort: React.FC<ClipShortProps> = ({ script: raw, timeline }) =
   return (
     <AbsoluteFill>
       <Clip script={script} />
-      {script.layout?.band ? (
-        <div
-          style={{
-            position: "absolute",
-            left: 0,
-            top: script.layout.band.top,
-            width: WIDTH,
-            height: HEIGHT - script.layout.band.top,
-            backgroundColor: script.layout.band.color ?? "#000000",
-            color: script.layout.band.textColor ?? "#ffffff",
-            fontFamily,
-            fontWeight: 900,
-            fontSize: script.layout.band.fontSize ?? 56,
-            lineHeight: 1.3,
-            whiteSpace: "pre-line",
-            textAlign: "center",
-            paddingTop: 48,
-            boxSizing: "border-box",
-          }}
-        >
-          {script.layout.band.text}
-        </div>
-      ) : null}
+      {script.layout?.band ? <Band band={script.layout.band} /> : null}
       {(script.lines ?? []).filter((l) => !covered(l)).map((l, i) => (
         <Sequence key={`l${i}`} from={f(l.start)} durationInFrames={Math.max(1, f(l.end) - f(l.start))}>
           <Telop text={l.text} kind="line" y={y} maxFont={script.layout?.lineMaxFont} color={script.layout?.lineColor} stroke={script.layout?.lineStroke} />
@@ -166,7 +186,7 @@ export const ClipShort: React.FC<ClipShortProps> = ({ script: raw, timeline }) =
         </Sequence>
       ))}
       {script.credit ? (
-        <div style={{ position: "absolute", right: 28, bottom: 230, fontFamily, fontWeight: 900, fontSize: 28, color: "rgba(255,255,255,0.75)", textShadow: "0 2px 4px rgba(0,0,0,0.8)" }}>
+        <div style={{ position: "absolute", right: 28, ...(script.layout?.band ? { top: script.layout.band.top + 10 } : { bottom: 230 }), fontFamily, fontWeight: 900, fontSize: 28, color: "rgba(255,255,255,0.75)", textShadow: "0 2px 4px rgba(0,0,0,0.8)" }}>
           {script.credit}
         </div>
       ) : null}
