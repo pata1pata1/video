@@ -86,7 +86,9 @@ export function contractIssues(r, campaignId, key) {
   if (v.width !== 1080 || v.height !== 1920) issues.push(`video の大きさが ${v.width}×${v.height}（縦型 1080×1920 のはず）`);
   if (v.fps !== 30) issues.push(`fps が ${v.fps}（30 のはず）`);
   if (!v.durationTargetSec || !(v.durationTargetSec.min > 0 && v.durationTargetSec.max >= v.durationTargetSec.min)) issues.push("video.durationTargetSec（min・max・target）がない");
-  if (v.voice?.engine !== "voicevox" || typeof v.voice?.speaker !== "number") issues.push("video.voice（voicevox・speaker）がない");
+  // live-short（本人が撮った実写、2026-12-11）は語りの声がない（voice.engine "none"）
+  if (r.productionType === "live-short") { if (v.voice?.engine !== "none") issues.push("live-short の video.voice.engine は none のはず"); }
+  else if (v.voice?.engine !== "voicevox" || typeof v.voice?.speaker !== "number") issues.push("video.voice（voicevox・speaker）がない");
   const s = r.scriptRules ?? {};
   for (const k of ["allowedFacts", "prohibitedClaims", "attributionRequired", "unknownFacts", "safetyRules", "allowedNumbers"]) if (!Array.isArray(s[k])) issues.push(`scriptRules.${k} がない`);
   if (isFactual(r) && Array.isArray(s.allowedFacts) && !s.allowedFacts.length) issues.push("scriptRules.allowedFacts が空");

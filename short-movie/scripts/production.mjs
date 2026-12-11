@@ -123,7 +123,7 @@ const COMMANDS = {
     const rd = checkReadiness(r);
     console.log(`${path.relative(contentOpsRoot(), file)}（${r.contractVersion}・読み取り専用）`);
     console.log(`制作      : ${r.productionType} → ${r.targetProject}/templates/${r.targetTemplate}・${r.video.width}×${r.video.height}・${r.video.fps}fps・${r.video.durationTargetSec.min}〜${r.video.durationTargetSec.max}秒（目標 ${r.video.durationTargetSec.target}）`);
-    console.log(`声        : ${r.video.voice.name}（speaker ${r.video.voice.speaker}・speedScale ${r.video.voice.speedScale}）・字幕 ${r.video.subtitleStyle}`);
+    console.log(r.video.voice?.engine === "none" ? `声        : なし（本人の撮影の音声）・字幕 ${r.video.subtitleStyle}` : `声        : ${r.video.voice.name}（speaker ${r.video.voice.speaker}・speedScale ${r.video.voice.speedScale}）・字幕 ${r.video.subtitleStyle}`);
     console.log(`事実      : allowedFacts ${r.scriptRules.allowedFacts.length}・出典の明示が要る ${r.scriptRules.attributionRequired.length}・禁止表現 ${r.scriptRules.prohibitedClaims.length}・分かっていない ${r.scriptRules.unknownFacts.length}`);
     for (const f of r.scriptRules.allowedFacts) console.log(`  [${f.id}] ${f.statement}${f.attribution ? `  ※「${f.attribution.phrases.join("」か「")}」` : ""}`);
     console.log(`構成      : ${r.creative.structure.map((/** @type {any} */ s) => `${s.startSec}-${s.endSec}秒 ${s.section}`).join(" / ")}`);
