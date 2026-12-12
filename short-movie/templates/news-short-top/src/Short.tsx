@@ -313,7 +313,7 @@ export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
       ))}
       {options.endCredit ? (
         <Sequence from={Math.max(0, totalFrames - END_CREDIT_FRAMES)} durationInFrames={Math.min(totalFrames, END_CREDIT_FRAMES)}>
-          <div style={{ position: "absolute", left: 0, right: 0, bottom: 40, textAlign: "center", color: "rgba(255,255,255,0.92)", fontFamily, fontWeight: 700, fontSize: 34, letterSpacing: 1, textShadow: "0 0 6px rgba(0,0,0,0.9), 0 2px 4px rgba(0,0,0,0.9)" }}>{options.endCredit}</div>
+          <div style={{ position: "absolute", left: 0, right: 0, bottom: 340, textAlign: "center", color: "rgba(255,255,255,0.92)", fontFamily, fontWeight: 700, fontSize: 40, letterSpacing: 1, textShadow: "0 0 6px rgba(0,0,0,0.9), 0 2px 4px rgba(0,0,0,0.9)" }}>{options.endCredit}</div>
         </Sequence>
       ) : null}
     </AbsoluteFill>
