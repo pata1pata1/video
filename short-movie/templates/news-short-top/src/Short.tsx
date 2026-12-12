@@ -40,6 +40,8 @@ type Options = {
   video?: Video;
   clips?: Record<string, Clip>;
   footer?: string;
+  /** Small credit line (e.g. "VOICEVOX:ずんだもん") shown over the last seconds at the bottom. Opt-in: unset = nothing drawn. */
+  endCredit?: string;
 };
 const f = (s: number) => Math.round(s * FPS);
 
@@ -275,6 +277,9 @@ const Telop: React.FC<{ text: string; color: string; accent: string; mid?: boole
   );
 };
 
+// endCredit: the last 4 s (whole video if shorter).
+const END_CREDIT_FRAMES = 4 * FPS;
+
 export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
   const options = script as unknown as Options;
   const cards = timeline.cards;
@@ -306,6 +311,11 @@ export const Short: React.FC<ShortProps> = ({ script, timeline, footage }) => {
           <Telop text={c.text} color={color} accent={options.captionAccent ?? "#ffe14d"} mid={mid} full={options.frame === "full"} role={c.style} band={options.headingColor} warn={options.warnColor} />
         </Sequence>
       ))}
+      {options.endCredit ? (
+        <Sequence from={Math.max(0, totalFrames - END_CREDIT_FRAMES)} durationInFrames={Math.min(totalFrames, END_CREDIT_FRAMES)}>
+          <div style={{ position: "absolute", left: 0, right: 0, bottom: 40, textAlign: "center", color: "rgba(255,255,255,0.92)", fontFamily, fontWeight: 700, fontSize: 34, letterSpacing: 1, textShadow: "0 0 6px rgba(0,0,0,0.9), 0 2px 4px rgba(0,0,0,0.9)" }}>{options.endCredit}</div>
+        </Sequence>
+      ) : null}
     </AbsoluteFill>
   );
 };

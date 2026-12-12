@@ -22,6 +22,8 @@
 ## 映像パネル型（素材が動画のとき）
 画像の代わりに素材動画をパネルの中で流す（最初の動画：ai-live-20261029、AIライブ配信の現場、2026-10-29）。
 `<id>/input/script.json` に `clips` を書くとこの形になり、字幕枠・パネルの枠・下の説明文（`footer`）はコードで描く（値は `src/layout.ts` の `VIDEO_*`）。
+
+声などのクレジット：`"endCredit": "VOICEVOX:ずんだもん"` を書くと、最後の4秒に画面の下に小さく出る（全画面・枠のどちらも。書かなければ何も出ない。2026-12-12、セット06）。
 - 素材は H.264 に変換して `<id>/assets/video/` に置く（HEVC はそのままでは再生できない。元の音は消す）：
   `ffmpeg -i 素材.mp4 -an -c:v libx264 -crf 14 -pix_fmt yuv420p -g 30 <id>/assets/video/source.mp4`
 - `"video": {"src": "source.mp4", "width": 素材の幅, "height": 素材の高さ}`（パネルの高さに合わせて拡大し、左右を切る）
