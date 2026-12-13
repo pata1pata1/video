@@ -122,5 +122,11 @@ test("clip-v1：利用確認・出典がなければ fail。ナレーション�
   assert.equal(noCredit.gate, "fail");
   const talky = scoreClipQuality({ script: SCRIPT, timeline: { cards: [{ sentence: 0, text: "タイトル", start: 0.3, end: 28 }] }, audio: { lufs: -14, truePeak: -1.5 }, mp4Duration: 30, rightsConfirmed: true, rightsNote: "" });
   assert.equal(talky.gate, "fail");
+  // commentary: "danger"（危険を指摘する語り）は上限 75%：84%（トンネルの例）は通常は fail・danger なら pass、98% は danger でも fail
+  const tl = (/** @type {number} */ e) => ({ cards: [{ sentence: 0, text: "タイトル", start: 0, end: e }] });
+  const base = { audio: { lufs: -14, truePeak: -1.5 }, mp4Duration: 30, rightsConfirmed: true, rightsNote: "" };
+  assert.equal(scoreClipQuality({ ...base, script: SCRIPT, timeline: tl(25.2) }).gate, "fail");
+  assert.equal(scoreClipQuality({ ...base, script: { ...SCRIPT, commentary: "danger" }, timeline: tl(25.2) }).gate, "pass");
+  assert.equal(scoreClipQuality({ ...base, script: { ...SCRIPT, commentary: "danger" }, timeline: tl(29.4) }).gate, "fail");
   assert.deepEqual(precheckClipScript({ ...SCRIPT, source: {} }).map((/** @type {any} */ x) => x.problem), ["source.url（素材の投稿 URL）がない"]);
 });

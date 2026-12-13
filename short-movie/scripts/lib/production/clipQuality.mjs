@@ -10,7 +10,8 @@ export const CLIP_QUALITY_RULES = {
   /** タイトル（style: title）の文を始める秒の上限。 */
   titleAtMax: 1.0,
   /** ナレーションが流れている時間の割合（元の音を残す）。 */
-  narrationShare: { min: 0.1, max: 0.6 },
+  /** commentary: "danger"（危険を指摘する語りの型、2026-12-14 ユーザー承認）だけ上限 dangerMax。 */
+  narrationShare: { min: 0.1, max: 0.6, dangerMax: 0.75 },
   subtitle: { maxChars: 16 },
   audio: { lufs: [-16, -12], truePeakMax: -1 },
   gate: { overall: 70, critical: 50, floor: 40 },
@@ -56,9 +57,10 @@ export function scoreClipQuality(i) {
     }
     const talk = [...bySentence.values()].reduce((a, b) => a + Math.max(0, b.end - b.start), 0);
     const share = dur > 0 ? talk / dur : 0;
+    const max = i.script.commentary === "danger" ? R.narrationShare.dangerMax : R.narrationShare.max;
     const f = [];
     let s = 100;
-    if (share > R.narrationShare.max) (s -= (share - R.narrationShare.max) * 250), f.push(`ナレーションが全体の ${Math.round(share * 100)}%（${Math.round(R.narrationShare.max * 100)}% まで。元の音を残す）`);
+    if (share > max) (s -= (share - max) * 250), f.push(`ナレーションが全体の ${Math.round(share * 100)}%（${Math.round(max * 100)}% まで。元の音を残す）`);
     if (share < R.narrationShare.min) (s -= 40), f.push(`ナレーションが全体の ${Math.round(share * 100)}%（要所の説明がない）`);
     m.narrationShare = { score: clamp(s), findings: f, fixes: f.length ? ["ナレーションは要所だけにし、映像の見どころでは元の音を聞かせる"] : [] };
   }
