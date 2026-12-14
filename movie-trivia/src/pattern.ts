@@ -26,6 +26,11 @@ import design05 from "../patterns/pattern-05/design.json";
 import subtitle05 from "../patterns/pattern-05/subtitle.json";
 import thumbnail05 from "../patterns/pattern-05/thumbnail.json";
 import voice05 from "../patterns/pattern-05/voice.json";
+import config06 from "../patterns/pattern-06/config.json";
+import design06 from "../patterns/pattern-06/design.json";
+import subtitle06 from "../patterns/pattern-06/subtitle.json";
+import thumbnail06 from "../patterns/pattern-06/thumbnail.json";
+import voice06 from "../patterns/pattern-06/voice.json";
 
 /** The settings every pattern has: keys found in both A and B, nested. */
 type Common<A, B> = A extends readonly unknown[] ? A : A extends object ? (B extends object ? { [K in keyof A & keyof B]: Common<A[K], B[K]> } : A) : A;
@@ -72,6 +77,16 @@ export type News = {
   subtitle: { bottom: number; height: number };
   /** pattern-04 (tech comparison): product card, product nav, spec number and comparison table over the footage. */
   tech?: Tech;
+  /** pattern-06 (CM): soft mincho subtitles rising in, a centered heading and an end card (src/news.tsx). */
+  cm?: Cm;
+};
+export type Cm = {
+  gold: string;
+  ink: string;
+  subtitle: { size: number; weight: number; letterSpacing: string; lineHeight: number; riseFrames: number; blur: number; shadow: string };
+  bottomShade: string;
+  heading: { kicker: string; kickerSize: number; kickerSpacing: string; size: number; subSize: number; line: number; shade: number };
+  end: { paper: string; ink: string; soft: string; accent: string; kicker: string; kickerSize: number; nameSize: number; subSize: number; noteSize: number };
 };
 export type Tech = {
   panel: { fill: string; edge: string; radius: number };
@@ -121,6 +136,7 @@ const PATTERNS: Record<string, Pattern> = {
   "pattern-03": { config: config03, design: design03, subtitle: subtitle03, thumbnail: thumbnail03, voice: voice03 },
   "pattern-04": { config: config04, design: design04, subtitle: subtitle04, thumbnail: thumbnail04, voice: voice04 },
   "pattern-05": { config: config05, design: design05, subtitle: subtitle05, thumbnail: thumbnail05, voice: voice05 },
+  "pattern-06": { config: config06, design: design06, subtitle: subtitle06, thumbnail: thumbnail06, voice: voice06 },
 };
 
 const id = (script as { pattern?: string }).pattern;

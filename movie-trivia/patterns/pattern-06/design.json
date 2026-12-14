@@ -1,0 +1,191 @@
+{
+  "style": "news",
+  "hud": false,
+  "decorations": [
+    "画面いっぱいの映像（暗くせず、下だけやわらかく暗くするグラデーション）",
+    "字幕は明朝（Zen Old Mincho）の白・細めの影・字間を広く。ふわっと浮かび上がる",
+    "{ } で囲んだ語は金色",
+    "見出し（headline）は画面中央に英字の小見出し＋細い線＋大きな明朝",
+    "最後はエンドカード（クリーム色の紙・肉球のマーク・サービス名）"
+  ],
+  "noDecorations": [
+    "太い黒の縁取り・赤い帯などニュースの演出",
+    "画面の出典表記（CM なので「※映像はイメージです」も出さない。説明文に書く）"
+  ],
+  "font": {
+    "family": "ZenOldMincho",
+    "display": "ZenKakuGothicNew",
+    "weights": [
+      "500",
+      "700",
+      "900"
+    ]
+  },
+  "color": {
+    "bg": "#0B0F16",
+    "card": "#141B26",
+    "ink": "#FFFFFF",
+    "inkSoft": "#B9C2CF",
+    "inkFaint": "#6E7A8A",
+    "line": "rgba(255,255,255,0.18)",
+    "accent": "#E5262E",
+    "accentSoft": "rgba(229,38,46,0.16)",
+    "accentOnDark": "#FF4A50",
+    "cool": "#FFC531",
+    "coolSoft": "rgba(255,197,49,0.16)",
+    "onAccent": "#FFFFFF"
+  },
+  "paper": {
+    "glow": "radial-gradient(ellipse at 30% 30%, rgba(40,70,120,0.35) 0%, rgba(11,15,22,0) 60%)"
+  },
+  "glow": {
+    "blur": 14
+  },
+  "dim": {
+    "title": 0.5,
+    "chapter": 0.6,
+    "stat": 0.55
+  },
+  "title": {
+    "topSize": 50,
+    "mainSize": 104,
+    "subSize": 44,
+    "left": 140,
+    "top": 300,
+    "barWidth": 300,
+    "accentDiscWhenNoFootage": false,
+    "accentDiscHighlight": "#FF4A50"
+  },
+  "chapterCard": {
+    "labelFormat": "第{n}章",
+    "labelSize": 44,
+    "headingSize": 110,
+    "barWidth": 240,
+    "progressDots": false
+  },
+  "chapterTag": {
+    "left": 72,
+    "top": 56,
+    "size": 30,
+    "badge": 46
+  },
+  "statCard": {
+    "valueSize": 260,
+    "unitSize": 96,
+    "labelSize": 46,
+    "countUpSeconds": 1
+  },
+  "pointsCard": {
+    "titleSize": 60,
+    "itemSize": 48,
+    "width": 1240,
+    "staggerFrames": 12
+  },
+  "footageCredit": {
+    "size": 22,
+    "right": 72,
+    "top": 62,
+    "label": "映像："
+  },
+  "ending": {
+    "title": "ご視聴ありがとうございました",
+    "titleSize": 96,
+    "buttons": [
+      {
+        "icon": "💬",
+        "label": "コメント",
+        "atLine": 2
+      },
+      {
+        "icon": "👍",
+        "label": "高評価",
+        "atLine": 3
+      },
+      {
+        "icon": "🔔",
+        "label": "チャンネル登録",
+        "atLine": 3,
+        "accent": true
+      }
+    ],
+    "voiceCredit": ""
+  },
+  "news": {
+    "screen": {
+      "creditSize": 22,
+      "illustrative": "※映像はイメージです",
+      "illustrativePhoto": "※画像はイメージです",
+      "source": "出典：",
+      "dim": 0,
+      "photoTop": 30,
+      "photoHeight": 800,
+      "hideIllustrativeNotice": true
+    },
+    "label": {
+      "left": 44,
+      "top": 40,
+      "nameSize": 52,
+      "subSize": 30
+    },
+    "status": {
+      "guilty": {
+        "label": "有罪",
+        "color": "#E5262E"
+      },
+      "trial": {
+        "label": "起訴",
+        "color": "#FF8A1F"
+      },
+      "dropped": {
+        "label": "不起訴",
+        "color": "#AEB8C4"
+      },
+      "open": {
+        "label": "捜査中",
+        "color": "#FFC531"
+      },
+      "unknown": {
+        "label": "続報なし",
+        "color": "#3E4756"
+      }
+    },
+    "subtitle": {
+      "bottom": 70,
+      "height": 260
+    },
+    "cm": {
+      "gold": "#F2D59A",
+      "ink": "#FFFFFF",
+      "subtitle": {
+        "size": 62,
+        "weight": 700,
+        "letterSpacing": "0.14em",
+        "lineHeight": 1.55,
+        "riseFrames": 14,
+        "blur": 10,
+        "shadow": "0 2px 6px rgba(0,0,0,0.55), 0 0 28px rgba(0,0,0,0.45)"
+      },
+      "bottomShade": "linear-gradient(to top, rgba(10,8,6,0.62) 0%, rgba(10,8,6,0.25) 30%, rgba(10,8,6,0) 50%)",
+      "heading": {
+        "kicker": "Animal Communication",
+        "kickerSize": 30,
+        "kickerSpacing": "0.45em",
+        "size": 96,
+        "subSize": 40,
+        "line": 180,
+        "shade": 0.38
+      },
+      "end": {
+        "paper": "#F7F1E6",
+        "ink": "#4A3626",
+        "soft": "#9A7B5C",
+        "accent": "#C9A060",
+        "kicker": "Animal Communication",
+        "kickerSize": 28,
+        "nameSize": 120,
+        "subSize": 42,
+        "noteSize": 34
+      }
+    }
+  }
+}

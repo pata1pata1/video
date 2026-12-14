@@ -1,0 +1,8 @@
+{
+  "bgm": {
+    "file": "bgm/calm-pad-01.wav"
+  },
+  "bgmNote": "自作の生成音源（クレジット不要）",
+  "belowVoiceDb": 18,
+  "sfx": null
+}

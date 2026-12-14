@@ -1,0 +1,17 @@
+{
+  "engine": "sbv2",
+  "engineUrl": "http://127.0.0.1:50021",
+  "speaker": 13,
+  "speakerName": "義奏 カナ",
+  "style": "ノーマル",
+  "speedScale": 1.0,
+  "timing": {
+    "leadIn": 0.4,
+    "linePause": 0.55,
+    "scenePause": 0.7,
+    "tailOut": 1.6
+  },
+  "credit": "",
+  "creditNote": "声は Style-Bert-VITS2 の義奏 カナ（BOOTH 7026050：商用OK・クレジット不要）。台本の voice に engine sbv2・model Kana-Giso・length を書く",
+  "tempoNote": "CM はゆっくりめ。length 0.95〜1.0 で、文の間を長めに"
+}

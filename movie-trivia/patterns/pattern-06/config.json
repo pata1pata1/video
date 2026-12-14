@@ -1,0 +1,56 @@
+{
+  "id": "pattern-06",
+  "name": "CM（横長・やわらかい映像＋明朝の上品な文字）",
+  "basedOn": "2026-12-14、アニマルコミュニケーションのCM（short-movie の縦型サンプル animal-talk-cm15/30 の横長版）のために Claude が設計。描画は pattern-02 の src/news.tsx に design.news.cm を足したもの",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "structure": {
+    "durationRangeSeconds": [
+      10,
+      90
+    ],
+    "durationRule": "CM は 15・30・60 秒など、依頼の秒数に合わせる。文の数と間（voice.timing）で調整する",
+    "chapters": "章は使わない",
+    "scenes": [
+      "opening",
+      "ending"
+    ],
+    "openingSeconds": 3,
+    "openingRule": "最初の 3 秒で、見る人の気持ちに触れる問いかけ（動物の顔のアップなど）",
+    "chapterRule": "章は使わない",
+    "endingLines": 1,
+    "endingRule": "最後の1文はサービス名（visual.end でエンドカード）",
+    "tooShort": "目安より短くても事実を水増ししない（推測・脚色で埋めない）。題材に必要な長さで終え、尺の判断を見直す",
+    "hookRule": "最初の3秒に、題材の一番やさしく強い画（動物の顔・飼い主とのふれあい）と問いかけ",
+    "noticeRule": "効果・結果を約束しない（「必ずわかる」「治る」などを言わない）",
+    "titleRule": "CM なのでタイトルは説明用。誇張しない"
+  },
+  "pacing": {
+    "linesPerCaption": 1,
+    "footageLinesPerShot": [
+      1,
+      3
+    ],
+    "diagramStepsPerDiagram": [
+      2,
+      5
+    ],
+    "statPerLine": 1,
+    "pointsMax": 4
+  },
+  "transition": {
+    "visualLeadSeconds": 0.3,
+    "fadeFrames": 10,
+    "captionHoldSeconds": 0.3
+  },
+  "media": {
+    "fit": "映像・写真は左の画面枠（16:9）に cover で。写真は少しずつ寄る",
+    "loop": "pingpong",
+    "continueAcrossUses": true,
+    "sharedClipMaxSeconds": 20,
+    "credit": "画面枠の左上に小さく。イメージ映像は「※映像はイメージです」"
+  }
+}

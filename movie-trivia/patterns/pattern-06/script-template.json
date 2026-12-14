@@ -1,0 +1,29 @@
+{
+  "id": "__ID__",
+  "pattern": "pattern-06",
+  "title": "（CMの名前。説明用）",
+  "kicker": "（見出しとエンドカードの英字の小見出し。例：Animal Communication）",
+  "subtitle": { "rowsPerPage": 1, "maxRowChars": 20 },
+  "pronunciation": {},
+  "media": {
+    "s1": { "query": "（最初の画：見る人の気持ちに触れる映像）" }
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        { "id": "o1", "visual": { "footage": "s1" }, "text": "（問いかけ）", "caption": "（字幕。{ } で囲んだ語は金色）" },
+        { "id": "o2", "visual": { "headline": { "title": "（中央の大きな見出し）" } }, "text": "（サービスの紹介）" }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        { "id": "e1", "visual": { "headline": { "title": "（サービス名）", "sub": "（名前の上の一言）\n（名前の下の一言）" } }, "text": "（サービス名を読む）" }
+      ]
+    }
+  ],
+  "thumbnails": []
+}

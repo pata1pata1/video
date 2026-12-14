@@ -30,6 +30,7 @@ YouTube向け解説・雑学動画（横1920×1080・30fps、VOICEVOXナレー�
 - **pattern-01〜03 の改定（2026-11-20、改善 A〜F・ユーザー承認）**：冒頭 3 秒に題材そのものの一番強い画とフック（タイトル画面・前置き・イメージ映像で始めない）、注意書きは省略せず 30 秒以内（台本の文に `notice: true`）、尺は pattern で固定しない（content-ops の production decide-format の長さが目標。config.json は `durationRangeSeconds` の範囲だけ）、読み上げを速く（pattern-01 1.20・pattern-02/03 1.15、leadIn 0.3）、タイトルは 32 字以内で誇張しない。品質ゲートは long-v2。回帰fixture `mt-engine-test` は台本で改定前の声と間（0.95・leadIn 0.8 など）を固定して、共通エンジンの比較を変えない。各 pattern の README「2026-11-20 改定」
 - 確認用の動画 `p01-preview`（2026-11-06、公開しない）：新 pattern-01 の見た目の確認用。2026-11-07 に削除した（ユーザー承認）。ライカの台本とベース動画（`image/` の提供素材）も同じ日に削除した
 - **効果音（2026-12-05、ニュースMT 専用）**：台本の `"sfx": [{ "sound": "news-mt/boom-low", "scene": "<id>" | "line": "<id>" | "at": <秒>, "offset": -0.3, "gainDb": <dB> }]`。時刻は narration.json の場面・行の始まり＋offset（既定 −0.3 秒＝声の直前）。gainDb を書かなければ `sfx/<set>/sfx.json` の既定。共通remotion の encode でナレーション＋BGM の上に混ぜる（`mixSfxCues`）。sfx がない台本は今までと同じ音。音の一覧と使いどころは `sfx/news-mt/sfx.json`、選び方は content-ops の `workspaces/news-mt/creative-rules.md`「効果音」
+- **`pattern-06`（2026-12-14作成）**：CM（横長・やわらかい映像＋明朝の上品な文字・金の強調・中央の見出し・クリーム色のエンドカード）。声は Style-Bert-VITS2 の義奏 カナ、BGM `bgm/calm-pad-01.wav`（自作の生成音源）。描画は `src/news.tsx` の `design.news.cm`。最初の動画は架空のサンプルCM `animal-talk-cm15-wide-20261214`・`animal-talk-cm30-wide-20261214`（short-movie の縦型 `animal-talk-cm15/30-20261214` の横長版、公開しない）。詳しくは `patterns/pattern-06/README.md`
 - `bgm/パステルハウス.mp3` は残している（台本の`bgm`で指定すれば使える。クレジット「パステルハウス written by かずち」）
 
 ## content-ops の制作依頼（news-long、2026-11-20）
