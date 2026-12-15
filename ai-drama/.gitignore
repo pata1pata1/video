@@ -1,0 +1,14 @@
+# ai-drama: only the type's shared code, settings and tests are tracked.
+# Every production project (<name>/: script, voices, generated clips,
+# reference images, approvals, cost ledger) stays on this PC.
+/*
+!/.gitignore
+!/CLAUDE.md
+!/README.md
+!/app/
+!/scripts/
+!/_shared/
+!/test/
+# never commit keys, even inside allowed folders
+.env
+.env.*

@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "title": "サンプル：二人の会話",
+  "storyboardLabel": "絵コンテ版",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "characters": {
+    "a": {
+      "name": "人物A",
+      "look": {
+        "hair": "#1a1a1f",
+        "glasses": true,
+        "outfit": {
+          "color": "#1f2d4d",
+          "strings": true
+        }
+      },
+      "fixedPrompt": "(固定する特徴を英語で：顔・髪型・眼鏡・服装)"
+    },
+    "b": {
+      "name": "人物B",
+      "look": {
+        "hair": "#6b4a2b",
+        "outfit": {
+          "color": "#5a2d2d"
+        }
+      },
+      "fixedPrompt": "(固定する特徴を英語で)"
+    }
+  },
+  "voiceTracks": {
+    "main": {
+      "effect": "none"
+    },
+    "phone": {
+      "effect": "phone"
+    }
+  },
+  "speakers": {
+    "a": {
+      "name": "人物A",
+      "character": "a",
+      "voice": {
+        "styleId": 11,
+        "speedScale": 1
+      },
+      "track": "main",
+      "subtitleColor": "#ffffff",
+      "credit": "VOICEVOX:玄野武宏"
+    },
+    "b": {
+      "name": "人物B（電話）",
+      "character": "b",
+      "voice": {
+        "styleId": 84,
+        "speedScale": 0.95
+      },
+      "track": "phone",
+      "subtitleColor": "#9fe3ff",
+      "credit": "VOICEVOX:青山龍星"
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "scene": "night",
+      "visual": "room-wide",
+      "character": "a",
+      "props": {
+        "clock": "23:58"
+      },
+      "card": "ある夜",
+      "transition": "fade-from-black",
+      "duration": 3
+    },
+    {
+      "id": "S02",
+      "scene": "night",
+      "visual": "character-close",
+      "character": "a",
+      "line": {
+        "speaker": "a",
+        "text": "もしもし？"
+      }
+    },
+    {
+      "id": "S03",
+      "scene": "night",
+      "visual": "voice",
+      "props": {
+        "label": "通話中"
+      },
+      "line": {
+        "speaker": "b",
+        "text": "今から、そっちへ行く"
+      }
+    },
+    {
+      "id": "S04",
+      "scene": "title",
+      "visual": "title",
+      "props": {
+        "subtitle": "絵コンテ版（仮素材）"
+      },
+      "transition": "fade-from-black",
+      "duration": 3
+    }
+  ],
+  "sound": {
+    "ambience": [
+      {
+        "preset": "rain",
+        "scenes": [
+          "night"
+        ],
+        "gainDb": -14
+      }
+    ],
+    "sfx": [
+      {
+        "preset": "sting",
+        "shot": "S04",
+        "gainDb": -8
+      }
+    ],
+    "bgm": {
+      "preset": "pad",
+      "belowVoiceDb": 20
+    }
+  }
+}

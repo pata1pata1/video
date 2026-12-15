@@ -1,6 +1,6 @@
 # video（動画制作プロジェクトの置き場所）
 
-`Projects/video` の下には動画タイプごとのフォルダ（character-news・movie-trivia・short-movie・claude-course・talk-subtitle）がある。GitHub：`pata1pata1/video`。
+`Projects/video` の下には動画タイプごとのフォルダ（character-news・movie-trivia・short-movie・claude-course・talk-subtitle・ai-drama〈2026-12-15 追加、横長の会話劇。`ai-drama/CLAUDE.md`〉）がある。GitHub：`pata1pata1/video`。
 
 ## 恒久方針：共通remotionを必ず使う（2026-10-30）
 
