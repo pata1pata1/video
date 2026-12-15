@@ -1,0 +1,126 @@
+{
+  "$comment": "AI 生成モデルの登録簿（core/generation が読む）。priceStatus=official（各社の公式ページで確認した値）のものだけ見積もりが通る。enabled=true はユーザーが API キーとそのサービスの利用を決めた後にだけ変える。価格は確認日から30日で期限切れ（見積もりが止まる）。2026-12-15 作成",
+  "checkedAt": "2026-12-15",
+  "models": {
+    "mock-i2v": {
+      "provider": "mock",
+      "model": "local-ffmpeg",
+      "kind": "i2v",
+      "unit": "second",
+      "inputs": [
+        "prompt"
+      ],
+      "fieldMap": {},
+      "note": "無料・通信なし。試験と絵コンテ用（参照画像があればそれをゆっくり寄る映像に）"
+    },
+    "mock-s2v": {
+      "provider": "mock",
+      "model": "local-ffmpeg",
+      "kind": "s2v",
+      "unit": "second",
+      "inputs": [
+        "audio"
+      ],
+      "fieldMap": {},
+      "note": "無料・通信なし。台詞の音声つきの試験映像"
+    },
+    "mock-image": {
+      "provider": "mock",
+      "model": "local-ffmpeg",
+      "kind": "image",
+      "unit": "image",
+      "inputs": [
+        "prompt"
+      ],
+      "fieldMap": {},
+      "note": "無料・通信なし"
+    },
+    "fal-kling-v3-pro-i2v": {
+      "provider": "fal",
+      "model": "fal-ai/kling-video/v3/pro/image-to-video",
+      "kind": "i2v",
+      "unit": "second",
+      "usdPerUnit": 0.112,
+      "priceStatus": "official",
+      "priceSource": "https://fal.ai/models/fal-ai/kling-video/v3/pro/image-to-video",
+      "priceCheckedAt": "2026-12-15",
+      "enabled": false,
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "fieldMap": {
+        "prompt": "prompt",
+        "image": "start_image_url",
+        "seconds": "duration"
+      },
+      "secondsAsString": true,
+      "secondsOptions": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "fixed": {
+        "generate_audio": false
+      },
+      "note": "音声なし $0.112/秒（音声あり $0.168/秒は使わない：声は VOICEVOX）。解像度は公式ページに記載なし→最初の試験で確認。縦横比は最初の画像から。商用利用の表示あり（fal 規約 4(a)・4(c) の範囲は要確認）。必要なキー FAL_KEY（未設定）"
+    },
+    "replicate-wan-2.2-s2v": {
+      "provider": "replicate",
+      "model": "wan-video/wan-2.2-s2v",
+      "kind": "s2v",
+      "unit": "second",
+      "usdPerUnit": null,
+      "priceStatus": "unverified",
+      "priceSource": "https://replicate.com/wan-video/wan-2.2-s2v",
+      "priceCheckedAt": "2026-12-15",
+      "enabled": false,
+      "inputs": [
+        "prompt",
+        "image",
+        "audio"
+      ],
+      "fieldMap": {
+        "prompt": "prompt",
+        "image": "image",
+        "audio": "audio"
+      },
+      "note": "音声から口の動き。入力名は character-news の実績（prompt・image・audio）。公式ページに料金の記載が見当たらない（2026-12-15）→ priceStatus=unverified のため見積もりが止まる。出力は 480p／720p（1080p へは拡大が必要）。必要なキー REPLICATE_API_TOKEN（既存）"
+    },
+    "replicate-flux-kontext-pro": {
+      "provider": "replicate",
+      "model": "black-forest-labs/flux-kontext-pro",
+      "kind": "image",
+      "unit": "image",
+      "usdPerUnit": null,
+      "priceStatus": "unverified",
+      "priceSource": "https://replicate.com/black-forest-labs/flux-kontext-pro",
+      "priceCheckedAt": "2026-12-15",
+      "enabled": false,
+      "inputs": [
+        "prompt"
+      ],
+      "fieldMap": {
+        "prompt": "prompt",
+        "image": "input_image"
+      },
+      "fixed": {
+        "aspect_ratio": "16:9"
+      },
+      "note": "キャラクターシート・各カットの1枚目。公式ページに料金の記載が見当たらない（2026-12-15）。入力名 input_image・aspect_ratio は未確認（最初の接続試験で確認）。出力の商用利用可と記載"
+    }
+  },
+  "notUsable": {
+    "veo-3.1 (Gemini API)": "2026-10-22 に Gemini API での提供終了（公式の動画ドキュメント）。後継 gemini-omni-1.2-flash は音声の入力に未対応・料金が公式ページで未確認。Veo の GA は Gemini Enterprise Agent Platform（Google Cloud）で別契約"
+  }
+}
