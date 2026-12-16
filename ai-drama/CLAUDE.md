@@ -51,8 +51,30 @@ node scripts/ad.mjs generate billing-checked --project=<name> --plan-digest=<12�
 - **価格**：`_shared/models.json` の `priceStatus: "official"`（各社の公式ページで確認した値）で、確認から30日以内のものだけが見積もりに通る。推測の価格を書かない。`enabled: true` はユーザーが API キーとサービスの利用を決めた後だけ
 - API キーは環境変数か `remotion/.env` だけ（表示・記録・commit しない。新規発行・変更はユーザーが行う）
 - 人物：実在の人物に似せない（参照画像・プロンプト）。生成物は `asset-sources.json` に `provider: "ai-generated"`・`rightsStatus: "unknown"` で記録され、公開前に人が確認する
-- 公開・アップロードはしない（別途の承認）。完成 MP4・生成した映像・素材を無断で消さない。cleanup は `../CLAUDE.md` の規則
+- 公開・アップロードはしない（別途の承認）。完成 MP4・生成した映像・素材を無断で消さない。cleanup は下の「cleanup・prune と監査記録」（`../CLAUDE.md` の 2026-11-26「確認せずに削除」規則の**例外**）
 - commit・push はユーザーの明示的な許可があるときだけ
+
+## cleanup・prune と監査記録（2026-12-16 ユーザー承認）
+
+- **監査記録**（`remotion/src/core/projects/audit.mts`、`typeLayout.mts` の `audit`）：費用・ジョブ台帳 `assets/generation-ledger.jsonl`・計画と承認 `input/generation/*`・1回だけ実行の印 `assets/.generation-run-*`・出典台帳 `assets/asset-sources.json`・`project.json`。台本 `input/drama.json` は対象外。保管先は `<VIDEO_PROJECTS_ROOT>/.audit/ai-drama/<name>/archives/<時刻>/`（`files/`・`manifest.json`＝各ファイルの SHA-256・`manifest.sha256`）。承認は同じ場所の `approvals/`。`--audit-root=` か `VIDEO_AUDIT_ROOT`（環境変数・`remotion/.env`）で変えられる（外部ストレージへのバックアップ用。今は外部接続なし）。**無期限で保持し、自動では消さない。GitHub に上げない**（`../.gitignore` の `**/.audit/`）
+- **保管先の条件**（変えたときも同じ）：プロジェクト・タイプフォルダ・remotion の中は不可／保管先やその上の階層に symlink・junction があれば不可（macOS の `/var`→`/private/var` のような場所は実体のパスで指定する）／Git の作業ツリーの中なら、保管先のフォルダそのものと、そこに書く全種類のファイル（承認・使用済みの印・lock・manifest・各記録）が ignore されていて、かつ Git が中のファイルを追跡していないこと（`git check-ignore --no-index`・`git ls-files` で確認。`*.json` だけの ignore などは不可。git が答えられなければ不可）
+- **`video:cleanup`（完成MP4ごと削除）はユーザーの明示的な承認が必須**。確認せずに削除しない。手順：
+  1. `npm run video:cleanup -- --type=ai-drama --project=<name> --dry-run` → AUDIT（保管する記録・未確定ジョブ・保管先・空き容量）と `DELETABLE` をユーザーに見せる
+  2. ユーザーが「削除してよい」と明示したときだけ `--record-approval --expect-fingerprint=<FINGERPRINT> --note="<ユーザーの言葉・日時>"`（何も消さない。`--dry-run` と一緒には使えない。承認は種類 `cleanup`・projects root・案件・その FINGERPRINT・その監査記録に結び付き、1回だけ有効。メモに秘密情報らしき文字列があれば記録しない）
+  3. `--confirm-delete=<name> --expect-fingerprint=<FINGERPRINT>`：記録を保管して SHA-256 を照合 → 承認を使用済みに → rename → 記録をもう一度照合し、**保管先そのもの（全ファイルと manifest の SHA-256）も削除の直前にもう一度検証** → `.cleanup-log.jsonl` に `cleanup-started` → 削除 → 消えたことを確かめてから `cleanup`（途中で止まれば `cleanup-incomplete`）
+- **拒否される条件**：支払い未確定のジョブ（送信後に結果が無い・`billed: unknown`、`generate billing-checked` が無い）・run-end の無い生成・lock（`*.lock`）・`*.reserved`・ダウンロード／変換／書き込み途中のファイル・**台帳の不備**（JSON でない行、未知の event、`at`・`planDigest`（64桁）・ジョブの `id`（英数字と `._-`、秘密情報らしいものは不可）の欠けや不正、`job-failed` の `billed` が生成側の値（`no`・`no (not sent)`・`unknown`・`unknown (sent, no answer)`）以外。不備のある台帳は集計も表示もせず、エラーには行番号だけを出す）・大文字小文字の違う記録（`Assets/…` など。保管から漏れるため）・symlink／junction・記録に秘密情報らしき文字列・保管先の空き容量不足（記録＋64MB）・上の「保管先の条件」違反・同時実行（保管先の `.lock`）・前回の途中で残った `.deleting-<name>-*`・保管の失敗・ハッシュ不一致・承認なし／使用済み／種類違い／fingerprint 違い／別の projects root。どれも何も消さずに止まる
+- **未公開の案件**（納品だけ）は `video:cleanup` が拒否する（published が必須のまま。拡張しない）。消す必要があるときは、先に `npm run video:audit-archive -- --type=ai-drama --project=<name>` で記録を保管し、ユーザーの承認を得てから。**監査記録を保管せずに手で削除しない**
+- **`video:prune`（中間ファイルだけ）もユーザーの明示的な承認が必須**（cleanup の承認とは別。種類 `prune`）。ai-drama は `completed`（`video:mark-completed`）なら**未公開でも**可。対象は `intermediate/` の `render-public`・`video-silent.mp4`・`video-bt709.mp4`・`audio-work`・`cache`・`stills` だけで、監査記録・完成MP4・生成した映像・参照画像・音声は消さない。生成の実行中（lock・reserved・run-end なし）や台帳の不備は拒否。手順：`--dry-run`（FINGERPRINT をユーザーに見せる）→ ユーザーが明示したら `--record-approval --expect-fingerprint=<FINGERPRINT> --note="…"` → `--confirm-prune=<name> --expect-fingerprint=<FINGERPRINT>`（`--expect-fingerprint` 必須。記録は `prune-started` → `prune`）
+- **保管した記録の確認と復元**：`npm run video:audit-archive -- --type=ai-drama --project=<name> --list`（一覧と検証。途中で止まった `.partial` は `PARTIAL` として別に出る＝保管記録ではない）／`-- --verify=<保管フォルダ>`（manifest と SHA-256 を照合。cleanup の記録がこの保管を指していれば、そこに残した manifest の SHA-256 とも照合）／`-- --verify=<保管フォルダ> --restore-to=<新しい絶対パス>`（存在しない新しいフォルダへコピーして照合。タイプフォルダ・保管先・remotion の中は不可。Git の作業ツリーの中なら、復元先とそこに写す全ファイルが ignore されていること（GitHub への誤登録を防ぐ）。保管フォルダの中に symlink・junction があれば何も読まずに止まる。`--dry-run` と一緒には使えない。戻すときは中身を確かめてから手で写す）
+- **manifest の改ざんで分かること・分からないこと**：保管したファイルの変更・欠け・追加、`manifest.json` と `manifest.sha256` の不一致、manifest の合計サイズ・記録の fingerprint の食い違い、（cleanup の場合）削除時に `.cleanup-log.jsonl` へ書いた manifest の SHA-256 との違いは見つかる。**保管先と cleanup の記録の両方を書き換えられる人が、すべてを矛盾なく作り直した場合は見つけられない**。これを防ぐには別の場所への写し（外部バックアップ・書き換えできない保存先。今回は未実装）が要る
+- **途中で止まったときの復旧**（自動では何も消さない・直さない）：
+  - 保管の途中で止まった → `archives/<時刻>.partial` が残る（案件はそのまま）。中身を確かめてから人が別の場所へ移す。次の cleanup は新しい時刻で保管し直す
+  - `.lock` が残った → ほかに cleanup・prune・保管が動いていないことを確かめてから人が消す
+  - rename の後に止まり、元の名前に戻せなかった → 案件は `<タイプ>/.deleting-<name>-<時刻>/` にそのまま残り、`.cleanup-log.jsonl` に `cleanup-aborted`（`leftAt`）が残る。その案件の cleanup・prune は拒否される。①`video:audit-archive --verify=<保管フォルダ>` で保管を確認 ②元の名前の場所をふさいでいるものを確かめて退ける ③`.deleting-<name>-<時刻>` を `<name>` へ手で名前を戻す ④`--dry-run` からやり直す（承認は使用済みなので取り直す）
+  - `npm run video:doctor` は、ai-drama に残った `.deleting-*` を「手で削除」ではなく、この復旧手順に従うよう案内する（他のタイプの案内は従来どおり）
+  - ログが `cleanup-started` だけで `cleanup` が無い → 削除の途中で止まった。`.deleting-<name>-*` が残っていれば保管を確認してからユーザーに相談する（記録は保管済み）
+- 電源断に備え、保管したファイル・manifest・承認・使用済みの印・ログの行は書き込みのたびに全バイトを書いてディスクへ確定する（fsync。新しく作ったフォルダも親フォルダごと確定。Windows ではフォルダ自体の確定はできないため、ファイルの確定まで）
+- 直接 API（`executeCleanup`・`executePrune`）から呼んでも条件はゆるめられない：公開の要否と検査の種類は内部で決まり、渡された options は凍結した写しで扱い、最初と最後の確認で案件・場所・保管先・承認が同じであることを確かめる
 
 ## 品質
 

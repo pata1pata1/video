@@ -30,6 +30,9 @@
 **/*.log
 # Per-PC cleanup history written by `video:cleanup` (kept locally, never uploaded)
 **/.cleanup-log.jsonl
+# Audit records of ai-drama (cost ledger, approvals, generation runs; `video:cleanup` / `video:audit-archive`,
+# 2026-12-16). Kept locally without expiry, never uploaded to GitHub.
+**/.audit/
 
 # OS / editor
 .DS_Store
