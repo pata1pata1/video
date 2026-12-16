@@ -1,0 +1,25 @@
+{
+  "$comment": "シリーズ共通の設定（例）。drama.json の \"series\": { \"id\": \"example-series\", \"episode\": 1 } で読み込み、characters・speakers・voiceTracks・generationStyle を各話に足す（各話の drama.json に同じ名前があれば各話が優先）。references は人物ごとの参照画像（このフォルダの中のパス）。series-sync で各話の assets/references/series/<id>/ にコピーし、出典台帳に記録する。sha256 を書いておくと、変わっていたら止まる。シリーズ共通素材は cleanup・prune の対象外（_shared/ の中）。",
+  "title": "サンプル：深夜の着信",
+  "characters": {
+    "a": {
+      "name": "人物A",
+      "look": { "hair": "#1a1a1f", "glasses": true, "outfit": { "color": "#1f2d4d", "strings": true } },
+      "fixedPrompt": "(固定する特徴を英語で：顔・髪型・眼鏡・服装。全話で同じ文を使う)"
+    },
+    "b": {
+      "name": "人物B",
+      "look": { "hair": "#6b4a2b", "outfit": { "color": "#5a2d2d" } },
+      "fixedPrompt": "(固定する特徴を英語で)"
+    }
+  },
+  "voiceTracks": { "main": { "effect": "none" }, "phone": { "effect": "phone" } },
+  "speakers": {
+    "a": { "name": "人物A", "character": "a", "voice": { "styleId": 11, "speedScale": 1.05 }, "track": "main", "subtitleColor": "#ffffff", "credit": "VOICEVOX:玄野武宏" },
+    "b": { "name": "人物B（電話）", "character": "b", "voice": { "styleId": 84, "speedScale": 1 }, "track": "phone", "subtitleColor": "#9fe3ff", "credit": "VOICEVOX:青山龍星" }
+  },
+  "generationStyle": "vertical 9:16 smartphone drama, realistic, cinematic night lighting, subject centered in the upper half, no text",
+  "references": {},
+  "sha256": {},
+  "sources": {}
+}

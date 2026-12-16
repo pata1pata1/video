@@ -1,6 +1,6 @@
 # video（動画制作プロジェクトの置き場所）
 
-`Projects/video` の下には動画タイプごとのフォルダ（character-news・movie-trivia・short-movie・claude-course・talk-subtitle・ai-drama〈2026-12-15 追加、横長の会話劇。`ai-drama/CLAUDE.md`〉）がある。GitHub：`pata1pata1/video`。
+`Projects/video` の下には動画タイプごとのフォルダ（character-news・movie-trivia・short-movie・claude-course・talk-subtitle・ai-drama〈2026-12-15 追加、横長の会話劇。`ai-drama/CLAUDE.md`〉・ai-drama-short〈2026-12-16 追加、縦型 9:16 の会話劇・連続ドラマ。`ai-drama-short/CLAUDE.md`〉）がある。GitHub：`pata1pata1/video`。
 
 ## 恒久方針：共通remotionを必ず使う（2026-10-30）
 
@@ -19,7 +19,7 @@
   - 消す前に：受け取り済みかアップロード済みかを確かめる（どちらでもなく、完成MP4が唯一のコピーとして残っているなら消さずに報告）。学習するタイプは学習データに記録する（talk-subtitle は `style observe`）。公開したものは `video:mark-published` で記録する
   - 方法：公開済みは `video:cleanup --dry-run` → `--confirm-delete=<id> --expect-fingerprint=<fingerprint>`（確認の質問はしない）。未公開（素材として受け取っただけ）や `video:cleanup` を使えないものは手で削除し、`method: manual` で記録する
   - 消さないもの：回帰fixture・共通コード・テンプレート・学習データ・共通素材・ほかの案件。想定外のファイルがあれば消さずに報告する
-  - **例外：ai-drama（2026-12-16 ユーザー指示）**：この「確認せずに削除」は ai-drama に当てはめない。ai-drama の `video:cleanup` は**ユーザーの明示的な承認が必須**（dry-run の FINGERPRINT に紐付けて `--record-approval` で記録してから）。削除の前に監査記録（費用台帳・承認・生成ジョブの履歴・実行済みマーカー・出典台帳・project.json）が `<VIDEO_PROJECTS_ROOT>/.audit/ai-drama/<name>/` に SHA-256 照合つきで保管され、支払い未確定のジョブ・実行中のロックがあれば削除を拒否する。`.audit/` は無期限で保持し、自動では消さず、GitHub に上げない。未公開の ai-drama を手で消すことはせず、必要なら先に `video:audit-archive` で保管してユーザーの承認を得る。中間ファイルの `video:prune` は ai-drama だけ completed なら未公開でも可。ただし ai-drama の prune も**ユーザーの明示的な承認が必須**（cleanup とは別の prune 用の承認を `--record-approval` で記録し、`--expect-fingerprint` 必須。content-ops の自動 prune の対象外）。保管先を変えるときも、プロジェクト・タイプフォルダの外で、Git では ignore された場所に限る。詳細は `ai-drama/CLAUDE.md` の「cleanup・prune と監査記録」
+  - **例外：ai-drama・ai-drama-short（2026-12-16 ユーザー指示。ai-drama-short も同じ規則。保管先は `.audit/ai-drama-short/<name>/`、prune の対象に `intermediate/upscaled`・`safe-preview` を含む。詳細は `ai-drama-short/CLAUDE.md`）**：この「確認せずに削除」は ai-drama に当てはめない。ai-drama の `video:cleanup` は**ユーザーの明示的な承認が必須**（dry-run の FINGERPRINT に紐付けて `--record-approval` で記録してから）。削除の前に監査記録（費用台帳・承認・生成ジョブの履歴・実行済みマーカー・出典台帳・project.json）が `<VIDEO_PROJECTS_ROOT>/.audit/ai-drama/<name>/` に SHA-256 照合つきで保管され、支払い未確定のジョブ・実行中のロックがあれば削除を拒否する。`.audit/` は無期限で保持し、自動では消さず、GitHub に上げない。未公開の ai-drama を手で消すことはせず、必要なら先に `video:audit-archive` で保管してユーザーの承認を得る。中間ファイルの `video:prune` は ai-drama だけ completed なら未公開でも可。ただし ai-drama の prune も**ユーザーの明示的な承認が必須**（cleanup とは別の prune 用の承認を `--record-approval` で記録し、`--expect-fingerprint` 必須。content-ops の自動 prune の対象外）。保管先を変えるときも、プロジェクト・タイプフォルダの外で、Git では ignore された場所に限る。詳細は `ai-drama/CLAUDE.md` の「cleanup・prune と監査記録」
 - 残すもの：共通エンジン・各タイプの共通コード・テンプレート・pattern・STYLE.md・CLAUDE.md・共通素材・共通設定・共通辞書・学習ロジックと学習データ・次回以降も使う設計とルール
 - 対象一覧の詳細：`../remotion/docs/video-migration-plan.md`の「cleanupの対象」
 - 回帰fixture（恒久、2026-11-06）：`character-news/youtube-test-05`・`movie-trivia/mt-engine-test`・`short-movie/sm-engine-test`・`talk-subtitle/projects/talking-test-01`・claude-courseの軽量基準（free-trial・sales-intro）。共通エンジンの回帰確認に使うのでcleanupしない（`video:cleanup`は拒否）。mt・smは公開しない。作り直せる大きなMP4・連番・intermediate・キャッシュは理由なく残さない（`../remotion/docs/video-migration-plan.md`の「回帰fixture」）

@@ -1,0 +1,25 @@
+{
+  "$comment": "縦型 1080x1920 で、各 SNS の UI（ボタン・説明文・アカウント名など）と重なりやすい端の幅（px）。字幕・テロップ・話数はこの内側にだけ置く。drama.json の platforms で媒体を選ぶと、選んだ媒体の各辺の最大値を使う（既定は3媒体すべて）。案件ごとに drama.json の safeArea（top/bottom/left/right）で上書きできる。値は媒体の UI 変更で変わるので、公開前に各媒体の最新の公式資料と実機で確かめ、ここを直す。",
+  "checkedAt": "2026-12-16",
+  "canvas": { "width": 1080, "height": 1920 },
+  "platforms": {
+    "youtube-shorts": {
+      "top": 180, "bottom": 480, "left": 60, "right": 190,
+      "status": "provisional",
+      "basis": "独自の暫定値。YouTube は文字のピクセル値を公開しておらず、広告向けの重ね合わせ画像（安全領域の PNG／PDF）だけを配布している。右側の操作ボタン列・下部の説明文とチャンネル名を避ける幅として設定",
+      "sources": ["https://support.google.com/google-ads/answer/9128498", "https://services.google.com/fh/files/misc/universalsafezones-youtube.pdf"]
+    },
+    "tiktok": {
+      "top": 160, "bottom": 500, "left": 60, "right": 180,
+      "status": "provisional",
+      "basis": "独自の暫定値。TikTok は固定のピクセル値を公開しておらず、説明文の長さで変わる安全領域をダウンロード用の画像で示しているだけ。右側の操作ボタン列・下部の説明文を避ける幅として設定",
+      "sources": ["https://ads.tiktok.com/help/article/creative-best-practices"]
+    },
+    "instagram-reels": {
+      "top": 269, "bottom": 672, "left": 65, "right": 65,
+      "status": "official-ads-guideline",
+      "basis": "Meta 広告ガイド（Instagram リール広告）：上 14%・下 35%・左右 6% を文字やロゴの無い範囲にする、を 1080x1920 に換算（上 268.8→269、下 672、左右 64.8→65）。広告向けの指針で、通常の投稿の UI と完全に同じとは限らない",
+      "sources": ["https://www.facebook.com/business/ads-guide/update/image/instagram-reels", "https://www.facebook.com/business/help/980593475366490/"]
+    }
+  }
+}

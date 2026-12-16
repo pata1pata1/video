@@ -46,7 +46,7 @@ node scripts/ad.mjs generate billing-checked --project=<name> --plan-digest=<12�
 
 ## 安全ルール
 
-- **有料生成**：`generate approve` はユーザーが明示的に承認したときだけ（推測・先回りで記録しない）。承認は1つの plan（digest）に1回。plan を変えたら見積もりからやり直す。上限（cap）を超える plan は動かない
+- **有料生成**：`generate approve` はユーザーが明示的に承認したときだけ（推測・先回りで記録しない）。承認は1つの plan（digest）に1回。plan を変えたら見積もりからやり直す。上限（cap）を超える plan は動かない。`--cap-usd` は金額の明示が必須（値の省略・空・数値でないものは拒否。省略で $1 になる扱いは 2026-12-16 に廃止）
 - **自動再試行・無断の再実行は禁止**。失敗したら止めて報告する（`generation-ledger.jsonl` に記録が残る）
 - **価格**：`_shared/models.json` の `priceStatus: "official"`（各社の公式ページで確認した値）で、確認から30日以内のものだけが見積もりに通る。推測の価格を書かない。`enabled: true` はユーザーが API キーとサービスの利用を決めた後だけ
 - API キーは環境変数か `remotion/.env` だけ（表示・記録・commit しない。新規発行・変更はユーザーが行う）

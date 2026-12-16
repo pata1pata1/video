@@ -1,0 +1,55 @@
+{
+  "$comment": "ai-drama-short（縦型 9:16）の生成モデルの登録簿（ai-drama の models.json とは別）。有料モデルは capabilities.aspectRatios に 9:16 があり、enabled: true で、料金が公式に確認済み（priceStatus official）でないと見積もりが通らない。capabilities.aspectRatioSource: input-image＝縦横比は最初の画像から（9:16 の画像が必須）、parameter＝fixed.aspect_ratio で指定。verified9x16: 縦型で実際に試した日（未試験は null）。自動再試行・自動のモデル切り替えはしない。価格は実行の直前に公式の料金ページ／料金 API で確かめ直す。",
+  "checkedAt": "2026-12-16",
+  "models": {
+    "mock-i2v-720": {
+      "provider": "mock", "model": "local-ffmpeg", "kind": "i2v", "unit": "second", "size": "720x1280",
+      "inputs": ["prompt", "image"], "fieldMap": {},
+      "capabilities": { "aspectRatios": ["9:16"], "aspectRatioSource": "input-image", "maxResolution": "720x1280", "audio": false },
+      "note": "無料・通信なし。試験用：720x1280 の縦型映像を作る（1080x1920 への拡大の確認用）"
+    },
+    "mock-i2v": {
+      "provider": "mock", "model": "local-ffmpeg", "kind": "i2v", "unit": "second", "size": "1080x1920",
+      "inputs": ["prompt", "image"], "fieldMap": {},
+      "capabilities": { "aspectRatios": ["9:16"], "aspectRatioSource": "input-image", "maxResolution": "1080x1920", "audio": false },
+      "note": "無料・通信なし。試験と絵コンテ用（参照画像があればそれをゆっくり寄る縦型映像に）"
+    },
+    "mock-image": {
+      "provider": "mock", "model": "local-ffmpeg", "kind": "image", "unit": "image", "size": "1080x1920",
+      "inputs": ["prompt"], "fieldMap": {},
+      "capabilities": { "aspectRatios": ["9:16"], "aspectRatioSource": "parameter" },
+      "fixed": { "aspect_ratio": "9:16" },
+      "note": "無料・通信なし"
+    },
+    "fal-kling-v3-std-i2v": {
+      "provider": "fal", "model": "fal-ai/kling-video/v3/standard/image-to-video", "kind": "i2v", "unit": "second",
+      "usdPerUnit": 0.14, "priceStatus": "official",
+      "priceSource": "https://api.fal.ai/v1/models/pricing?endpoint_id=fal-ai/kling-video/v3/standard/image-to-video",
+      "priceCheckedAt": "2026-12-16", "enabled": false,
+      "inputs": ["prompt", "image"], "fieldMap": { "prompt": "prompt", "image": "start_image_url", "seconds": "duration" },
+      "secondsAsString": true, "secondsOptions": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+      "fixed": { "generate_audio": false },
+      "capabilities": { "aspectRatios": ["9:16"], "aspectRatioSource": "input-image", "maxResolution": "unknown", "audio": false, "verified9x16": null },
+      "note": "縦横比の指定項目は無く、最初の画像の比率で決まる（公式ページ）。横長の試験（2026-12-16）では 1920x1080 の画像から 1280x720・24fps が返った→縦型は 720x1280 の見込み（未試験）。縦型の接続試験の費用の承認をいただくまで enabled: false。単価はアカウントの料金 API の値（音声の区別なし）を安全側で採用"
+    },
+    "fal-kling-v3-pro-i2v": {
+      "provider": "fal", "model": "fal-ai/kling-video/v3/pro/image-to-video", "kind": "i2v", "unit": "second",
+      "usdPerUnit": 0.14, "priceStatus": "official",
+      "priceSource": "https://api.fal.ai/v1/models/pricing?endpoint_id=fal-ai/kling-video/v3/pro/image-to-video",
+      "priceCheckedAt": "2026-12-16", "enabled": false,
+      "inputs": ["prompt", "image"], "fieldMap": { "prompt": "prompt", "image": "start_image_url", "seconds": "duration" },
+      "secondsAsString": true, "secondsOptions": [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+      "fixed": { "generate_audio": false },
+      "capabilities": { "aspectRatios": ["9:16"], "aspectRatioSource": "input-image", "maxResolution": "unknown", "audio": false, "verified9x16": null },
+      "note": "縦横比は最初の画像から（公式ページ）。縦型は未試験のため enabled: false"
+    },
+    "replicate-wan-2.2-s2v": {
+      "provider": "replicate", "model": "wan-video/wan-2.2-s2v", "kind": "s2v", "unit": "second",
+      "usdPerUnit": null, "priceStatus": "unverified", "priceSource": "https://replicate.com/wan-video/wan-2.2-s2v", "priceCheckedAt": "2026-12-15", "enabled": false,
+      "inputs": ["prompt", "image", "audio"], "fieldMap": { "prompt": "prompt", "image": "image", "audio": "audio" },
+      "capabilities": { "aspectRatios": [], "aspectRatioSource": "input-image", "audio": true, "lipSync": true },
+      "note": "将来の口の動き（リップシンク）用の候補。縦型の対応と料金が公式で確認できるまで aspectRatios は空（見積もりが止まる）"
+    }
+  },
+  "notUsable": {}
+}

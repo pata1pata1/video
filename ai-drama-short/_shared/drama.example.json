@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "title": "深夜の着信",
+  "storyboardLabel": "絵コンテ版",
+  "video": { "width": 1080, "height": 1920, "fps": 30 },
+  "series": { "id": "example-series", "episode": 1 },
+  "platforms": ["youtube-shorts", "tiktok", "instagram-reels"],
+  "shots": [
+    {
+      "id": "S01", "scene": "night", "visual": "phone-ring", "role": "hook",
+      "phone": { "label": "着信", "text": "自分" },
+      "card": "自分から電話がかかってきた",
+      "duration": 2
+    },
+    {
+      "id": "S02", "scene": "night", "visual": "character-close", "framing": "close-up", "role": "build",
+      "character": "a", "expression": "doubt",
+      "line": { "speaker": "a", "text": "……もしもし？" }
+    },
+    {
+      "id": "S03", "scene": "night", "visual": "voice", "role": "turn",
+      "props": { "label": "通話中" },
+      "line": { "speaker": "b", "text": "明日の朝、駅には行くな" }
+    },
+    {
+      "id": "S04", "scene": "night", "visual": "character-close", "framing": "medium", "role": "cliffhanger",
+      "character": "a", "expression": "shock", "lookAtPhone": true,
+      "line": { "speaker": "a", "text": "誰なんだ、お前" }
+    },
+    {
+      "id": "S05", "scene": "title", "visual": "title", "role": "outro",
+      "props": { "subtitle": "つづく" },
+      "transition": "fade-from-black", "duration": 2.5
+    }
+  ],
+  "sound": {
+    "ambience": [{ "preset": "rain", "scenes": ["night"], "gainDb": -14 }],
+    "sfx": [{ "preset": "sting", "shot": "S05", "gainDb": -8 }],
+    "bgm": { "preset": "pad", "belowVoiceDb": 20 }
+  }
+}
