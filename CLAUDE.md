@@ -24,6 +24,19 @@
 - 対象一覧の詳細：`../remotion/docs/video-migration-plan.md`の「cleanupの対象」
 - 回帰fixture（恒久、2026-11-06）：`character-news/youtube-test-05`・`movie-trivia/mt-engine-test`・`short-movie/sm-engine-test`・`talk-subtitle/projects/talking-test-01`・claude-courseの軽量基準（free-trial・sales-intro）。共通エンジンの回帰確認に使うのでcleanupしない（`video:cleanup`は拒否）。mt・smは公開しない。作り直せる大きなMP4・連番・intermediate・キャッシュは理由なく残さない（`../remotion/docs/video-migration-plan.md`の「回帰fixture」）
 
+## 両司令塔の共通ルール（content-ops・video-director、2026-12-18 ユーザー承認）
+
+video と remotion は、**content-ops**（6セットの継続運営、`../content-ops`）と **video-director**（ユーザーの個別依頼の制作・納品、`../video-director`）の2つの独立した司令塔が共有する制作基盤。どちらのセッションも次を守る。担当の分け方は各司令塔の CLAUDE.md（ユーザーが担当を明示したらそれが優先。担当外の作業も明示の指示があれば可）。
+
+- **一括ステージングをしない**：`git add -A`・`git add .`・`git commit -a` は使わない。自分が変更したファイルだけをパスを指定して add・commit する（commit の前に `git status` と `git diff --cached --stat` で確かめる）
+- **他のセッションの未コミットの変更を守る**：自分が変えていないファイルの変更・削除を、戻さない（`git checkout -- <file>`・`git restore`・`git stash`・`git reset --hard`・`git clean`）・消さない・自分の commit に含めない。迷ったら触らずにユーザーに報告する
+- **push の前にリモートを確かめる**：`git fetch` して、リモートに自分の知らない commit があれば取り込んでから push する。force push はしない
+- **制作中のファイルを上書きしない**：相手の案件（content-ops の campaign の制作フォルダ、video-director の `vd-` で始まる案件）を無断で変更・削除・prune・cleanup しない
+- **movie-trivia の共有 src の切り替え**（`node scripts/mt.mjs new|switch` は `movie-trivia/src/current*.ts` を書き換える）：切り替える前に `src/current.ts` が今どの案件を指しているか、その案件が制作中（未コミット・書き出し中）でないかを確かめる。別の司令塔の案件が制作中なら切り替えない。切り替えたら自分の作業記録（content-ops は work-log、video-director は `vd log`）に残し、書き出しが終わるまで他方は切り替えない
+- **共通コード**（remotion の core、各タイプの共有 src・テンプレート・pattern・STYLE.md・CLAUDE.md）を変えるときは、両方の司令塔の手順と既存の案件への影響を確かめ、既存の動作を変えない形を基本にする。一方が追加した共通機能を、もう一方の自動運用に組み込むのは動作確認とユーザーの承認のあと
+- **秘密情報を記録しない**：API キー・token・支払い情報を、CLAUDE.md・文書・作業記録・案件ファイル・commit に書かない
+- **支払いが確定していない生成ジョブがあるあいだは、関係する有料の生成を止める**：どちらの司令塔からも、同じ provider・同じ種類（例：Kling・口合わせ）の有料の生成を実行しない。そのジョブの記録（生成台帳・監査記録）は消さずに残し、課金状態が確かめられるまで再送・再試行しない（2026-12-18 時点：`ai-drama-short/vd-lipsync-ja-test` のジョブ 01a28347 が未確定）
+
 ## Git
 
 - commit・pushはユーザーの明示的な許可があるときだけ
