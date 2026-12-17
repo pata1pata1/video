@@ -16,7 +16,7 @@ import { loadSettings, mosaicFilter } from "./config.ts";
 import { burnOverlayGraph, concatMedia, encodeAacLoudnorm, extractAudio, limitPeaksTowardLoudness, loudnormApplyFilter, measureLoudness, mixVoiceWithBgm, muxVideoAudio } from "./engine.ts";
 import type { ProjectPaths } from "./paths.ts";
 import { readJson, readJsonIfExists } from "./project.ts";
-import { bundleCompositions, measureTextEm, renderStillPng } from "./render.ts";
+import { bundleCompositions, measureTextEm, releaseCompositions, renderStillPng } from "./render.ts";
 import { effectiveCues, layoutCues, loadPreset, presetForSpeaker, loadSubtitleEdits, type SubtitleDraft, type SubtitlePreset } from "./subtitles.ts";
 import { bandFilter, resolvePreset } from "../remotion/presetMath.ts";
 
@@ -215,8 +215,9 @@ export async function burnRange(
   const stage = path.join(paths.intermediate, "render-overlay");
   fs.rmSync(stage, { recursive: true, force: true });
   fs.mkdirSync(stage, { recursive: true });
+  let serveUrl: string | null = null;
   try {
-    const serveUrl = await bundleCompositions(stage);
+    serveUrl = await bundleCompositions(stage);
     const pngs: string[] = [];
     for (const c of inRange) {
       const png = path.join(stage, `${c.id}.png`);
@@ -330,6 +331,7 @@ export async function burnRange(
     });
     return inRange;
   } finally {
+    if (serveUrl) releaseCompositions(serveUrl);
     fs.rmSync(stage, { recursive: true, force: true });
   }
 }

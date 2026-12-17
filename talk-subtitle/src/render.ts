@@ -7,7 +7,7 @@
 // webpack + esbuild bundler is used, both of which run under this PC's Smart App Control.
 
 import path from "node:path";
-import { bundleApp, headlessBrowserExecutable, measureTextWidthsEm, renderStillImage } from "./engine.ts";
+import { bundleApp, headlessBrowserExecutable, measureTextWidthsEm, releaseBundle, renderStillImage } from "./engine.ts";
 import { TOOL_ROOT } from "./paths.ts";
 
 /** talk-subtitle's Remotion app (SubtitleStill / SubtitleOverlay). */
@@ -16,6 +16,14 @@ export const COMPOSITIONS_APP = { appRoot: TOOL_ROOT, entryPoint: path.join("rem
 /** Bundles talk-subtitle/remotion with `publicDir` as the public folder. Returns the serve URL (a folder). */
 export function bundleCompositions(publicDir: string, onProgress?: (p: number) => void): Promise<string> {
   return bundleApp({ app: COMPOSITIONS_APP, publicDir, onProgress });
+}
+
+/**
+ * Removes a bundle of bundleCompositions once its stills are drawn (burnRange bundles
+ * once per part; the rest of the render's temp files go when the process ends).
+ */
+export function releaseCompositions(serveUrl: string): void {
+  releaseBundle(serveUrl);
 }
 
 export function renderStillPng(serveUrl: string, compositionId: string, inputProps: Record<string, unknown>, output: string): Promise<void> {

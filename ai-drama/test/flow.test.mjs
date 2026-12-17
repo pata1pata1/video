@@ -1,7 +1,7 @@
 // ai-drama の制作の流れを、一時フォルダの projects root で通しで確かめる（無課金：VOICEVOX はローカル、生成は mock だけ）。
 // new → check → voices → generate estimate（本物のモデルは BLOCKED／--mock は通る）→ approve → run → clip を採用 → voices → render（静止画）
 // VOICEVOX ENGINE が起動していなければ飛ばす。
-import { test } from "node:test";
+import { after, test } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
@@ -16,8 +16,15 @@ const AD = path.join(TYPE, "scripts", "ad.mjs");
 
 const voicevoxUp = await fetch("http://127.0.0.1:50021/version").then((r) => r.ok).catch(() => false);
 
+// Every root made here is removed when the tests end, passed or failed (they were left in the temp folder).
+const roots = [];
+after(() => {
+  for (const r of roots) fs.rmSync(r, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
+});
+
 function makeRoot() {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "ad-flow-"));
+  roots.push(root);
   fs.mkdirSync(path.join(root, "ai-drama"));
   fs.cpSync(path.join(TYPE, "app"), path.join(root, "ai-drama", "app"), { recursive: true });
   fs.cpSync(path.join(TYPE, "_shared"), path.join(root, "ai-drama", "_shared"), { recursive: true });

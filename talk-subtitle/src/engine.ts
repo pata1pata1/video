@@ -50,5 +50,6 @@ export {
   bundleApp,
   headlessBrowserExecutable,
   measureTextWidthsEm,
+  releaseBundle,
   renderStillImage,
 } from "../../../remotion/src/core/render/nodeApi.mts";
