@@ -20,7 +20,7 @@
 ```
 node scripts/ad.mjs new --project=<name> [--from=<drama.json>]
 node scripts/ad.mjs check --project=<name>
-node scripts/ad.mjs voices --project=<name>                 # VOICEVOX（複数話者）→ 効果音・BGM → -16 LUFS／TP -1.5
+node scripts/ad.mjs voices --project=<name>                 # VOICEVOX／Style-Bert-VITS2（複数話者・感情）→ 効果音・BGM → -16 LUFS／TP -1.5
 node scripts/ad.mjs render --project=<name> --stills=all --sheet   # 各カットの代表コマを人が確認
 node scripts/ad.mjs render --project=<name> --full          # 絵コンテ版 → output/<name>.mp4（既存は日時つきで残す）
 ```
@@ -28,6 +28,8 @@ node scripts/ad.mjs render --project=<name> --full          # 絵コンテ版 �
 本番の AI 映像（**有料。ユーザーの承認なしに run しない**）：
 
 ```
+（ユーザーが案件全体の上限を承認。2026-12-17 から横長も必須）
+node scripts/ad.mjs generate budget --project=<name> --cap-usd=<案件の上限> --note="<ユーザーの言葉>"
 node scripts/ad.mjs generate estimate --project=<name> --shots=S03,S09   # 通信なし。モデル・秒数・費用・止まる理由
   → ユーザーに「モデル・秒数・費用・生成内容（プロンプト・参照画像）」を提示 → 明示の承認
 node scripts/ad.mjs generate approve --project=<name> --plan=<plan> --cap-usd=<上限> --note="<ユーザーの言葉>"
@@ -44,10 +46,36 @@ node scripts/ad.mjs generate billing-checked --project=<name> --plan-digest=<12�
 - `_shared/models.json` の `fixed`（例：Kling の `generate_audio: false`）は変えられない。追加のパラメーターは `allowedParams` に書いたものだけ
 - テスト：`node --test test/*.test.mjs`（通信なし・無課金。VOICEVOX が無ければ通しの試験は飛ばす）
 
+## 声と口合わせ（2026-12-17 ユーザー承認。ai-drama-short と共通：`remotion/src/core/speech`・`core/drama`）
+
+- **声のエンジン**：話者ごとに `voice` で選ぶ。`engine` を書かなければ VOICEVOX（`styleId` 必須。既存の台本はそのまま同じ音声になる）。Style-Bert-VITS2 は `{ "engine": "sbv2", "model": "<model_assets のフォルダ名>", "style": "Neutral", "length": 1, "gainDb": 0 }`（ローカルの CPU。`SBV2_HOME`、既定 `~/sbv2/Style-Bert-VITS2`。モデルは Git に入れない）
+- **感情**：話者の `voice.emotions`（SBV2 は `"joy": { "style": "Happy" }`、VOICEVOX は `styleId`・`speedScale` など）を、セリフの `"emotion": "joy"` で使う。登録の無い感情・モデルに無いスタイルは合成の前に止まる
+- **形式と音量**：全セリフを1つの WAV 形式（VOICEVOX の 24kHz・モノラル・16bit）にそろえる。SBV2 のセリフは VOICEVOX と同じくらいの音量（各セリフのピーク -12 dBFS、そこから `gainDb`）に合わせる（SBV2 はそのままだと約10dB大きい）。カットの長さは実際の音声から。SBV2 の口の動き（絵コンテ）は波形から作る（VOICEVOX は不要）
+- **セリフのない案件**：話者もセリフも無く、`duration` だけのカットで作れる（声のエンジン不要。効果音・BGM も無ければ無音のサウンドトラック）。ダミーのセリフを足さない
+- **SBV2 モデルの利用条件**（2026-12-17、公式で確認）：`jvnv-F1-jp`・`jvnv-F2-jp`・`jvnv-M1-jp`・`jvnv-M2-jp` は **CC BY-SA 4.0**（JVNV コーパスを継承。Hugging Face の litagin/style_bert_vits2_jvnv、Style-Bert-VITS2 の docs/TERMS_OF_USE.md）。ライセンス上は商用可。指定のクレジット文は無いが表示は必要（例：「音声: Style-Bert-VITS2 JVNVモデル jvnv-F1-jp / JVNVコーパス（東京大学 猿渡・高道研究室, CC BY-SA 4.0）」を話者の `credit` と概要欄に）。**合成した音声に継承（SA）が及ぶかは公式に記載が無く未確定**（安全側に扱う）。スタイルは4モデルとも Neutral・Angry・Disgust・Fear・Happy・Sad・Surprise（このPCの config.json で確認）。ほかのモデル（あみたろ・小春音アミ・購入モデルなど）は使う前にそれぞれの規約を確認する
+- **口合わせ（リップシンク）**：映像生成とは別の工程。セリフのあるカットに `"lipSync": { "model": "<口合わせモデル>", "video": "clips/<shot>-takeN.mp4" }`（`video` を省くとそのカットの `clip`）
+
+```
+node scripts/ad.mjs voices --project=<name>     # セリフ音声 audio/lines/<shot>.wav（カット全体の長さ）を確定
+node scripts/ad.mjs generate estimate --project=<name> --shots=S03 --lipsync   # 通信なし。元テイク＋セリフ音声 → 新しいテイク
+  → ユーザーに「モデル・秒数・費用・元テイク・セリフ」を提示 → 明示の承認 → approve → run --paid（1回だけ）
+  → assets/clips/<shot>-lipsync-takeN.mp4 を人が見て、採用するものだけ drama.json の "clip" に書く → voices → render
+```
+
+  - 元のテイク・音声は上書きしない（別のテイクとして保存）。元テイクと音声の SHA-256 は承認の digest に入り、承認後に差し替えると送信しない
+  - 見積もりで止まるもの（何も書かない）：横長なら 16:9、縦型なら 9:16 以外の元テイク（切り抜かない）／カットより短い元テイク／モデルの入力条件（長さ・大きさ・ファイルサイズ。`models.json` の `inputLimits`）を外れるもの。承認・実行の直前にも同じ検査をする
+  - 課金は元テイクの実際の秒数を、各社の単位で切り上げて見積もる（`unitStep`。Kling LipSync は5秒単位：3秒でも5秒分）
+  - 採用したテイクは**等速だけ**で再生する（引き伸ばさない。カットより短いと止まる）。`voices` のとき、そのテイクが**今の**セリフ音声から作られたこと（台帳と plan の SHA-256）を確かめ、セリフ・声・感情・速さ・前後の間が変わっていれば止まる（元のテイクに戻すか作り直す）。記録の無い「-lipsync-」の名前のファイルも使わない
+  - 最終の音声は常にこのタイプが作る日本語のサウンドトラック（生成映像の音は使わない）。解像度は、横長は描画で 1920×1080 に、縦型は `voices` で 1080×1920 に拡大する
+  - 初期版は1カットに話者1人（2人が同じ画面で話すときは切り返しのカットに分ける）
+  - モデル（`_shared/models.json`、有料はどれも `enabled: false`）：`fal-kling-lipsync`（標準候補。$0.014/秒・5秒単位、映像2〜10秒・各辺720〜1920px・100MB以下、音声2〜60秒・5MB以下。日本語の品質は未検証）／`fal-sync-lipsync-2-pro`（高品質候補。$5/分を秒 $0.0834 で計上、`sync_mode: cut_off` 固定。公式に言語を問わないと記載）／`mock-lipsync`（無料の試験用。口は変わらず上端に赤い帯）。有料の試験の費用をユーザーが承認してから有効にする。Kling LipSync は音声2秒以上が必要（短いセリフは `post` でカットを延ばす）
+  - 映像生成と口合わせの費用は、案件全体の予算で合算される
+
 ## 安全ルール
 
 - **有料生成**：`generate approve` はユーザーが明示的に承認したときだけ（推測・先回りで記録しない）。承認は1つの plan（digest）に1回。plan を変えたら見積もりからやり直す。上限（cap）を超える plan は動かない。`--cap-usd` は金額の明示が必須（値の省略・空・数値でないものは拒否。省略で $1 になる扱いは 2026-12-16 に廃止）
-- **自動再試行・無断の再実行は禁止**。失敗したら止めて報告する（`generation-ledger.jsonl` に記録が残る）
+- **案件全体の予算**（2026-12-17 から横長も。ユーザー決定）：ai-drama-short と同じ仕組み（`../ai-drama-short/CLAUDE.md` の安全ルール）。有料の plan は、予算（`generate budget`、ユーザーの承認のあとだけ）が無ければ承認も実行もできない。映像生成と口合わせの費用を合算する。それ以前からある案件にも自動では設定しない（使うときにユーザーの承認で設定）。過去の承認・台帳は変えない。承認できる plan は `input/generation/plan-*.json` だけ
+- **自動再試行・無断の再実行・モデルの自動切り替えは禁止**。失敗したら止めて報告する（`generation-ledger.jsonl` に記録が残る）
 - **価格**：`_shared/models.json` の `priceStatus: "official"`（各社の公式ページで確認した値）で、確認から30日以内のものだけが見積もりに通る。推測の価格を書かない。`enabled: true` はユーザーが API キーとサービスの利用を決めた後だけ
 - API キーは環境変数か `remotion/.env` だけ（表示・記録・commit しない。新規発行・変更はユーザーが行う）
 - 人物：実在の人物に似せない（参照画像・プロンプト）。生成物は `asset-sources.json` に `provider: "ai-generated"`・`rightsStatus: "unknown"` で記録され、公開前に人が確認する

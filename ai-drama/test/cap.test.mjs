@@ -72,18 +72,30 @@ test("approve: --cap-usd must be written out; a bare flag, an empty value or a n
   assert.equal(ok.code, 0, ok.out);
   const [a] = approvals();
   assert.equal(JSON.parse(realReadFileSync(path.join(genDir, a), "utf8")).capUsd, 0.5);
-  // ai-drama keeps its file rules: a plan file with another name in input/generation/ is still accepted (no budget here)
+  // since the project budget (2026-12-17) a plan is approved only as input/generation/plan-*.json (the budget counts those)
   const other = path.join(genDir, "custom.json");
   fs.copyFileSync(file, other);
   fs.rmSync(path.join(genDir, a));
-  const okOther = await cli("generate", "approve", `--plan=${other}`, "--cap-usd=0", "--note=ユーザーが承認（テスト）");
-  assert.equal(okOther.code, 0, okOther.out);
+  const refused = await cli("generate", "approve", `--plan=${other}`, "--cap-usd=0", "--note=ユーザーが承認（テスト）");
+  assert.equal(refused.code, 1, refused.out);
+  assert.match(refused.out, /the plan must be input\/generation\/plan-\*\.json/);
+  assert.deepEqual(approvals(), [], "nothing recorded");
 });
 
-test("ai-drama keeps its own rules: no project budget is required (budget management is not extended to ai-drama)", async () => {
-  const r = await cli("generate", "budget", "--cap-usd=1", "--note=x");
-  assert.match(r.out, /generate estimate\|approve\|run\|status\|billing-checked$/m);
-  assert.ok(!fs.existsSync(path.join(root, "ai-drama", "p", "input", "generation", "budget.json")));
+test("ai-drama has a project budget since 2026-12-17 (user decision): never set automatically, set only with an explicit amount and note", async () => {
+  const budgetFile = path.join(root, "ai-drama", "p", "input", "generation", "budget.json");
+  const status = await cli("generate", "status");
+  assert.match(status.out, /project budget: not set/);
+  assert.ok(!fs.existsSync(budgetFile), "not created by status");
+  for (const arg of ["--cap-usd", "--cap-usd=", "--cap-usd=abc"]) {
+    const r = await cli("generate", "budget", arg, "--note=ユーザーが承認（テスト）");
+    assert.equal(r.code, 1, arg);
+    assert.ok(!fs.existsSync(budgetFile), arg);
+  }
+  assert.equal((await cli("generate", "budget", "--cap-usd=1")).code, 1, "a note is required");
+  const ok = await cli("generate", "budget", "--cap-usd=1", "--note=ユーザーが承認（テスト）");
+  assert.equal(ok.code, 0, ok.out);
+  assert.equal(JSON.parse(realReadFileSync(budgetFile, "utf8")).capUsd, 1);
 });
 
 test("isolation: no network call", () => {

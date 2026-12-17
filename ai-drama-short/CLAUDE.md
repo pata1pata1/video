@@ -24,7 +24,7 @@ node scripts/ads.mjs new --project=<name> [--from=<drama.json>]
 node scripts/ads.mjs check --project=<name>
 node scripts/ads.mjs series-sync --project=<name>            # シリーズの参照画像を案件へコピー（シリーズを使うとき）
 node scripts/ads.mjs import-image --project=<name> --file=<画像> --as=<名前.png> --source="<どこで作ったか>" [--generator=<ツール> --prompt=<文>]
-node scripts/ads.mjs voices --project=<name>                 # VOICEVOX（複数話者）→ 効果音・BGM → -14 LUFS／TP -1.5
+node scripts/ads.mjs voices --project=<name>                 # VOICEVOX／Style-Bert-VITS2（複数話者・感情）→ 効果音・BGM → -14 LUFS／TP -1.5
 node scripts/ads.mjs render --project=<name> --stills=all --sheet   # 各カットの代表コマを人が確認
 node scripts/ads.mjs safe-preview --project=<name> [--stills=S01,S02|all]   # 安全領域を重ねた確認画像（intermediate/safe-preview/）
 node scripts/ads.mjs render --project=<name> --full          # 絵コンテ版 → output/<name>.mp4
@@ -45,6 +45,7 @@ node scripts/ads.mjs generate billing-checked --project=<name> --plan-digest=<12
 ```
 
 - 試験は `--mock`（無料・ローカル ffmpeg）。`--model=mock-i2v-720` は 720×1280 の縦型映像を作る（拡大の確認用）
+- **声（VOICEVOX・Style-Bert-VITS2・感情）・セリフのない案件・口合わせ（`generate estimate --lipsync`）**：`../ai-drama/CLAUDE.md` の「声と口合わせ」が正本（2026-12-17、両タイプ共通）。縦型では元テイクは 9:16 だけ（横長のテイクは切り抜かず拒否）、有料の口合わせモデルは `capabilities.aspectRatios` に `"9:16"` と `aspectRatioSource: "input-video"` が必要、採用した口合わせのテイクも `voices` で 1080×1920 に拡大して等速で再生する
 - テスト：`node --test "test/*.test.mjs"`（通信なし・無課金。API キーの環境変数を消し、本物の `remotion/.env` の中身は使わない。VOICEVOX が無ければ通しの試験は飛ばす）
 
 ## 縦型の規則
@@ -79,13 +80,14 @@ node scripts/ads.mjs generate billing-checked --project=<name> --plan-digest=<12
 
 - 1080×1920／30fps／H.264 yuv420p（BT.709）／AAC 48kHz／**-14 LUFS ±2・TP ≤ -1 dBTP**（video-director の `vertical-short`。short-movie と同じ。音量はトゥルーピークの上限を優先するため、効果音が強いと -14 より少し小さくなる）
 - 同じ人物は全カット・全話で同じ `look`（絵コンテ）・同じ `fixedPrompt`・シリーズの参照画像（本番）
-- 台詞のあるカットの長さは実際の音声から決まる。口の動き・波形・字幕はモーラの時刻から（リップシンク API は未実装。将来 `capabilities.lipSync` のあるモデルで追加）
-- 生成映像は音を使わない（声は VOICEVOX のサウンドトラック）
+- 台詞のあるカットの長さは実際の音声から決まる。絵コンテの口の動き・波形・字幕はモーラの時刻から（SBV2 のセリフは波形から）。本番映像の口は口合わせ（`lipSync`、別工程・有料・承認制）で合わせる
+- 生成映像は音を使わない（声は VOICEVOX／Style-Bert-VITS2 のサウンドトラック）
 - 字幕は安全領域の内側・最大2〜3行（長い台詞は分ける）。全面の黒画面を2秒以上続けない
 
 ## 未実装（後から足せる設計）
 
 - OpenAI 画像生成 API の直接の組み込み（今は外部で作った画像を `import-image` で取り込む。足すときは `core/generation` のプロバイダーとして）
-- 会話劇での Style-Bert-VITS2（`core/speech/sbv2.mjs` はあるが `dialogue.mjs` に未接続。話者ごとの `voice.engine` として足す）
-- 複数の参照画像による動画生成（`core/generation` の入力は image・audio・endImage だけ。Kling の `elements` などは入力の種類を足してから）
-- リップシンク API・外部ストレージへの監査バックアップ
+- 複数の参照画像による動画生成（`core/generation` の入力は image・audio・endImage・video だけ。Kling の `elements` などは入力の種類を足してから）
+- 1つの画面で複数の人物を口合わせする機能（初期版は1カットに話者1人）・静止画＋音声から話す映像を作るモデルの有効化（仕組みは `s2v` として既存）
+- 外部ストレージへの監査バックアップ
+- （2026-12-17 実装済み：会話劇での Style-Bert-VITS2・感情・口合わせ。`../ai-drama/CLAUDE.md` の「声と口合わせ」）
