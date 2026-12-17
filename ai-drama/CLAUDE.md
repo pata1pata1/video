@@ -80,6 +80,7 @@ node scripts/ad.mjs generate estimate --project=<name> --shots=S03 --lipsync   #
   - `node scripts/ad.mjs generate diagnose --project=<name> --request=<ID>` … 送る予定の GET を表示するだけ（何も送らない）
   - 承認後に `--confirm-read-only-query` を付けて1回実行（fal は状態と結果の GET を各1回、Replicate は GET 1回）→ 台帳に `job-diagnosed` が残る。応答が途中で切れた・大きすぎるときは何も記録せず止まる。素材の再送信・再試行はしない
   - 診断しても**課金不明（billed: unknown）は解除されない**。管理画面で請求を確かめた後、`generate billing-checked` で人が記録する
+- **入力ファイルの送信方式**（2026-12-18 ユーザー承認。ai-drama-short と共通）：`_shared/models.json` のモデルごとの `inputTransport`。既定はデータ URI（小さな画像向け。既存の画像→動画はこのまま）、`"upload"` は fal の公式アップロード（Kling LipSync はこちら）。本人の写真・映像・声を扱うため、アップロードした素材と生成物は **24時間で fal から消える**設定で送り、fal のリクエスト履歴にも残さない（`X-Fal-Store-IO: 0`）。アップロード先の URL は台帳に残さない。なお fal の既定どおり、**期限内（24時間）は URL を知る人なら誰でも見られる**（非公開設定はモデルが読めるか公式に記載がないため使わない）。生成物は fal のファイル用ホスト（`fal.media`）からだけ受け取り、転送先も同じホストに限る。送信方式は plan と承認に含まれる（変えたら見積もりからやり直し）。アップロード料金は公式に記載が無いので、アップロード中の失敗は課金未確定として扱う
 - **価格**：`_shared/models.json` の `priceStatus: "official"`（各社の公式ページで確認した値）で、確認から30日以内のものだけが見積もりに通る。推測の価格を書かない。`enabled: true` はユーザーが API キーとサービスの利用を決めた後だけ
 - API キーは環境変数か `remotion/.env` だけ（表示・記録・commit しない。新規発行・変更はユーザーが行う）
 - 人物：実在の人物に似せない（参照画像・プロンプト）。生成物は `asset-sources.json` に `provider: "ai-generated"`・`rightsStatus: "unknown"` で記録され、公開前に人が確認する

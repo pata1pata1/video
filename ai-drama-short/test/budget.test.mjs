@@ -53,6 +53,9 @@ function setup() {
   const models = JSON.parse(realReadFileSync(modelsFile, "utf8"));
   models.models["fal-kling-v3-std-i2v"].enabled = true; // only in this temporary copy
   models.models["fal-kling-v3-std-i2v"].priceCheckedAt = new Date().toISOString().slice(0, 10);
+  // the amounts below are written for $0.14/s: the test fixes its own price (the catalog's real price may change,
+  // e.g. 0.14 -> 0.084 on 2026-12-18)
+  models.models["fal-kling-v3-std-i2v"].usdPerUnit = 0.14;
   fs.writeFileSync(modelsFile, JSON.stringify(models, null, 2));
   const files = aiDramaShortFiles("p", root);
   for (const d of [files.generationDir, files.references, path.join(files.project.root, "output")]) fs.mkdirSync(d, { recursive: true });

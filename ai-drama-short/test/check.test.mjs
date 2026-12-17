@@ -89,12 +89,20 @@ test("9:16: 1080x1920 / 720x1280 / 576x1024 are vertical; 1920x1080, 1080x1080 a
   for (const [w, h] of [[1920, 1080], [1080, 1080], [1080, 1350], [0, 0]]) assert.ok(!isNineSixteen(w, h), `${w}x${h}`);
 });
 
+// paid models the user enabled after a vertical test (2026-12-17: Kling 3.0 Standard i2v and Kling LipSync)
+const USER_ENABLED = ["fal-kling-v3-std-i2v", "fal-kling-lipsync"];
+
 test("models: every paid model declares its capabilities; disabled until a vertical test is approved; no fixed landscape ratio", () => {
   const m = readJson(path.join(SHARED, "models.json")).models;
   for (const [key, e] of Object.entries(m)) {
     assert.ok(e.capabilities && Array.isArray(e.capabilities.aspectRatios), key);
     if (e.fixed?.aspect_ratio !== undefined) assert.equal(e.fixed.aspect_ratio, "9:16", key);
-    if (e.provider !== "mock") assert.equal(e.enabled, false, `${key}: paid models stay disabled until the user approves a vertical test`);
+    // a paid model stays disabled until the user approves a vertical test; the ones the user enabled are listed here
+    if (e.provider !== "mock" && !USER_ENABLED.includes(key)) assert.equal(e.enabled, false, `${key}: paid models stay disabled until the user approves a vertical test`);
+  }
+  for (const key of USER_ENABLED) {
+    assert.equal(m[key].enabled, true, `${key}: the user enabled it (2026-12-17); a change must update USER_ENABLED too`);
+    assert.ok(m[key].capabilities.aspectRatios.includes("9:16"), `${key}: an enabled model must declare 9:16`);
   }
   assert.equal(m["mock-i2v-720"].size, "720x1280");
 });

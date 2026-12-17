@@ -52,7 +52,7 @@ node scripts/ads.mjs generate billing-checked --project=<name> --plan-digest=<12
 
 - **9:16 だけ**：`drama.json` の `video` は 1080×1920・30fps。`clip` と生成の最初の画像（`generate.image`）は 9:16（誤差1%）でなければ止まる（**横長・正方形を切り抜いて使わない**）。960 未満の高さは拒否、1280 未満は警告
 - **720p の生成映像**：`voices` のときに FFmpeg（lanczos・CRF 16）で 1080×1920 に拡大し `intermediate/upscaled/` に置く（元の clip は変えない）。描画は `intermediate/render-public/` に使う映像だけをコピーして行う（`assets/` を描画に直接渡さない）。顔・口元のぼけは代表コマで人が確認
-- **モデルの能力**：有料モデルは `_shared/models.json` の `capabilities.aspectRatios` に `"9:16"` があるものだけ見積もりに通る。`aspectRatioSource: "input-image"`（Kling など、比率は最初の画像から）なら 9:16 の画像が必須、`"parameter"` なら `fixed.aspect_ratio: "9:16"` が必須。縦型で一度も試していないモデルは `enabled: false`（`verified9x16: null`）。**自動の再試行・モデルの自動切り替えはしない**
+- **モデルの能力**：有料モデルは `_shared/models.json` の `capabilities.aspectRatios` に `"9:16"` があるものだけ見積もりに通る。`aspectRatioSource: "input-image"`（Kling など、比率は最初の画像から）なら 9:16 の画像が必須、`"parameter"` なら `fixed.aspect_ratio: "9:16"` が必須。縦型で一度も試していないモデルは `enabled: false`（`verified9x16: null`）。ユーザーの承認で有効にしたもの：`fal-kling-v3-std-i2v`・`fal-kling-lipsync`（2026-12-17。縦型の試験で 720x1280 を確認。テストの `USER_ENABLED` に同じ一覧）。**自動の再試行・モデルの自動切り替えはしない**
 - **構成**：カットの `role`（`hook`・`build`・`turn`・`reveal`・`cliffhanger`・`outro`）と `framing`（`close-up`・`medium`・`wide`・`insert`）。最初のカットは `hook`（0〜2秒で引き込む。テロップは大きく安全領域の上端）。人物は画面の上半分の中央に顔、2人は上下に重ねる（`two-shot`、`props.with`）
 - **安全領域**（`_shared/safe-areas.json`）：字幕・テロップ・話数は、`drama.json` の `platforms`（既定は3媒体すべて）の各辺の最大値の内側にだけ置く。`drama.json` の `safeArea` で案件ごとに上書きできる。**Instagram Reels は Meta 広告ガイドの割合（上14%・下35%・左右6%）を換算した値、YouTube Shorts・TikTok は公式のピクセル値が無いため独自の暫定値**（2026-12-16）。媒体の UI は変わるので、公開前に `safe-preview` と実機で確かめ、値は `safe-areas.json` で直す
 
@@ -62,6 +62,7 @@ node scripts/ads.mjs generate billing-checked --project=<name> --plan-digest=<12
 - **案件全体の予算**（`input/generation/budget.json`、`remotion/src/core/drama/budget.mjs`）：有料の plan は、予算が無ければ承認も実行もできない。承認のときと実行の直前に「確定（job-done の見積もり額）＋未確定（送信後に結果が無い・課金不明の失敗。確認後も金額が記録されないので満額で数える）＋予約（承認済みで未実行の plan の上限・実行中の plan の未送信分）＋この plan」が予算以内かを確かめる。**未確定のジョブがあれば止まる**。承認・実行・予算の変更は案件ごとのロック（`input/generation/budget.lock`）で1つずつ（実行は終わるまで保持）。予算を確定済みの額より下げることはできない。増額は履歴として残る
 - **自動再試行・無断の再実行・モデルの自動切り替えは禁止**。失敗したら止めて報告する
 - **失敗の記録と診断**（2026-12-17。横長と共通。詳しくは `../ai-drama/CLAUDE.md` 安全ルール）：`job-failed` に安全な `diagnostic` だけが残る。理由が足りないときはユーザーの承認を得てから `node scripts/ads.mjs generate diagnose --project=<name> --request=<ID>`（表示だけ）→ `--confirm-read-only-query` で診断を1回（fal は状態と結果の GET を各1回、Replicate は GET 1回）。課金不明は解除されない（`generate billing-checked` は人の確認後）
+- **入力ファイルの送信方式**（2026-12-18。横長と共通。詳しくは `../ai-drama/CLAUDE.md` 安全ルール）：`inputTransport: "upload"` のモデル（Kling LipSync）は fal の公式アップロードで送る。素材と生成物は24時間で fal から消える設定、リクエスト履歴に残さない、URL は記録しない（期限内は URL を知る人なら見られる）。アップロード中の失敗は課金未確定
 - **価格**：`priceStatus: "official"`・確認から30日以内だけが通る。実行直前に公式の料金ページ／料金 API で確かめ直す
 - API キーは環境変数か `remotion/.env` だけ（表示・記録・commit しない）
 - 人物：実在の人物に似せない。外部で作った画像（`import-image`）・生成物は `asset-sources.json` に `rightsStatus: "unknown"` で記録され、公開前に人が確認する。AI への入力の可否が分からない外部素材は使わない

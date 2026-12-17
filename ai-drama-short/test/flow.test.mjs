@@ -33,6 +33,12 @@ function makeRoot() {
   fs.mkdirSync(path.join(root, "ai-drama-short"));
   fs.cpSync(path.join(TYPE, "app"), path.join(root, "ai-drama-short", "app"), { recursive: true });
   fs.cpSync(path.join(TYPE, "_shared"), path.join(root, "ai-drama-short", "_shared"), { recursive: true });
+  // the "disabled model is refused" check switches the real model off in this temporary copy, so it does not depend on
+  // the shipped catalog (fal-kling-v3-std-i2v was enabled there by the user on 2026-12-17)
+  const f = path.join(root, "ai-drama-short", "_shared", "models.json");
+  const c = JSON.parse(fs.readFileSync(f, "utf8"));
+  c.models["fal-kling-v3-std-i2v"].enabled = false;
+  fs.writeFileSync(f, JSON.stringify(c, null, 2));
   return root;
 }
 const ads = (root, ...args) => {
