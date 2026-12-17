@@ -314,8 +314,16 @@ test("unsettled: two processes running DIFFERENT approved plans of one project a
   assert.equal(fs.readFileSync(path.join(d, "sends.txt"), "utf8").trim().split("\n").length, 1, outs);
   // one ran (and failed with unknown billing); the other was stopped before its send (as a failed job, not sent, or refused)
   assert.equal(results.filter((r) => r.out.startsWith("RAN-FAILED unknown")).length, 1, outs);
-  // …and stopped BECAUSE the other job is unsettled (not for any other reason)
-  assert.equal(results.filter((r) => /^REFUSED GENERATION_NOT_APPROVED .*|^RAN-FAILED no \(not sent\) :: another paid job is not settled/.test(r.out)).length, 1, outs);
+  // …and stopped BECAUSE the other job is unsettled (not for any other reason). Which check stops it depends on timing,
+  // both are correct and both come before any send: the check before each job ("an earlier paid job …", when the
+  // other process had already written job-sending) or the one under the send lock ("another paid job …", when both
+  // passed the first check at the same moment). Or the approval is refused outright.
+  const stoppedForUnsettled = /^REFUSED GENERATION_NOT_APPROVED .*|^RAN-FAILED no \(not sent\) :: (another|an earlier) paid job is not settled \(nothing was sent for this job\)/;
+  assert.equal(results.filter((r) => stoppedForUnsettled.test(r.out)).length, 1, outs);
+  // the stopped one never reached its send (only the other process wrote to sends.txt, once)
+  const ledger = g.readLedger(path.join(d, "l.jsonl"));
+  assert.equal(ledger.filter((e) => e.event === "job-sending").length, 1, outs);
+  assert.equal(ledger.filter((e) => e.event === "job-failed" && e.billed === "no (not sent)").length + results.filter((r) => r.out.startsWith("REFUSED")).length, 1, outs);
   assert.equal(results.filter((r) => r.out.startsWith("REFUSED") && !/not checked yet|not settled/.test(r.out)).length, 0, outs);
   assert.equal(g.unsettledJobs(g.readLedger(path.join(d, "l.jsonl"))).length, 1);
 });
@@ -397,7 +405,8 @@ test("download: the real format is checked (a video result that is not MP4 is re
     const fetchImpl = async (url, init = {}) => {
       if (init.method === "POST") return fakeResponse({ request_id: "r3" });
       if (url.endsWith("/status")) return fakeResponse({ status: "COMPLETED" });
-      if (url === "https://queue.fal.run/fal-ai/kling-video/v3/pro/image-to-video/requests/r3") return fakeResponse({ video: { url: "https://v3.fal.media/out.mp4" } });
+      // no URLs in the submit answer: built from owner/app only (fal docs; 2026-12-17 fix, was the full model id -> 405)
+      if (url === "https://queue.fal.run/fal-ai/kling-video/requests/r3") return fakeResponse({ video: { url: "https://v3.fal.media/out.mp4" } });
       if (url === "https://v3.fal.media/out.mp4") return fakeResponse(body, { type: "application/octet-stream" });
       throw new Error(`unexpected ${url}`);
     };
@@ -451,9 +460,10 @@ test("fal: one submit with the mapped fields, status polling, download; the key 
   const video = await realMp4();
   const fetchImpl = async (url, init = {}) => {
     calls.push({ url, method: init.method ?? "GET", headers: init.headers, redirect: init.redirect, body: init.body ? JSON.parse(init.body) : null });
-    if (init.method === "POST") return fakeResponse({ request_id: "r1", status_url: "https://queue.fal.run/s/r1/status", response_url: "https://queue.fal.run/s/r1" });
+    // fal's own queue URLs (owner/app + this request) pass the check; the GETs go to the URLs built from owner/app
+    if (init.method === "POST") return fakeResponse({ request_id: "r1", status_url: "https://queue.fal.run/fal-ai/kling-video/requests/r1/status", response_url: "https://queue.fal.run/fal-ai/kling-video/requests/r1" });
     if (url.endsWith("/status")) return fakeResponse({ status: calls.filter((c) => c.url.endsWith("/status")).length < 2 ? "IN_PROGRESS" : "COMPLETED" });
-    if (url === "https://queue.fal.run/s/r1") return fakeResponse({ video: { url: "https://v3.fal.media/out.mp4" } });
+    if (url === "https://queue.fal.run/fal-ai/kling-video/requests/r1") return fakeResponse({ video: { url: "https://v3.fal.media/out.mp4" } });
     if (url === "https://v3.fal.media/out.mp4") return fakeResponse(video, { type: "video/mp4" });
     throw new Error(`unexpected ${url}`);
   };

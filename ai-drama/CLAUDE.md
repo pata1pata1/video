@@ -76,6 +76,10 @@ node scripts/ad.mjs generate estimate --project=<name> --shots=S03 --lipsync   #
 - **有料生成**：`generate approve` はユーザーが明示的に承認したときだけ（推測・先回りで記録しない）。承認は1つの plan（digest）に1回。plan を変えたら見積もりからやり直す。上限（cap）を超える plan は動かない。`--cap-usd` は金額の明示が必須（値の省略・空・数値でないものは拒否。省略で $1 になる扱いは 2026-12-16 に廃止）
 - **案件全体の予算**（2026-12-17 から横長も。ユーザー決定）：ai-drama-short と同じ仕組み（`../ai-drama-short/CLAUDE.md` の安全ルール）。有料の plan は、予算（`generate budget`、ユーザーの承認のあとだけ）が無ければ承認も実行もできない。映像生成と口合わせの費用を合算する。それ以前からある案件にも自動では設定しない（使うときにユーザーの承認で設定）。過去の承認・台帳は変えない。承認できる plan は `input/generation/plan-*.json` だけ
 - **自動再試行・無断の再実行・モデルの自動切り替えは禁止**。失敗したら止めて報告する（`generation-ledger.jsonl` に記録が残る）
+- **失敗の記録と診断**（2026-12-17。ai-drama-short と共通、設計は `remotion/docs/video-platform-architecture.md` 22章）：失敗した有料ジョブは `job-failed` の `diagnostic` に、段階・HTTP ステータス・既知のエラー種別・問題の入力欄名・リクエスト ID・課金単位だけが残る（キー・署名付き URL・入力データ・提供元の文章は残らない。分からないものは `unknown`）。理由が足りないときは、**ユーザーの承認を得てから**読み取り専用の問い合わせをする：
+  - `node scripts/ad.mjs generate diagnose --project=<name> --request=<ID>` … 送る予定の GET を表示するだけ（何も送らない）
+  - 承認後に `--confirm-read-only-query` を付けて1回実行（fal は状態と結果の GET を各1回、Replicate は GET 1回）→ 台帳に `job-diagnosed` が残る。応答が途中で切れた・大きすぎるときは何も記録せず止まる。素材の再送信・再試行はしない
+  - 診断しても**課金不明（billed: unknown）は解除されない**。管理画面で請求を確かめた後、`generate billing-checked` で人が記録する
 - **価格**：`_shared/models.json` の `priceStatus: "official"`（各社の公式ページで確認した値）で、確認から30日以内のものだけが見積もりに通る。推測の価格を書かない。`enabled: true` はユーザーが API キーとサービスの利用を決めた後だけ
 - API キーは環境変数か `remotion/.env` だけ（表示・記録・commit しない。新規発行・変更はユーザーが行う）
 - 人物：実在の人物に似せない（参照画像・プロンプト）。生成物は `asset-sources.json` に `provider: "ai-generated"`・`rightsStatus: "unknown"` で記録され、公開前に人が確認する

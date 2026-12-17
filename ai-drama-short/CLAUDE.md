@@ -61,6 +61,7 @@ node scripts/ads.mjs generate billing-checked --project=<name> --plan-digest=<12
 - **有料生成**：`generate approve`・`generate budget` はユーザーが明示的に承認したときだけ。承認は1つの plan（digest）に1回。plan・モデル・入力素材（SHA-256）・価格が変われば承認は通らない（見積もりからやり直す）
 - **案件全体の予算**（`input/generation/budget.json`、`remotion/src/core/drama/budget.mjs`）：有料の plan は、予算が無ければ承認も実行もできない。承認のときと実行の直前に「確定（job-done の見積もり額）＋未確定（送信後に結果が無い・課金不明の失敗。確認後も金額が記録されないので満額で数える）＋予約（承認済みで未実行の plan の上限・実行中の plan の未送信分）＋この plan」が予算以内かを確かめる。**未確定のジョブがあれば止まる**。承認・実行・予算の変更は案件ごとのロック（`input/generation/budget.lock`）で1つずつ（実行は終わるまで保持）。予算を確定済みの額より下げることはできない。増額は履歴として残る
 - **自動再試行・無断の再実行・モデルの自動切り替えは禁止**。失敗したら止めて報告する
+- **失敗の記録と診断**（2026-12-17。横長と共通。詳しくは `../ai-drama/CLAUDE.md` 安全ルール）：`job-failed` に安全な `diagnostic` だけが残る。理由が足りないときはユーザーの承認を得てから `node scripts/ads.mjs generate diagnose --project=<name> --request=<ID>`（表示だけ）→ `--confirm-read-only-query` で診断を1回（fal は状態と結果の GET を各1回、Replicate は GET 1回）。課金不明は解除されない（`generate billing-checked` は人の確認後）
 - **価格**：`priceStatus: "official"`・確認から30日以内だけが通る。実行直前に公式の料金ページ／料金 API で確かめ直す
 - API キーは環境変数か `remotion/.env` だけ（表示・記録・commit しない）
 - 人物：実在の人物に似せない。外部で作った画像（`import-image`）・生成物は `asset-sources.json` に `rightsStatus: "unknown"` で記録され、公開前に人が確認する。AI への入力の可否が分からない外部素材は使わない
