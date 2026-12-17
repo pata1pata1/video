@@ -1,6 +1,6 @@
 // core/generation の関所（見積もり→承認→1回だけ実行→記録）と、各サービスへの要求の形を、通信なし・無課金で確かめる。
 // fal・Replicate は偽の fetch で呼び、実際の API には一切つながない。キーは偽の値（"test-key-123456"）だけ。
-import { test } from "node:test";
+import { after, test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
@@ -8,7 +8,16 @@ import path from "node:path";
 import { loadGeneration } from "../scripts/lib/engine.mjs";
 
 const g = await loadGeneration();
-const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), "ad-gen-"));
+// Every folder made here is removed when the tests end, passed or failed (they were left in the temp folder).
+const made = [];
+const tmp = () => {
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), "ad-gen-"));
+  made.push(d);
+  return d;
+};
+after(() => {
+  for (const d of made) fs.rmSync(d, { recursive: true, force: true, maxRetries: 5, retryDelay: 100 });
+});
 const NOW = new Date("2026-12-15T12:00:00Z");
 const KEY = "test-key-123456";
 
