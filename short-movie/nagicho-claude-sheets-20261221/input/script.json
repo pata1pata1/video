@@ -1,0 +1,307 @@
+{
+  "id": "nagicho-claude-sheets-20261221",
+  "voice": {
+    "speaker": 11,
+    "name": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "speakerName": "JVNV 男性1",
+    "length": 0.72,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+    "speedScale": 1.25
+  },
+  "frame": "full",
+  "sentenceGap": 0.22,
+  "captionColor": "#1d4ed8",
+  "captionAccent": "#4de3ff",
+  "headingColor": "#0b5cff",
+  "warnColor": "#4de3ff",
+  "bgm": {
+    "file": "_shared/bgm/nagicho-calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+  "pronunciation": {
+    "Anthropic": "アンソロピック",
+    "Claude Sheets": "クロードシーツ",
+    "Excel形式": "エクセルけいしき",
+    "Excel": "エクセル",
+    "VBA": "ブイビーエー",
+    "AI": "エーアイ",
+    "12月17日": "じゅうにがつじゅうしちにち",
+    "11月": "じゅういちがつ",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ"
+  },
+  "footage": {
+    "sheet": {
+      "query": "spreadsheet on laptop screen"
+    },
+    "office": {
+      "query": "woman working laptop modern office"
+    },
+    "budget": {
+      "query": "calculator budget planning desk"
+    },
+    "chart": {
+      "query": "financial chart data on screen"
+    },
+    "typing": {
+      "query": "typing laptop keyboard close up"
+    },
+    "phone": {
+      "query": "team collaboration laptop meeting"
+    },
+    "update": {
+      "query": "laptop screen loading progress bar"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "plans"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "Claude Sheetsが、",
+          "caption": "Claude\n{Sheets}が",
+          "image": "update.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "無料プランにも来ました。",
+          "caption": "{無料プラン}にも\n来ました",
+          "image": "c-hook.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "what"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "頼むだけで、",
+          "image": "budget.mp4"
+        },
+        {
+          "text": "AIが表を作ってくれる機能です。",
+          "caption": "AIが表を\n作ってくれる機能です"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "launch"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "12月17日、",
+          "image": "office.mp4"
+        },
+        {
+          "text": "Anthropicが、",
+          "caption": "{Anthropic}が"
+        },
+        {
+          "text": "正式に公開しました。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "beta",
+        "plans"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "11月のベータは、",
+          "image": "c-plan.jpg"
+        },
+        {
+          "text": "有料プランだけでしたが、",
+          "caption": "有料プランだけ\nでしたが"
+        },
+        {
+          "text": "今回は全プランに、",
+          "caption": "今回は\n全プランに",
+          "image": "phone.mp4"
+        },
+        {
+          "text": "順番に広がります。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "plans"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "まだ表示されない、",
+          "caption": "まだ\n表示されない"
+        },
+        {
+          "text": "場合もあります。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "what"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1つ目、",
+          "image": "c-one.jpg",
+          "caption": "{1つ目}"
+        },
+        {
+          "text": "チャットで頼むと、",
+          "caption": "チャットで\n頼むと"
+        },
+        {
+          "text": "タブと数式のある表を、",
+          "caption": "タブと数式の\nある表を",
+          "image": "typing.mp4"
+        },
+        {
+          "text": "作ってくれます。"
+        },
+        {
+          "text": "予算や管理表に使えます。",
+          "caption": "予算や\n管理表に使えます",
+          "image": "budget.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "chart"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2つ目、",
+          "image": "c-two.jpg",
+          "caption": "{2つ目}"
+        },
+        {
+          "text": "グラフも言葉で頼めます。",
+          "caption": "グラフも\n言葉で頼めます"
+        },
+        {
+          "text": "スライダーで条件を変えて、",
+          "caption": "スライダーで\n条件を変えて",
+          "image": "chart.mp4"
+        },
+        {
+          "text": "試算もできます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "io"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "3つ目、",
+          "image": "c-three.jpg",
+          "caption": "{3つ目}"
+        },
+        {
+          "text": "Excelや、",
+          "caption": "{Excel}や"
+        },
+        {
+          "text": "スプレッドシートから、",
+          "caption": "スプレッドシートから",
+          "image": "sheet.mp4"
+        },
+        {
+          "text": "取り込めて、"
+        },
+        {
+          "text": "Excel形式で書き出せます。",
+          "caption": "Excel形式で\n書き出せます"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "limits"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ただし、",
+          "image": "c-warn.jpg"
+        },
+        {
+          "text": "マクロとVBAは、",
+          "caption": "マクロと\nVBAは",
+          "style": "warn"
+        },
+        {
+          "text": "使えません。",
+          "style": "warn"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "check"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "数式はセルに残るので、",
+          "caption": "数式は\nセルに残るので",
+          "image": "update.mp4"
+        },
+        {
+          "text": "大事な数字は自分で確かめましょう。",
+          "caption": "大事な数字は\n自分で確かめましょう"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたなら、",
+          "image": "c-end.jpg"
+        },
+        {
+          "text": "最初にどんな表を頼みますか？",
+          "caption": "最初にどんな表を\n頼みますか？"
+        },
+        {
+          "text": "コメントで教えてください。",
+          "caption": "コメントで\n教えてください"
+        }
+      ]
+    }
+  ]
+}

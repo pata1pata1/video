@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "nagicho-claude-sheets-20261221",
+  "key": "main",
+  "requestId": "pr-nagicho-claude-sheets-20261221-main-202612211252",
+  "requestPath": "campaigns/nagicho-claude-sheets-20261221/production/video-main.json",
+  "productionId": "nagicho-claude-sheets-20261221",
+  "importedAt": "2026-12-21T12:52:46.846Z"
+}

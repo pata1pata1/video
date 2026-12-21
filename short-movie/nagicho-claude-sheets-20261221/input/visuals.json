@@ -1,0 +1,144 @@
+{
+ "policy": "story-safe/1",
+ "images": [
+  {
+   "file": "budget.mp4",
+   "category": "footage",
+   "layout": "full-bleed",
+   "realness": "generic-real",
+   "description": "電卓と書類で予算を計算する手元（Pexels・イメージ）",
+   "onScreenText": [],
+   "motion": true
+  },
+  {
+   "file": "c-hook.jpg",
+   "category": "footage",
+   "layout": "headline-over-photo",
+   "realness": "real-object",
+   "description": "タブレットの棒グラフの実写のコマ（Pexels）に自作の見出しを重ねた",
+   "onScreenText": [
+    "会話で作る表計算",
+    "無料プランにも"
+   ]
+  },
+  {
+   "file": "office.mp4",
+   "category": "footage",
+   "layout": "full-bleed",
+   "realness": "generic-real",
+   "description": "ノートPCで仕事をする人（Pexels・イメージ）",
+   "onScreenText": [],
+   "motion": true
+  },
+  {
+   "file": "c-plan.jpg",
+   "category": "footage",
+   "layout": "headline-over-photo",
+   "realness": "generic-real",
+   "description": "ノートPCで仕事をする人の実写のコマ（Pexels）に自作の見出し",
+   "onScreenText": [
+    "ベータは有料だけ",
+    "無料も対象に"
+   ]
+  },
+  {
+   "file": "phone.mp4",
+   "category": "footage",
+   "layout": "full-bleed",
+   "realness": "generic-real",
+   "description": "ノートPCを囲んで打ち合わせをするチーム（Pexels・イメージ）",
+   "onScreenText": [],
+   "motion": true
+  },
+  {
+   "file": "c-one.jpg",
+   "category": "footage",
+   "layout": "number-closeup",
+   "realness": "real-object",
+   "description": "表計算の画面とキーボードの実写のコマ（Pexels）に番号と見出し（自作）。Claude の画面ではない",
+   "onScreenText": [
+    "1",
+    "数式つきの表"
+   ]
+  },
+  {
+   "file": "typing.mp4",
+   "category": "footage",
+   "layout": "full-bleed",
+   "realness": "real-object",
+   "description": "表計算の画面を操作する手元（Pexels・イメージ。Claude の画面ではない）",
+   "onScreenText": [],
+   "motion": true
+  },
+  {
+   "file": "c-two.jpg",
+   "category": "footage",
+   "layout": "number-closeup",
+   "realness": "real-object",
+   "description": "タブレットの棒グラフの実写のコマ（Pexels）に番号と見出し（自作）",
+   "onScreenText": [
+    "2",
+    "グラフと試算"
+   ]
+  },
+  {
+   "file": "chart.mp4",
+   "category": "footage",
+   "layout": "full-bleed",
+   "realness": "real-object",
+   "description": "タブレットで伸びる棒グラフを見る手元（Pexels・イメージ）",
+   "onScreenText": [],
+   "motion": true
+  },
+  {
+   "file": "c-three.jpg",
+   "category": "footage",
+   "layout": "number-closeup",
+   "realness": "real-object",
+   "description": "Excel の画面のノートPCの実写のコマ（Pexels）に番号と見出し（自作）",
+   "onScreenText": [
+    "3",
+    "取り込み・書き出し"
+   ]
+  },
+  {
+   "file": "sheet.mp4",
+   "category": "footage",
+   "layout": "full-bleed",
+   "realness": "real-object",
+   "description": "Excel の表を操作するノートPCの手元（Pexels・イメージ。手作業の表計算・取り込み元の例。Claude の画面ではない）",
+   "onScreenText": [],
+   "motion": true
+  },
+  {
+   "file": "c-warn.jpg",
+   "category": "footage",
+   "layout": "headline-over-photo",
+   "realness": "real-object",
+   "description": "表計算の画面の実写のコマ（Pexels）に注意の見出し（自作）",
+   "onScreenText": [
+    "マクロ・VBA",
+    "使えません"
+   ]
+  },
+  {
+   "file": "c-end.jpg",
+   "category": "footage",
+   "layout": "headline-over-photo",
+   "realness": "generic-real",
+   "description": "打ち合わせのチームの実写のコマ（Pexels）に締めの問い（自作）",
+   "onScreenText": [
+    "最初に頼む表は？"
+   ]
+  },
+  {
+   "file": "update.mp4",
+   "category": "footage",
+   "layout": "full-bleed",
+   "realness": "real-object",
+   "description": "タブレットの表とグラフを指で操作する手元（Pexels・イメージ。Claude の画面ではない）",
+   "onScreenText": [],
+   "motion": true
+  }
+ ]
+}
