@@ -182,7 +182,7 @@
       "priceStatus": "official",
       "priceSource": "https://fal.ai/models/fal-ai/kling-video/lipsync/audio-to-video/llms.txt",
       "priceCheckedAt": "2026-12-17",
-      "enabled": false,
+      "enabled": true,
       "inputs": [
         "video",
         "audio"
@@ -205,7 +205,7 @@
           "maxBytes": 5242880
         }
       },
-      "note": "口合わせ（標準候補）。生成済みの映像＋そのカットのセリフ音声 → 口だけ合わせた新しいテイク。料金は公式ページ：入力映像の秒数 × $0.014、5秒単位で切り上げ（3秒でも5秒分）。映像 .mp4/.mov・2〜10秒・各辺 720〜1920px・100MB 以下、音声 2〜60秒・5MB 以下（公式ページ、2026-12-17）。日本語の品質は公式に記載がなく未検証。入力は fal の公式アップロード（inputTransport: upload、24時間で期限切れ）で送る（2026-12-18。公式に「データ URI は数 KB を超えるファイルには非推奨」。5MB の映像をデータ URI で送った 2026-12-17 の試験は HTTP 422）。有料の試験の費用承認をいただくまで enabled: false"
+      "note": "口合わせ（標準候補）。生成済みの映像＋そのカットのセリフ音声 → 口だけ合わせた新しいテイク。料金は公式ページ：入力映像の秒数 × $0.014、5秒単位で切り上げ（3秒でも5秒分）。映像 .mp4/.mov・2〜10秒・各辺 720〜1920px・100MB 以下、音声 2〜60秒・5MB 以下（公式ページ、2026-12-17）。日本語の品質は公式に記載がなく未検証。入力は fal の公式アップロード（inputTransport: upload、24時間で期限切れ）で送る（2026-12-18。公式に「データ URI は数 KB を超えるファイルには非推奨」。5MB の映像をデータ URI で送った 2026-12-17 の試験は HTTP 422）。2026-12-18 ユーザー承認で enabled: true（横長の2人会話劇テスト vd-conversation-test のため。それまでは false）"
     },
     "fal-sync-lipsync-2-pro": {
       "provider": "fal",
@@ -229,6 +229,54 @@
         "sync_mode": "cut_off"
       },
       "note": "口合わせ（高品質候補・Sync lipsync-2-pro）。公式ページの料金 $5/分 を秒あたり $0.0834（切り上げ）で計上。課金の秒数の数え方（入力か出力か）は公式に記載なし→映像の長さで安全側に見積もる。sync_mode は cut_off 固定（映像はセリフより長い前提）。Sync は公式に言語を問わないと記載。入力の長さ・サイズの上限は公式に記載なし。費用承認をいただくまで enabled: false"
+    },
+    "fal-flux-kontext-pro-t2i": {
+      "provider": "fal",
+      "model": "fal-ai/flux-pro/kontext/text-to-image",
+      "kind": "image",
+      "unit": "image",
+      "usdPerUnit": 0.04,
+      "priceStatus": "official",
+      "priceSource": "https://fal.ai/models/fal-ai/flux-pro/kontext/text-to-image/llms.txt",
+      "priceCheckedAt": "2026-12-18",
+      "enabled": true,
+      "inputs": [
+        "prompt"
+      ],
+      "fieldMap": {
+        "prompt": "prompt"
+      },
+      "fixed": {
+        "aspect_ratio": "16:9",
+        "output_format": "png",
+        "num_images": 1
+      },
+      "note": "人物の基準画像（最初の1枚）を文字だけから作る。公式 \"$0.04 per images\"。このページに商用利用の記載なし（Kontext 本体のページには \"Commercial usage rights included\"）。2026-12-18 ユーザー承認で登録・enabled: true（「未来から届いた電話」vd-future-phone の人物設定画と各カットの1枚目のため）"
+    },
+    "fal-flux-kontext-pro-edit": {
+      "provider": "fal",
+      "model": "fal-ai/flux-pro/kontext",
+      "kind": "image",
+      "unit": "image",
+      "usdPerUnit": 0.04,
+      "priceStatus": "official",
+      "priceSource": "https://fal.ai/models/fal-ai/flux-pro/kontext/llms.txt",
+      "priceCheckedAt": "2026-12-18",
+      "enabled": true,
+      "inputs": [
+        "prompt",
+        "image"
+      ],
+      "fieldMap": {
+        "prompt": "prompt",
+        "image": "image_url"
+      },
+      "fixed": {
+        "aspect_ratio": "16:9",
+        "output_format": "png",
+        "num_images": 1
+      },
+      "note": "基準画像1枚を参照して、別の角度・30年後・各カットの1枚目を作る。公式 \"$0.04 per image\"・\"Commercial usage rights included\"。参照画像は既存の Kling 画像→動画と同じデータ URI で送る（数MBの開始画像で実績あり。fal のストレージに置かず、X-Fal-Store-IO: 0）。2026-12-18 ユーザー承認で登録・enabled: true（「未来から届いた電話」vd-future-phone の人物設定画と各カットの1枚目のため）"
     }
   },
   "notUsable": {

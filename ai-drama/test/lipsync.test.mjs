@@ -293,12 +293,13 @@ function makeRoot(models) {
   const root = tmp("ad-ls-root-");
   fs.mkdirSync(path.join(root, "ai-drama"));
   for (const d of ["app", "_shared"]) fs.cpSync(path.join(TYPE, d), path.join(root, "ai-drama", d), { recursive: true });
-  if (models) {
-    const f = path.join(root, "ai-drama", "_shared", "models.json");
-    const c = JSON.parse(realReadFileSync(f, "utf8"));
-    Object.assign(c.models, models);
-    fs.writeFileSync(f, JSON.stringify(c, null, 2));
-  }
+  const f = path.join(root, "ai-drama", "_shared", "models.json");
+  const c = JSON.parse(realReadFileSync(f, "utf8"));
+  // the "disabled model is refused" check switches the real lip-sync model off in this temporary copy, so it does not
+  // depend on the shipped catalog (fal-kling-lipsync was enabled there by the user on 2026-12-18)
+  c.models["fal-kling-lipsync"].enabled = false;
+  if (models) Object.assign(c.models, models);
+  fs.writeFileSync(f, JSON.stringify(c, null, 2));
   return root;
 }
 const editDrama = (proj, fn) => {
