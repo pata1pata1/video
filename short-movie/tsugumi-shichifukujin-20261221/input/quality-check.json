@@ -1,0 +1,1159 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-21T12:35:27.169Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 92,
+      "scores": {
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "visualVariety": 100,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 79,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 63,
+        "visualStrength": 83,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 79,
+          "findings": [
+            "7 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 63,
+          "findings": [
+            "前置き・つなぎ・締めの文が 2/6 文"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 83,
+          "findings": [
+            "映像の強さで overallQuality を 92 点までに抑えた（重み付きの平均 94）"
+          ],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.75,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 2,
+              "measured": 20,
+              "maxDiff": 0.156
+            },
+            "repeatedVisualPatterns": [],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.358,
+                "colors": 222,
+                "flat": 0.286,
+                "contrast": 0.198,
+                "photoLike": true,
+                "motion": 0.025
+              },
+              {
+                "t": 1,
+                "edge": 0.371,
+                "colors": 267,
+                "flat": 0.265,
+                "contrast": 0.23,
+                "photoLike": true,
+                "motion": 0.023
+              },
+              {
+                "t": 2,
+                "edge": 0.381,
+                "colors": 283,
+                "flat": 0.254,
+                "contrast": 0.248,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 3,
+                "edge": 0.486,
+                "colors": 292,
+                "flat": 0.241,
+                "contrast": 0.31,
+                "photoLike": true,
+                "motion": 0.016
+              },
+              {
+                "t": 5,
+                "edge": 0.499,
+                "colors": 287,
+                "flat": 0.272,
+                "contrast": 0.398,
+                "photoLike": true,
+                "motion": 0.156
+              },
+              {
+                "t": 8,
+                "edge": 0.516,
+                "colors": 351,
+                "flat": 0.22,
+                "contrast": 0.456,
+                "photoLike": true,
+                "motion": 0.13
+              },
+              {
+                "t": 10.5,
+                "edge": 0.136,
+                "colors": 135,
+                "flat": 0.443,
+                "contrast": 0.262,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 13,
+                "edge": 0.22,
+                "colors": 188,
+                "flat": 0.336,
+                "contrast": 0.281,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 15.5,
+                "edge": 0.292,
+                "colors": 141,
+                "flat": 0.6,
+                "contrast": 0.253,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.307,
+                "colors": 173,
+                "flat": 0.432,
+                "contrast": 0.242,
+                "photoLike": true,
+                "motion": 0.034
+              },
+              {
+                "t": 20.5,
+                "edge": 0.316,
+                "colors": 180,
+                "flat": 0.414,
+                "contrast": 0.249,
+                "photoLike": true,
+                "motion": 0.005
+              },
+              {
+                "t": 23,
+                "edge": 0.364,
+                "colors": 194,
+                "flat": 0.369,
+                "contrast": 0.315,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 25.5,
+                "edge": 0.323,
+                "colors": 221,
+                "flat": 0.377,
+                "contrast": 0.297,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 28,
+                "edge": 0.231,
+                "colors": 176,
+                "flat": 0.404,
+                "contrast": 0.318,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 30.5,
+                "edge": 0.083,
+                "colors": 100,
+                "flat": 0.86,
+                "contrast": 0.23,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 33,
+                "edge": 0.289,
+                "colors": 191,
+                "flat": 0.394,
+                "contrast": 0.3,
+                "photoLike": true,
+                "motion": 0.004
+              },
+              {
+                "t": 35.5,
+                "edge": 0.282,
+                "colors": 187,
+                "flat": 0.402,
+                "contrast": 0.289,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 38,
+                "edge": 0.174,
+                "colors": 157,
+                "flat": 0.592,
+                "contrast": 0.307,
+                "photoLike": false,
+                "motion": 0.018
+              },
+              {
+                "t": 40.5,
+                "edge": 0.236,
+                "colors": 109,
+                "flat": 0.658,
+                "contrast": 0.25,
+                "photoLike": false,
+                "motion": 0.049
+              },
+              {
+                "t": 42.32,
+                "edge": 0.301,
+                "colors": 125,
+                "flat": 0.581,
+                "contrast": 0.256,
+                "photoLike": false,
+                "motion": 0
+              }
+            ],
+            "strongestFrame": "f00（広重の宝船と見出し）",
+            "weakestFrame": "f15（星の軌跡だけの画面）",
+            "strengths": [
+              "冒頭0秒から色鮮やかな広重の宝船（七福神そのもの）と「七福神で日本生まれは1人だけ」",
+              "恵比寿・大黒天・弁財天・毘沙門天・福禄寿・布袋と、語る神様の浮世絵が名前と同時に替わる",
+              "提灯・朝日の海・星の軌跡・海の鳥居の実写で神秘的な世界観（紫・金・夜明け）"
+            ],
+            "weaknesses": [
+              "寿老人の絵は出ていない（福禄寿だけ）",
+              "大黒天の場面が約4秒同じ画",
+              "番号カード2の提灯はインドと直接は関係しない"
+            ],
+            "visualImpactAssessment": "江戸の浮世絵の実物が主役で、色と神様の表情に引きがある。実写の夜明け・星で世界観を保つ"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.75,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 2,
+          "measured": 20,
+          "maxDiff": 0.156
+        },
+        "repeatedVisualPatterns": [],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.358,
+            "colors": 222,
+            "flat": 0.286,
+            "contrast": 0.198,
+            "photoLike": true,
+            "motion": 0.025
+          },
+          {
+            "t": 1,
+            "edge": 0.371,
+            "colors": 267,
+            "flat": 0.265,
+            "contrast": 0.23,
+            "photoLike": true,
+            "motion": 0.023
+          },
+          {
+            "t": 2,
+            "edge": 0.381,
+            "colors": 283,
+            "flat": 0.254,
+            "contrast": 0.248,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 3,
+            "edge": 0.486,
+            "colors": 292,
+            "flat": 0.241,
+            "contrast": 0.31,
+            "photoLike": true,
+            "motion": 0.016
+          },
+          {
+            "t": 5,
+            "edge": 0.499,
+            "colors": 287,
+            "flat": 0.272,
+            "contrast": 0.398,
+            "photoLike": true,
+            "motion": 0.156
+          },
+          {
+            "t": 8,
+            "edge": 0.516,
+            "colors": 351,
+            "flat": 0.22,
+            "contrast": 0.456,
+            "photoLike": true,
+            "motion": 0.13
+          },
+          {
+            "t": 10.5,
+            "edge": 0.136,
+            "colors": 135,
+            "flat": 0.443,
+            "contrast": 0.262,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 13,
+            "edge": 0.22,
+            "colors": 188,
+            "flat": 0.336,
+            "contrast": 0.281,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 15.5,
+            "edge": 0.292,
+            "colors": 141,
+            "flat": 0.6,
+            "contrast": 0.253,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.307,
+            "colors": 173,
+            "flat": 0.432,
+            "contrast": 0.242,
+            "photoLike": true,
+            "motion": 0.034
+          },
+          {
+            "t": 20.5,
+            "edge": 0.316,
+            "colors": 180,
+            "flat": 0.414,
+            "contrast": 0.249,
+            "photoLike": true,
+            "motion": 0.005
+          },
+          {
+            "t": 23,
+            "edge": 0.364,
+            "colors": 194,
+            "flat": 0.369,
+            "contrast": 0.315,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 25.5,
+            "edge": 0.323,
+            "colors": 221,
+            "flat": 0.377,
+            "contrast": 0.297,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 28,
+            "edge": 0.231,
+            "colors": 176,
+            "flat": 0.404,
+            "contrast": 0.318,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 30.5,
+            "edge": 0.083,
+            "colors": 100,
+            "flat": 0.86,
+            "contrast": 0.23,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 33,
+            "edge": 0.289,
+            "colors": 191,
+            "flat": 0.394,
+            "contrast": 0.3,
+            "photoLike": true,
+            "motion": 0.004
+          },
+          {
+            "t": 35.5,
+            "edge": 0.282,
+            "colors": 187,
+            "flat": 0.402,
+            "contrast": 0.289,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 38,
+            "edge": 0.174,
+            "colors": 157,
+            "flat": 0.592,
+            "contrast": 0.307,
+            "photoLike": false,
+            "motion": 0.018
+          },
+          {
+            "t": 40.5,
+            "edge": 0.236,
+            "colors": 109,
+            "flat": 0.658,
+            "contrast": 0.25,
+            "photoLike": false,
+            "motion": 0.049
+          },
+          {
+            "t": 42.32,
+            "edge": 0.301,
+            "colors": 125,
+            "flat": 0.581,
+            "contrast": 0.256,
+            "photoLike": false,
+            "motion": 0
+          }
+        ],
+        "strongestFrame": "f00（広重の宝船と見出し）",
+        "weakestFrame": "f15（星の軌跡だけの画面）",
+        "strengths": [
+          "冒頭0秒から色鮮やかな広重の宝船（七福神そのもの）と「七福神で日本生まれは1人だけ」",
+          "恵比寿・大黒天・弁財天・毘沙門天・福禄寿・布袋と、語る神様の浮世絵が名前と同時に替わる",
+          "提灯・朝日の海・星の軌跡・海の鳥居の実写で神秘的な世界観（紫・金・夜明け）"
+        ],
+        "weaknesses": [
+          "寿老人の絵は出ていない（福禄寿だけ）",
+          "大黒天の場面が約4秒同じ画",
+          "番号カード2の提灯はインドと直接は関係しない"
+        ],
+        "visualImpactAssessment": "江戸の浮世絵の実物が主役で、色と神様の表情に引きがある。実写の夜明け・星で世界観を保つ"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-21T12:43:37.646Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 93,
+      "scores": {
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "visualVariety": 100,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 85,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 63,
+        "visualStrength": 85,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 85,
+          "findings": [
+            "5 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 63,
+          "findings": [
+            "前置き・つなぎ・締めの文が 2/6 文"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 85,
+          "findings": [
+            "映像の強さで overallQuality を 93 点までに抑えた（重み付きの平均 95）"
+          ],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.7,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 3,
+              "measured": 20,
+              "maxDiff": 0.152
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 40.5,
+                "to": 41.9,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.358,
+                "colors": 222,
+                "flat": 0.286,
+                "contrast": 0.198,
+                "photoLike": true,
+                "motion": 0.025
+              },
+              {
+                "t": 1,
+                "edge": 0.371,
+                "colors": 267,
+                "flat": 0.265,
+                "contrast": 0.23,
+                "photoLike": true,
+                "motion": 0.023
+              },
+              {
+                "t": 2,
+                "edge": 0.381,
+                "colors": 283,
+                "flat": 0.254,
+                "contrast": 0.248,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 3,
+                "edge": 0.486,
+                "colors": 297,
+                "flat": 0.24,
+                "contrast": 0.31,
+                "photoLike": true,
+                "motion": 0.016
+              },
+              {
+                "t": 5,
+                "edge": 0.513,
+                "colors": 300,
+                "flat": 0.249,
+                "contrast": 0.409,
+                "photoLike": true,
+                "motion": 0.152
+              },
+              {
+                "t": 8,
+                "edge": 0.516,
+                "colors": 356,
+                "flat": 0.222,
+                "contrast": 0.456,
+                "photoLike": true,
+                "motion": 0.13
+              },
+              {
+                "t": 10.5,
+                "edge": 0.136,
+                "colors": 135,
+                "flat": 0.443,
+                "contrast": 0.262,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 13,
+                "edge": 0.22,
+                "colors": 191,
+                "flat": 0.335,
+                "contrast": 0.281,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 15.5,
+                "edge": 0.131,
+                "colors": 132,
+                "flat": 0.889,
+                "contrast": 0.215,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.306,
+                "colors": 179,
+                "flat": 0.427,
+                "contrast": 0.242,
+                "photoLike": true,
+                "motion": 0.084
+              },
+              {
+                "t": 20.5,
+                "edge": 0.292,
+                "colors": 154,
+                "flat": 0.456,
+                "contrast": 0.256,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 23,
+                "edge": 0.375,
+                "colors": 199,
+                "flat": 0.365,
+                "contrast": 0.319,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 25.5,
+                "edge": 0.328,
+                "colors": 222,
+                "flat": 0.371,
+                "contrast": 0.298,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 28,
+                "edge": 0.227,
+                "colors": 170,
+                "flat": 0.405,
+                "contrast": 0.316,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 30.5,
+                "edge": 0.087,
+                "colors": 103,
+                "flat": 0.83,
+                "contrast": 0.233,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 33,
+                "edge": 0.288,
+                "colors": 192,
+                "flat": 0.39,
+                "contrast": 0.299,
+                "photoLike": true,
+                "motion": 0.029
+              },
+              {
+                "t": 35.5,
+                "edge": 0.186,
+                "colors": 112,
+                "flat": 0.605,
+                "contrast": 0.238,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 38,
+                "edge": 0.174,
+                "colors": 152,
+                "flat": 0.58,
+                "contrast": 0.308,
+                "photoLike": false,
+                "motion": 0.054
+              },
+              {
+                "t": 40.5,
+                "edge": 0.303,
+                "colors": 121,
+                "flat": 0.588,
+                "contrast": 0.258,
+                "photoLike": false,
+                "motion": 0.007
+              },
+              {
+                "t": 41.9,
+                "edge": 0.303,
+                "colors": 121,
+                "flat": 0.587,
+                "contrast": 0.254,
+                "photoLike": false,
+                "motion": 0.001
+              }
+            ],
+            "strongestFrame": "f00（広重の宝船と見出し）",
+            "weakestFrame": "f15（星の軌跡だけの画面）",
+            "strengths": [
+              "冒頭0秒から色鮮やかな広重の宝船（七福神そのもの）と「七福神で日本生まれは1人だけ」",
+              "恵比寿・大黒天（全体→顔の拡大）・弁財天・毘沙門天・福禄寿・布袋と、語る神様の浮世絵が名前と同時に替わる",
+              "提灯・朝日の海・星の軌跡・海の鳥居の実写で神秘的な世界観（紫・金・夜明け）"
+            ],
+            "weaknesses": [
+              "寿老人の絵は出ていない（福禄寿だけ）",
+              "布袋の場面が約5秒同じ絵（ゆっくりズーム）"
+            ],
+            "visualImpactAssessment": "江戸の浮世絵の実物が主役で、色と神様の表情に引きがある。実写の夜明け・星で世界観を保つ"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.7,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 3,
+          "measured": 20,
+          "maxDiff": 0.152
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 40.5,
+            "to": 41.9,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.358,
+            "colors": 222,
+            "flat": 0.286,
+            "contrast": 0.198,
+            "photoLike": true,
+            "motion": 0.025
+          },
+          {
+            "t": 1,
+            "edge": 0.371,
+            "colors": 267,
+            "flat": 0.265,
+            "contrast": 0.23,
+            "photoLike": true,
+            "motion": 0.023
+          },
+          {
+            "t": 2,
+            "edge": 0.381,
+            "colors": 283,
+            "flat": 0.254,
+            "contrast": 0.248,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 3,
+            "edge": 0.486,
+            "colors": 297,
+            "flat": 0.24,
+            "contrast": 0.31,
+            "photoLike": true,
+            "motion": 0.016
+          },
+          {
+            "t": 5,
+            "edge": 0.513,
+            "colors": 300,
+            "flat": 0.249,
+            "contrast": 0.409,
+            "photoLike": true,
+            "motion": 0.152
+          },
+          {
+            "t": 8,
+            "edge": 0.516,
+            "colors": 356,
+            "flat": 0.222,
+            "contrast": 0.456,
+            "photoLike": true,
+            "motion": 0.13
+          },
+          {
+            "t": 10.5,
+            "edge": 0.136,
+            "colors": 135,
+            "flat": 0.443,
+            "contrast": 0.262,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 13,
+            "edge": 0.22,
+            "colors": 191,
+            "flat": 0.335,
+            "contrast": 0.281,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 15.5,
+            "edge": 0.131,
+            "colors": 132,
+            "flat": 0.889,
+            "contrast": 0.215,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.306,
+            "colors": 179,
+            "flat": 0.427,
+            "contrast": 0.242,
+            "photoLike": true,
+            "motion": 0.084
+          },
+          {
+            "t": 20.5,
+            "edge": 0.292,
+            "colors": 154,
+            "flat": 0.456,
+            "contrast": 0.256,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 23,
+            "edge": 0.375,
+            "colors": 199,
+            "flat": 0.365,
+            "contrast": 0.319,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 25.5,
+            "edge": 0.328,
+            "colors": 222,
+            "flat": 0.371,
+            "contrast": 0.298,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 28,
+            "edge": 0.227,
+            "colors": 170,
+            "flat": 0.405,
+            "contrast": 0.316,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 30.5,
+            "edge": 0.087,
+            "colors": 103,
+            "flat": 0.83,
+            "contrast": 0.233,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 33,
+            "edge": 0.288,
+            "colors": 192,
+            "flat": 0.39,
+            "contrast": 0.299,
+            "photoLike": true,
+            "motion": 0.029
+          },
+          {
+            "t": 35.5,
+            "edge": 0.186,
+            "colors": 112,
+            "flat": 0.605,
+            "contrast": 0.238,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 38,
+            "edge": 0.174,
+            "colors": 152,
+            "flat": 0.58,
+            "contrast": 0.308,
+            "photoLike": false,
+            "motion": 0.054
+          },
+          {
+            "t": 40.5,
+            "edge": 0.303,
+            "colors": 121,
+            "flat": 0.588,
+            "contrast": 0.258,
+            "photoLike": false,
+            "motion": 0.007
+          },
+          {
+            "t": 41.9,
+            "edge": 0.303,
+            "colors": 121,
+            "flat": 0.587,
+            "contrast": 0.254,
+            "photoLike": false,
+            "motion": 0.001
+          }
+        ],
+        "strongestFrame": "f00（広重の宝船と見出し）",
+        "weakestFrame": "f15（星の軌跡だけの画面）",
+        "strengths": [
+          "冒頭0秒から色鮮やかな広重の宝船（七福神そのもの）と「七福神で日本生まれは1人だけ」",
+          "恵比寿・大黒天（全体→顔の拡大）・弁財天・毘沙門天・福禄寿・布袋と、語る神様の浮世絵が名前と同時に替わる",
+          "提灯・朝日の海・星の軌跡・海の鳥居の実写で神秘的な世界観（紫・金・夜明け）"
+        ],
+        "weaknesses": [
+          "寿老人の絵は出ていない（福禄寿だけ）",
+          "布袋の場面が約5秒同じ絵（ゆっくりズーム）"
+        ],
+        "visualImpactAssessment": "江戸の浮世絵の実物が主役で、色と神様の表情に引きがある。実写の夜明け・星で世界観を保つ"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 93,
+    "scores": {
+      "hookQuality": 100,
+      "visualPacing": 100,
+      "visualVariety": 100,
+      "onScreenTextLoad": 100,
+      "subtitleReadability": 85,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "informationDensity": 63,
+      "visualStrength": 85,
+      "retentionRisk": 100
+    },
+    "escalation": null
+  }
+}

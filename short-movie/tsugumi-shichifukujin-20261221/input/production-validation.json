@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-21T12:39:22.005Z",
+  "requestId": "pr-tsugumi-shichifukujin-20261221-main-202612211223",
+  "scriptSha256": "be35332667fc65eb355875f134b25f4e5cfff8c042408b823ecf8b74e0af9d80",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

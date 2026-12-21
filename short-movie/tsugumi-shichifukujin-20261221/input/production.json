@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-shichifukujin-20261221",
+  "key": "main",
+  "requestId": "pr-tsugumi-shichifukujin-20261221-main-202612211223",
+  "requestPath": "campaigns/tsugumi-shichifukujin-20261221/production/video-main.json",
+  "productionId": "tsugumi-shichifukujin-20261221",
+  "importedAt": "2026-12-21T12:23:46.497Z"
+}

@@ -1,0 +1,250 @@
+{
+  "id": "tsugumi-shichifukujin-20261221",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.93,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+  "pronunciation": {
+    "七福神めぐり": "しちふくじんめぐり",
+    "七福神": "しちふくじん",
+    "恵比寿": "えびす",
+    "大黒天": "だいこくてん",
+    "大国主命": "おおくにぬしのみこと",
+    "弁財天": "べんざいてん",
+    "毘沙門天": "びしゃもんてん",
+    "福禄寿": "ふくろくじゅ",
+    "寿老人": "じゅろうじん",
+    "布袋": "ほてい",
+    "道教": "どうきょう",
+    "松の内": "まつのうち",
+    "唐の時代": "とうのじだい",
+    "7人": "しちにん",
+    "1人": "ひとり",
+    "女神": "めがみ"
+  },
+  "footage": {
+    "lantern": {
+      "query": "japanese shrine lantern night"
+    },
+    "sea": {
+      "query": "ocean waves sunrise"
+    },
+    "stars": {
+      "query": "night sky stars timelapse",
+      "start": 1.5
+    },
+    "torii": {
+      "query": "japanese shrine torii sunrise"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "ebisu"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "七福神で、",
+          "image": "h01.jpg",
+          "style": "heading"
+        },
+        {
+          "text": "日本生まれは、"
+        },
+        {
+          "text": "恵比寿さまだけなんです。",
+          "caption": "{恵比寿さま}\nだけなんです",
+          "image": "ebisu.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたは7人全員、言えますか？",
+          "caption": "あなたは7人全員\n言えますか？",
+          "image": "lantern.mp4"
+        },
+        {
+          "text": "3つ目に、意外な神様がいます。",
+          "caption": "{3つ目}に\n意外な神様がいます"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "ebisu"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "ひとつめ、日本。",
+          "caption": "1つ目、日本",
+          "image": "n1.jpg"
+        },
+        {
+          "text": "恵比寿さまは、",
+          "image": "sea.mp4"
+        },
+        {
+          "text": "イザナギとイザナミの子とされる、",
+          "caption": "イザナギとイザナミの\n子とされる"
+        },
+        {
+          "text": "日本の神様です。",
+          "caption": "{日本}の神様です",
+          "image": "ebisu2.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "daikoku",
+        "benten-bishamon"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "ふたつめ、インド。",
+          "caption": "2つ目、インド",
+          "image": "n2.jpg"
+        },
+        {
+          "text": "大黒天は、",
+          "image": "daikoku.jpg"
+        },
+        {
+          "text": "インドの神様と、"
+        },
+        {
+          "text": "日本の大国主命が、",
+          "caption": "日本の\n大国主命が",
+          "image": "daikoku2.jpg"
+        },
+        {
+          "text": "重なったとされます。"
+        },
+        {
+          "text": "弁財天は、",
+          "image": "benten.jpg"
+        },
+        {
+          "text": "インドの水の女神。",
+          "caption": "インドの{水の女神}"
+        },
+        {
+          "text": "毘沙門天も、",
+          "image": "bishamon.jpg"
+        },
+        {
+          "text": "インドの神様とされます。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "china",
+        "hotei"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "みっつめ、中国。",
+          "caption": "3つ目、中国",
+          "image": "n3.jpg"
+        },
+        {
+          "text": "福禄寿と寿老人は、",
+          "image": "fukuroku.jpg",
+          "caption": "福禄寿と\n寿老人は"
+        },
+        {
+          "text": "道教の神様とされます。",
+          "image": "stars.mp4",
+          "caption": "道教の\n神様とされます"
+        },
+        {
+          "text": "そして布袋さまは、",
+          "image": "hotei.jpg"
+        },
+        {
+          "text": "唐の時代に実在した、"
+        },
+        {
+          "text": "お坊さんがモデルとされます。",
+          "caption": "{お坊さん}が\nモデルとされます"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [
+        "meguri"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "七福神めぐりは、",
+          "image": "torii.mp4"
+        },
+        {
+          "text": "もともと松の内に、",
+          "caption": "もともと{松の内}に"
+        },
+        {
+          "text": "巡るのが良いとされていました。",
+          "caption": "巡るのが良いと\nされていました"
+        },
+        {
+          "text": "あなたは何人、",
+          "image": "ship.jpg"
+        },
+        {
+          "text": "言えましたか？"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "production": {
+    "campaignId": "tsugumi-shichifukujin-20261221",
+    "key": "main",
+    "requestId": "pr-tsugumi-shichifukujin-20261221-main-202612211223",
+    "generatedFrom": "allowedFacts+creative",
+    "note": "Claude が allowedFacts から書いた台本"
+  }
+}
