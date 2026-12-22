@@ -34,6 +34,7 @@ video と remotion は、**content-ops**（6セットの継続運営、`../conte
 - **制作中のファイルを上書きしない**：相手の案件（content-ops の campaign の制作フォルダ、video-director の `vd-` で始まる案件）を無断で変更・削除・prune・cleanup しない
 - **movie-trivia の共有 src の切り替え**（`node scripts/mt.mjs new|switch` は `movie-trivia/src/current*.ts` を書き換える）：切り替える前に `src/current.ts` が今どの案件を指しているか、その案件が制作中（未コミット・書き出し中）でないかを確かめる。別の司令塔の案件が制作中なら切り替えない。切り替えたら自分の作業記録（content-ops は work-log、video-director は `vd log`）に残し、書き出しが終わるまで他方は切り替えない
 - **共通コード**（remotion の core、各タイプの共有 src・テンプレート・pattern・STYLE.md・CLAUDE.md）を変えるときは、両方の司令塔の手順と既存の案件への影響を確かめ、既存の動作を変えない形を基本にする。一方が追加した共通機能を、もう一方の自動運用に組み込むのは動作確認とユーザーの承認のあと
+- **video-director の YouTube と公開後の削除**（2026-12-22 ユーザー承認）：video-director は content-ops の YouTube の部品（campaign に依存しない層）と workspace の設定・token を読み込んで、単発の動画を指定のチャンネルへ**非公開**でアップロードし、公開確認をする（content-ops の campaign・台帳・自動運用には書かない）。公開後の `vd-` 案件の削除は remotion の `video:cleanup` と同じ core を使う（`vd cleanup`。ai-drama・ai-drama-short は今の監査保管と個別承認のまま）。詳細は `../video-director/CLAUDE.md`
 - **秘密情報を記録しない**：API キー・token・支払い情報を、CLAUDE.md・文書・作業記録・案件ファイル・commit に書かない
 - **支払いが確定していない生成ジョブがあるあいだは、関係する有料の生成を止める**：どちらの司令塔からも、同じ provider・同じ種類（例：Kling・口合わせ）の有料の生成を実行しない。そのジョブの記録（生成台帳・監査記録）は消さずに残し、課金状態が確かめられるまで再送・再試行しない（`ai-drama-short/vd-lipsync-ja-test` のジョブ 01a28347 は 2026-12-18 にユーザーが fal の Credits で確かめ、生成台帳に billing-checked を記録済み。おそらく課金なしだが個別の請求は未確定のため、見積もり $0.07 は予算に数えたまま。今、未確定のジョブは無い。新たに出たら `generate status` の「unsettled」で確かめる）
 
