@@ -1,0 +1,158 @@
+{
+ "id": "space-bennu-life-trailer-20261221",
+ "voice": {
+  "speaker": 13,
+  "engine": "sbv2",
+  "model": "Kana-Giso",
+  "speakerName": "義奏 カナ",
+  "length": 0.83,
+  "credit": ""
+ },
+ "sentenceGap": 0.22,
+ "captionColor": "#c8102e",
+ "pronunciation": {
+  "一瞬": "いっしゅん",
+  "日本": "にほん",
+  "121.6グラム": "ひゃくにじゅういってんろくグラム"
+ },
+ "sentences": [
+  {
+   "kind": "hook",
+   "factIds": [
+    "found"
+   ],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "小惑星から持ち帰った砂に、",
+     "caption": "小惑星から\n持ち帰った砂に",
+     "image": "touch.mp4",
+     "attribution": [
+      "映像：NASA/Goddard/University of Arizona"
+     ]
+    },
+    {
+     "text": "体を動かす部品が入っていた。",
+     "caption": "{体を動かす部品}が\n入っていた",
+     "image": "capsule.jpg",
+     "attribution": [
+      "画像：NASA/Keegan Barber"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "factIds": [
+    "tag"
+   ],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "探査機が一瞬だけタッチして、",
+     "caption": "探査機が一瞬だけ\nタッチして",
+     "image": "cheer.mp4",
+     "attribution": [
+      "映像：NASA/Goddard"
+     ]
+    },
+    {
+     "text": "集めてきた砂です。",
+     "caption": "集めてきた砂です",
+     "image": "tray.jpg",
+     "attribution": [
+      "画像：NASA/Erika Blumenfeld & Joseph Aebersold"
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "factIds": [
+    "return"
+   ],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "持ち帰ったのは、",
+     "caption": "持ち帰ったのは",
+     "image": "team.jpg",
+     "attribution": [
+      "画像：NASA/Keegan Barber"
+     ]
+    },
+    {
+     "text": "たった121.6グラムです。",
+     "caption": "たった\n{121.6グラム}です"
+    }
+   ]
+  },
+  {
+   "kind": "fact",
+   "factIds": [
+    "japan",
+    "found"
+   ],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "見つけたのは、",
+     "caption": "見つけたのは",
+     "style": "heading",
+     "image": "stone.jpg",
+     "attribution": [
+      "画像：NASA/Erika Blumenfeld and Joseph Aebersold"
+     ]
+    },
+    {
+     "text": "日本の研究チームです。",
+     "caption": "{日本}の\n研究チームです"
+    },
+    {
+     "text": "地球の外の試料で、",
+     "caption": "地球の外の\n試料で",
+     "image": "earth.jpg",
+     "attribution": [
+      "画像：NASA"
+     ]
+    },
+    {
+     "text": "初めての発見です。",
+     "caption": "{初めて}の\n発見です"
+    }
+   ]
+  },
+  {
+   "kind": "closing",
+   "factIds": [],
+   "attribution": [],
+   "cards": [
+    {
+     "text": "いったい何が見つかったのか？",
+     "caption": "いったい何が\n見つかったのか？",
+     "image": "bennu.mp4",
+     "attribution": [
+      "映像：NASA/Goddard/University of Arizona"
+     ]
+    },
+    {
+     "text": "答えは、関連動画の本編で！",
+     "caption": "答えは\n{関連動画の本編}で！"
+    }
+   ]
+  }
+ ],
+ "frame": "full",
+ "bgm": {
+  "file": "_shared/bgm/space-calm-pad-01.wav",
+  "gainDb": -12
+ },
+ "captionAccent": "#ffe6a3",
+ "headingColor": "#1b2a5e",
+ "warnColor": "#ffe6a3",
+ "footage": {
+  "touch": {
+   "start": 1
+  }
+ }
+}

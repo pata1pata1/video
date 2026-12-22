@@ -1,0 +1,25 @@
+{
+  "mp4Sha256": "a73f61b9231f45b3bb2b901d777d76520e4995cedb08859f4cc21d5fe215af0c",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-22T07:38:34.554Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false,
+    "strongHook": true
+  },
+  "strengths": [
+    "冒頭0秒から探査機の腕がベンヌの表面にタッチする SamCam の実写（動く映像、NASA の元動画の先頭のCGアニメ約1秒は footage.touch.start=1.0 で外した）と「小惑星から持ち帰った砂に／体を動かす部品が入っていた」。宇宙の砂に体の部品という意外な一点で引く",
+    "2.3秒でユタ州の砂漠のカプセルの実写（色のある画）に切り替え、タッチの瞬間に沸く管制室の実写（動画）・持ち帰った砂・回収チーム・まだら模様の粒・地球・回るベンヌと、全カットが NASA の実物",
+    "数字は「121.6グラム」だけ。字幕は読み上げと同じ文で y540 付近の1〜2行・10字以内。締めは回るベンヌで「答えは関連動画の本編で！」"
+  ],
+  "weaknesses": [
+    "まだら模様の粒の静止画が約12.7〜16秒続く",
+    "ベンヌ・砂の画は灰色のモノトーン（実物の色）"
+  ],
+  "strongestFrame": "f01（SamCam のタッチの実写）",
+  "weakestFrame": "f08（まだら模様の粒の静止画）",
+  "visualImpactAssessment": "本物の小惑星の砂・タッチの実写と、色のある管制室・砂漠の回収・地球の実写を交互にし、何が見つかったかは言わずに本編へつなぐ予告編。灰色の実写はフレームの自動測定で実写と判定されにくいが、目視では全カットが NASA の実写・実物の写真"
+}
