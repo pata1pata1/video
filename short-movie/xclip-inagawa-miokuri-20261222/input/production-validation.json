@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-22T11:01:11.354Z",
+  "requestId": "pr-xclip-inagawa-miokuri-20261222-main-202612221039",
+  "scriptSha256": "853f29c99c4def55274bf3671e474fce3dec106730e02dfdf059b931250300eb",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-22T10:53:16.157Z",
+      "rulesVersion": "clip-v1",
+      "gate": "pass",
+      "overallQuality": 100,
+      "scores": {
+        "rights": 100,
+        "credit": 100,
+        "titleHook": 100,
+        "narrationShare": 100,
+        "subtitleReadability": 100,
+        "duration": 100,
+        "audioQuality": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "rights": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "credit": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "titleHook": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationShare": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "元の65秒から、待っているだけの約13秒と、カメラを持った通行人が画面の前を横切る1.2秒を切って44.9秒",
+        "通行人の顔（元の52.9〜57.2秒）はぼかした",
+        "誕生日祝い・誰が誰かは投稿の説明で、報道で確かめられないので『投稿によると』と伝え、映っている個人の名前・地位は言わない"
+      ],
+      "visualEvidence": null,
+      "humanComparison": null,
+      "rules": {
+        "version": "clip-v1",
+        "duration": {
+          "ideal": [
+            15,
+            60
+          ],
+          "max": 90
+        },
+        "titleAtMax": 1,
+        "narrationShare": {
+          "min": 0.1,
+          "max": 0.6,
+          "dangerMax": 0.75
+        },
+        "subtitle": {
+          "maxChars": 16
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-22T11:07:28.661Z",
+      "rulesVersion": "clip-v1",
+      "gate": "pass",
+      "overallQuality": 96,
+      "scores": {
+        "rights": 100,
+        "credit": 100,
+        "titleHook": 100,
+        "narrationShare": 71,
+        "subtitleReadability": 100,
+        "duration": 100,
+        "audioQuality": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "rights": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "credit": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "titleHook": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationShare": {
+          "score": 71,
+          "findings": [
+            "ナレーションが全体の 71%（60% まで。元の音を残す）"
+          ],
+          "fixes": [
+            "ナレーションは要所だけにし、映像の見どころでは元の音を聞かせる"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "元の65秒から、待っているだけの約13秒（元の11.5〜25.0秒）と、列の待機・カメラを持った人などの横切り（元の45.95〜54.6秒）を切って37.4秒",
+        "通行人の顔（元の54.6〜57.2秒）はぼかした",
+        "誕生日祝い・誰が誰かは投稿の説明で、報道で確かめられないので『投稿によると』『〜だそうです』と伝え、映っている個人の名前・地位は言わない",
+        "Codex の指摘（runId 20261222-195359-research-23272）で、待ちの短縮・伝聞の表現・「一斉に」→「並んだ人たちが」を直した"
+      ],
+      "visualEvidence": null,
+      "humanComparison": null,
+      "rules": {
+        "version": "clip-v1",
+        "duration": {
+          "ideal": [
+            15,
+            60
+          ],
+          "max": 90
+        },
+        "titleAtMax": 1,
+        "narrationShare": {
+          "min": 0.1,
+          "max": 0.6,
+          "dangerMax": 0.75
+        },
+        "subtitle": {
+          "maxChars": 16
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 96,
+    "scores": {
+      "rights": 100,
+      "credit": 100,
+      "titleHook": 100,
+      "narrationShare": 71,
+      "subtitleReadability": 100,
+      "duration": 100,
+      "audioQuality": 100
+    },
+    "escalation": null
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "xclip-inagawa-miokuri-20261222",
+  "template": "x-clip-narration",
+  "source": {
+    "url": "https://x.com/kiryuno/status/2134171880886272215",
+    "account": "@kiryuno",
+    "postedAt": "2026-12-19"
+  },
+  "clip": {
+    "file": "source.mp4",
+    "start": 0,
+    "end": 37.4,
+    "width": 1088,
+    "height": 1920
+  },
+  "layout": {
+    "fit": "cover",
+    "titleY": 340,
+    "titleMaxFont": 84,
+    "captionY": 1250
+  },
+  "voice": {
+    "speaker": 13,
+    "name": "雪代 香乃",
+    "engine": "sbv2",
+    "model": "Kano-Yukishiro",
+    "speakerName": "雪代 香乃",
+    "length": 0.85,
+    "credit": "",
+    "speedScale": 1.25
+  },
+  "pronunciation": {
+    "六代目": "ろくだいめ",
+    "稲川会": "いながわかい",
+    "祝った後": "いわったあと"
+  },
+  "sentences": [
+    {
+      "at": 0.2,
+      "style": "title",
+      "cards": [
+        {
+          "text": "山口組を見送る、稲川会の男たち。",
+          "caption": "山口組を見送る\n稲川会の男たち"
+        }
+      ]
+    },
+    {
+      "at": 4.4,
+      "cards": [
+        {
+          "text": "投稿によると、",
+          "caption": "投稿によると"
+        },
+        {
+          "text": "稲川会の会長の、",
+          "caption": "稲川会の\n会長の"
+        },
+        {
+          "text": "誕生日を祝った後です。",
+          "caption": "誕生日を祝った\n後です"
+        }
+      ]
+    },
+    {
+      "at": 10.6,
+      "cards": [
+        {
+          "text": "本部から出てきたのは、",
+          "caption": "本部から\n出てきたのは"
+        },
+        {
+          "text": "六代目山口組の関係者だそうです。",
+          "caption": "六代目山口組の\n関係者だそうです"
+        }
+      ]
+    },
+    {
+      "at": 21,
+      "cards": [
+        {
+          "text": "見送る側が、ずらりと並びます。",
+          "caption": "見送る側が\nずらりと並びます"
+        }
+      ]
+    },
+    {
+      "at": 28.6,
+      "cards": [
+        {
+          "text": "並んだ人たちが、頭を下げます。",
+          "caption": "並んだ人たちが\n頭を下げます"
+        }
+      ]
+    },
+    {
+      "at": 33.2,
+      "cards": [
+        {
+          "text": "この光景、",
+          "caption": "この光景"
+        },
+        {
+          "text": "あなたはどう見ますか？",
+          "caption": "あなたは\nどう見ますか？"
+        }
+      ]
+    }
+  ],
+  "lines": [],
+  "credit": "出典：X @kiryuno"
+}
