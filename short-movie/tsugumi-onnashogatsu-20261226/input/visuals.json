@@ -1,0 +1,166 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "h01.jpg",
+      "category": "footage",
+      "layout": "headline-over-photo",
+      "realness": "subject",
+      "description": "勝川春潮「浮世雪月花」の女性たち（メトロポリタン美術館、CC0）に見出し",
+      "onScreenText": [
+        "女正月"
+      ]
+    },
+    {
+      "file": "h02.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "勝川春潮「浮世雪月花」の女性の拡大（メトロポリタン美術館、CC0）",
+      "onScreenText": []
+    },
+    {
+      "file": "kitchen2.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "湯気の立つ鍋をかき混ぜる手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "moon.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲のあいだの満月（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "yuki.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "歌川広重「雪中三美人」（ミネアポリス美術館、パブリックドメイン）",
+      "onScreenText": []
+    },
+    {
+      "file": "snowshrine.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雪の降る寺社の屋根（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n1.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "お茶を持つ手に番号（Pexels、イメージ）",
+      "onScreenText": [
+        "1"
+      ]
+    },
+    {
+      "file": "tea.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ひざの上でお茶を持つ手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "plum.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "花の咲いた枝（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n2.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "小豆に番号（Pexels、イメージ）",
+      "onScreenText": [
+        "2"
+      ]
+    },
+    {
+      "file": "kitchen.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "火にかけた鍋（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "azuki.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "小豆の粒（Pexels）",
+      "onScreenText": []
+    },
+    {
+      "file": "sunrise.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "朝焼けの雲海（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n3.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "餅花の写真（旧矢箆原家住宅、パブリックドメイン）に番号",
+      "onScreenText": [
+        "3"
+      ]
+    },
+    {
+      "file": "edo.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "歌川国貞・二代広重「江戸自慢三十六興 目黒不動餅花」（国立国会図書館、パブリックドメイン）",
+      "onScreenText": []
+    },
+    {
+      "file": "mochi.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "餅花の写真（旧矢箆原家住宅、パブリックドメイン）",
+      "onScreenText": []
+    },
+    {
+      "file": "tea2.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "窓辺の茶器（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "moon2.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲を照らす満月（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-25T17:14:26.135Z",
+  "requestId": "pr-nagicho-eim1-wedding-20261226-main-202612251657",
+  "scriptSha256": "f42faa0671705f2d0cd81afd1ed92642adec97a9cb48d10828fb2861ba25e60d",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

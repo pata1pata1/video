@@ -1,0 +1,278 @@
+{
+  "id": "tsugumi-onnashogatsu-20261226",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.93,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "pronunciation": {
+    "過ごし方": "すごしかた",
+    "3つ": "みっつ",
+    "1月15日": "いちがつじゅうごにち",
+    "15日": "じゅうごにち",
+    "女正月": "おんなしょうがつ",
+    "小正月": "こしょうがつ",
+    "小豆粥": "あずきがゆ",
+    "小豆": "あずき",
+    "餅花": "もちばな",
+    "邪気": "じゃき",
+    "豊作": "ほうさく",
+    "紅白": "こうはく",
+    "何をして": "なにをして"
+  },
+  "motion": {
+    "01.png": {
+      "zoom": [
+        1,
+        1.04
+      ],
+      "panX": [
+        0,
+        0
+      ]
+    }
+  },
+  "footage": {
+    "moon": {
+      "query": "full moon night sky clouds"
+    },
+    "tea": {
+      "query": "woman hands holding tea cup window"
+    },
+    "kitchen": {
+      "query": "pot boiling on gas stove steam"
+    },
+    "snowshrine": {
+      "query": "japanese shrine snow"
+    },
+    "sunrise": {
+      "query": "sunrise mist mountains purple"
+    },
+    "porridge": {
+      "query": "red bean rice porridge bowl"
+    },
+    "candle": {
+      "query": "candle light bath relax"
+    },
+    "plum": {
+      "query": "plum blossom branch night"
+    },
+    "kitchen2": {
+      "query": "stirring steaming pot hands"
+    },
+    "tea2": {
+      "query": "tea cup window morning"
+    },
+    "moon2": {
+      "query": "full moon clouds"
+    },
+    "azuki": {
+      "query": "azuki beans"
+    }
+  },
+  "frame": "full",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "day",
+        "rest"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "女性が休む日が、",
+          "image": "h01.jpg",
+          "style": "heading"
+        },
+        {
+          "text": "お正月にあったんです。",
+          "caption": "{お正月}に\nあったんです",
+          "image": "h02.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたはお正月、",
+          "image": "kitchen.mp4"
+        },
+        {
+          "text": "ちゃんと休めましたか？"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "day",
+        "onna"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1月15日の、小正月。",
+          "caption": "1月15日の{小正月}",
+          "image": "moon.mp4"
+        },
+        {
+          "text": "女正月とも呼ばれます。",
+          "caption": "{女正月}とも\n呼ばれます"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "negirau"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "年末から忙しく働いた女性を、",
+          "caption": "年末から忙しく\n働いた女性を",
+          "image": "yuki.jpg"
+        },
+        {
+          "text": "ねぎらう日だったとされます。",
+          "caption": "{ねぎらう日}\nだったとされます",
+          "image": "snowshrine.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "過ごし方は、3つあります。",
+          "caption": "過ごし方は\n{3つ}あります",
+          "image": "edo.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "rest"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ひとつめ、休む。",
+          "caption": "1つ目、休む",
+          "image": "n1.jpg"
+        },
+        {
+          "text": "昔は女性が、",
+          "image": "tea.mp4"
+        },
+        {
+          "text": "ゆっくり休んだり、"
+        },
+        {
+          "text": "遊んだりする日でした。",
+          "image": "plum.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "gayu",
+        "red"
+      ],
+      "attribution": [
+        "考えられて"
+      ],
+      "cards": [
+        {
+          "text": "ふたつめ、小豆粥。",
+          "caption": "2つ目、小豆粥",
+          "image": "n2.jpg"
+        },
+        {
+          "text": "15日の朝に食べる習慣です。",
+          "caption": "{15日の朝}に\n食べる習慣です",
+          "image": "kitchen2.mp4"
+        },
+        {
+          "text": "小豆の赤い色は、",
+          "image": "azuki.jpg"
+        },
+        {
+          "text": "邪気を払うと、",
+          "caption": "{邪気を払う}と",
+          "image": "sunrise.mp4"
+        },
+        {
+          "text": "考えられていました。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "mochibana"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "みっつめ、餅花。",
+          "caption": "3つ目、餅花",
+          "image": "n3.jpg"
+        },
+        {
+          "text": "柳などの枝に、"
+        },
+        {
+          "text": "紅白の餅をつけて、",
+          "caption": "{紅白の餅}を\nつけて",
+          "image": "mochi.jpg"
+        },
+        {
+          "text": "豊作を願う飾りです。"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "今度の1月15日。",
+          "image": "tea2.mp4"
+        },
+        {
+          "text": "あなたは何をして休みますか？",
+          "caption": "あなたは{何をして}\n休みますか？",
+          "image": "moon2.mp4"
+        }
+      ]
+    }
+  ]
+}

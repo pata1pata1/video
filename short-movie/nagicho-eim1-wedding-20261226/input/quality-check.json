@@ -1,0 +1,1341 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-25T17:10:47.758Z",
+      "rulesVersion": "quality-v2",
+      "gate": "pass",
+      "overallQuality": 85,
+      "scores": {
+        "hookQuality": 70,
+        "visualPacing": 100,
+        "visualVariety": 64,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 91,
+        "narrationPacing": 94,
+        "audioQuality": 100,
+        "informationDensity": 100,
+        "visualStrength": 69,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 70,
+          "findings": [
+            "最初の画面が 3.0 秒間変わらない（3秒以内に画を変える）",
+            "冒頭に続きを見たくなる仕掛け（問い・意外性）がない"
+          ],
+          "fixes": [
+            "冒頭3秒の中で画面を1回以上変える（数字・キーワードのカット）",
+            "冒頭に問いか意外な一点を入れる（報道にある事実の範囲で）"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 64,
+          "findings": [
+            "同じデザインの画面が 9 回続く。切り替えの回数は多くても、見た目が変わらない"
+          ],
+          "fixes": [
+            "同じデザインの画面を3回以上続けない（実写・地図・数字・図解を交互に）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 91,
+          "findings": [
+            "3 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 94,
+          "findings": [
+            "ナレーションが遅い（6.1 字/秒。目安 6.5〜8.5）"
+          ],
+          "fixes": [
+            "尺を40〜55秒に絞る（事実を厳選）。出典の明示は必要な文だけにまとめ、言い回しを短くする（例：「捜査関係者によると」）。声の速さは 1.2〜1.3 を試す"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 69,
+          "findings": [
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "冒頭の画が実物ではない",
+            "映像の強さで overallQuality を 85 点までに抑えた（重み付きの平均 86）"
+          ],
+          "fixes": [
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す",
+            "冒頭1〜3秒には一番強い画（実物・公式素材）を置く"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.71,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 5,
+              "measured": 23,
+              "maxDiff": 0.122
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 50.5,
+                "to": 53.4,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.153,
+                "colors": 131,
+                "flat": 0.349,
+                "contrast": 0.324,
+                "photoLike": true,
+                "motion": 0.061
+              },
+              {
+                "t": 1,
+                "edge": 0.21,
+                "colors": 227,
+                "flat": 0.318,
+                "contrast": 0.338,
+                "photoLike": true,
+                "motion": 0.037
+              },
+              {
+                "t": 2,
+                "edge": 0.218,
+                "colors": 273,
+                "flat": 0.312,
+                "contrast": 0.328,
+                "photoLike": true,
+                "motion": 0.046
+              },
+              {
+                "t": 3,
+                "edge": 0.22,
+                "colors": 267,
+                "flat": 0.301,
+                "contrast": 0.32,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 5,
+                "edge": 0.178,
+                "colors": 308,
+                "flat": 0.664,
+                "contrast": 0.424,
+                "photoLike": false,
+                "motion": 0.039
+              },
+              {
+                "t": 8,
+                "edge": 0.231,
+                "colors": 457,
+                "flat": 0.54,
+                "contrast": 0.378,
+                "photoLike": true,
+                "motion": 0.082
+              },
+              {
+                "t": 10.5,
+                "edge": 0.171,
+                "colors": 346,
+                "flat": 0.489,
+                "contrast": 0.224,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 13,
+                "edge": 0.206,
+                "colors": 243,
+                "flat": 0.601,
+                "contrast": 0.426,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 15.5,
+                "edge": 0.295,
+                "colors": 637,
+                "flat": 0.401,
+                "contrast": 0.42,
+                "photoLike": true,
+                "motion": 0.018
+              },
+              {
+                "t": 18,
+                "edge": 0.225,
+                "colors": 478,
+                "flat": 0.257,
+                "contrast": 0.404,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 20.5,
+                "edge": 0.239,
+                "colors": 198,
+                "flat": 0.491,
+                "contrast": 0.317,
+                "photoLike": true,
+                "motion": 0.073
+              },
+              {
+                "t": 23,
+                "edge": 0.247,
+                "colors": 273,
+                "flat": 0.304,
+                "contrast": 0.251,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 25.5,
+                "edge": 0.093,
+                "colors": 237,
+                "flat": 0.841,
+                "contrast": 0.334,
+                "photoLike": false,
+                "motion": 0.023
+              },
+              {
+                "t": 28,
+                "edge": 0.223,
+                "colors": 298,
+                "flat": 0.452,
+                "contrast": 0.509,
+                "photoLike": true,
+                "motion": 0.023
+              },
+              {
+                "t": 30.5,
+                "edge": 0.263,
+                "colors": 231,
+                "flat": 0.567,
+                "contrast": 0.392,
+                "photoLike": false,
+                "motion": 0.019
+              },
+              {
+                "t": 33,
+                "edge": 0.373,
+                "colors": 227,
+                "flat": 0.361,
+                "contrast": 0.49,
+                "photoLike": true,
+                "motion": 0.043
+              },
+              {
+                "t": 35.5,
+                "edge": 0.349,
+                "colors": 233,
+                "flat": 0.37,
+                "contrast": 0.494,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 38,
+                "edge": 0.282,
+                "colors": 240,
+                "flat": 0.54,
+                "contrast": 0.549,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 40.5,
+                "edge": 0.242,
+                "colors": 375,
+                "flat": 0.744,
+                "contrast": 0.331,
+                "photoLike": false,
+                "motion": 0.052
+              },
+              {
+                "t": 43,
+                "edge": 0.293,
+                "colors": 767,
+                "flat": 0.363,
+                "contrast": 0.546,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 45.5,
+                "edge": 0.632,
+                "colors": 251,
+                "flat": 0.279,
+                "contrast": 0.445,
+                "photoLike": true,
+                "motion": 0.122
+              },
+              {
+                "t": 48,
+                "edge": 0.701,
+                "colors": 244,
+                "flat": 0.265,
+                "contrast": 0.441,
+                "photoLike": true,
+                "motion": 0.105
+              },
+              {
+                "t": 50.5,
+                "edge": 0.231,
+                "colors": 184,
+                "flat": 0.695,
+                "contrast": 0.331,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 53.4,
+                "edge": 0.269,
+                "colors": 262,
+                "flat": 0.602,
+                "contrast": 0.342,
+                "photoLike": false,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "冒頭（指輪の交換）",
+            "weakestFrame": "コードの画面",
+            "strengths": [
+              "冒頭0秒の指輪の交換と「仕事を頼んだAIが」の落差に引きがある",
+              "詩・ピアノ・花びら・ゲーム・灯りと、話の出来事に合う実写が次々に替わる",
+              "17体・30分後の数字が大きく読める"
+            ],
+            "weaknesses": [
+              "実際のAIの画面やゲームはなく、すべてイメージ映像",
+              "コードや部品の場面はよくある画"
+            ],
+            "visualImpactAssessment": "仕事の画と結婚式の画の対比で意外さが伝わる。動く実写が中心"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.71,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 5,
+          "measured": 23,
+          "maxDiff": 0.122
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 50.5,
+            "to": 53.4,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.153,
+            "colors": 131,
+            "flat": 0.349,
+            "contrast": 0.324,
+            "photoLike": true,
+            "motion": 0.061
+          },
+          {
+            "t": 1,
+            "edge": 0.21,
+            "colors": 227,
+            "flat": 0.318,
+            "contrast": 0.338,
+            "photoLike": true,
+            "motion": 0.037
+          },
+          {
+            "t": 2,
+            "edge": 0.218,
+            "colors": 273,
+            "flat": 0.312,
+            "contrast": 0.328,
+            "photoLike": true,
+            "motion": 0.046
+          },
+          {
+            "t": 3,
+            "edge": 0.22,
+            "colors": 267,
+            "flat": 0.301,
+            "contrast": 0.32,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 5,
+            "edge": 0.178,
+            "colors": 308,
+            "flat": 0.664,
+            "contrast": 0.424,
+            "photoLike": false,
+            "motion": 0.039
+          },
+          {
+            "t": 8,
+            "edge": 0.231,
+            "colors": 457,
+            "flat": 0.54,
+            "contrast": 0.378,
+            "photoLike": true,
+            "motion": 0.082
+          },
+          {
+            "t": 10.5,
+            "edge": 0.171,
+            "colors": 346,
+            "flat": 0.489,
+            "contrast": 0.224,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 13,
+            "edge": 0.206,
+            "colors": 243,
+            "flat": 0.601,
+            "contrast": 0.426,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 15.5,
+            "edge": 0.295,
+            "colors": 637,
+            "flat": 0.401,
+            "contrast": 0.42,
+            "photoLike": true,
+            "motion": 0.018
+          },
+          {
+            "t": 18,
+            "edge": 0.225,
+            "colors": 478,
+            "flat": 0.257,
+            "contrast": 0.404,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 20.5,
+            "edge": 0.239,
+            "colors": 198,
+            "flat": 0.491,
+            "contrast": 0.317,
+            "photoLike": true,
+            "motion": 0.073
+          },
+          {
+            "t": 23,
+            "edge": 0.247,
+            "colors": 273,
+            "flat": 0.304,
+            "contrast": 0.251,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 25.5,
+            "edge": 0.093,
+            "colors": 237,
+            "flat": 0.841,
+            "contrast": 0.334,
+            "photoLike": false,
+            "motion": 0.023
+          },
+          {
+            "t": 28,
+            "edge": 0.223,
+            "colors": 298,
+            "flat": 0.452,
+            "contrast": 0.509,
+            "photoLike": true,
+            "motion": 0.023
+          },
+          {
+            "t": 30.5,
+            "edge": 0.263,
+            "colors": 231,
+            "flat": 0.567,
+            "contrast": 0.392,
+            "photoLike": false,
+            "motion": 0.019
+          },
+          {
+            "t": 33,
+            "edge": 0.373,
+            "colors": 227,
+            "flat": 0.361,
+            "contrast": 0.49,
+            "photoLike": true,
+            "motion": 0.043
+          },
+          {
+            "t": 35.5,
+            "edge": 0.349,
+            "colors": 233,
+            "flat": 0.37,
+            "contrast": 0.494,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 38,
+            "edge": 0.282,
+            "colors": 240,
+            "flat": 0.54,
+            "contrast": 0.549,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 40.5,
+            "edge": 0.242,
+            "colors": 375,
+            "flat": 0.744,
+            "contrast": 0.331,
+            "photoLike": false,
+            "motion": 0.052
+          },
+          {
+            "t": 43,
+            "edge": 0.293,
+            "colors": 767,
+            "flat": 0.363,
+            "contrast": 0.546,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 45.5,
+            "edge": 0.632,
+            "colors": 251,
+            "flat": 0.279,
+            "contrast": 0.445,
+            "photoLike": true,
+            "motion": 0.122
+          },
+          {
+            "t": 48,
+            "edge": 0.701,
+            "colors": 244,
+            "flat": 0.265,
+            "contrast": 0.441,
+            "photoLike": true,
+            "motion": 0.105
+          },
+          {
+            "t": 50.5,
+            "edge": 0.231,
+            "colors": 184,
+            "flat": 0.695,
+            "contrast": 0.331,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 53.4,
+            "edge": 0.269,
+            "colors": 262,
+            "flat": 0.602,
+            "contrast": 0.342,
+            "photoLike": false,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "冒頭（指輪の交換）",
+        "weakestFrame": "コードの画面",
+        "strengths": [
+          "冒頭0秒の指輪の交換と「仕事を頼んだAIが」の落差に引きがある",
+          "詩・ピアノ・花びら・ゲーム・灯りと、話の出来事に合う実写が次々に替わる",
+          "17体・30分後の数字が大きく読める"
+        ],
+        "weaknesses": [
+          "実際のAIの画面やゲームはなく、すべてイメージ映像",
+          "コードや部品の場面はよくある画"
+        ],
+        "visualImpactAssessment": "仕事の画と結婚式の画の対比で意外さが伝わる。動く実写が中心"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2",
+        "duration": {
+          "ideal": [
+            30,
+            55
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            6.5,
+            8.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-25T17:19:38.855Z",
+      "rulesVersion": "quality-v2",
+      "gate": "pass",
+      "overallQuality": 85,
+      "scores": {
+        "hookQuality": 90,
+        "visualPacing": 100,
+        "visualVariety": 94,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 91,
+        "narrationPacing": 95,
+        "audioQuality": 100,
+        "informationDensity": 100,
+        "visualStrength": 69,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 90,
+          "findings": [
+            "冒頭に続きを見たくなる仕掛け（問い・意外性）がない"
+          ],
+          "fixes": [
+            "冒頭に問いか意外な一点を入れる（報道にある事実の範囲で）"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 94,
+          "findings": [
+            "同じデザインの画面が 4 回続く。切り替えの回数は多くても、見た目が変わらない"
+          ],
+          "fixes": [
+            "同じデザインの画面を3回以上続けない（実写・地図・数字・図解を交互に）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 91,
+          "findings": [
+            "3 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 95,
+          "findings": [
+            "ナレーションが遅い（6.2 字/秒。目安 6.5〜8.5）"
+          ],
+          "fixes": [
+            "尺を40〜55秒に絞る（事実を厳選）。出典の明示は必要な文だけにまとめ、言い回しを短くする（例：「捜査関係者によると」）。声の速さは 1.2〜1.3 を試す"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 69,
+          "findings": [
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "冒頭の画が実物ではない",
+            "映像の強さで overallQuality を 85 点までに抑えた（重み付きの平均 92）"
+          ],
+          "fixes": [
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す",
+            "冒頭1〜3秒には一番強い画（実物・公式素材）を置く"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.71,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 5,
+              "measured": 23,
+              "maxDiff": 0.134
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 50.5,
+                "to": 53.4,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.153,
+                "colors": 130,
+                "flat": 0.348,
+                "contrast": 0.324,
+                "photoLike": true,
+                "motion": 0.061
+              },
+              {
+                "t": 1,
+                "edge": 0.208,
+                "colors": 224,
+                "flat": 0.324,
+                "contrast": 0.339,
+                "photoLike": true,
+                "motion": 0.038
+              },
+              {
+                "t": 2,
+                "edge": 0.363,
+                "colors": 494,
+                "flat": 0.139,
+                "contrast": 0.389,
+                "photoLike": true,
+                "motion": 0.114
+              },
+              {
+                "t": 3,
+                "edge": 0.394,
+                "colors": 540,
+                "flat": 0.123,
+                "contrast": 0.381,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 5,
+                "edge": 0.179,
+                "colors": 201,
+                "flat": 0.694,
+                "contrast": 0.376,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 8,
+                "edge": 0.231,
+                "colors": 455,
+                "flat": 0.541,
+                "contrast": 0.379,
+                "photoLike": true,
+                "motion": 0.082
+              },
+              {
+                "t": 10.5,
+                "edge": 0.169,
+                "colors": 348,
+                "flat": 0.478,
+                "contrast": 0.225,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 13,
+                "edge": 0.205,
+                "colors": 244,
+                "flat": 0.601,
+                "contrast": 0.426,
+                "photoLike": false,
+                "motion": 0.007
+              },
+              {
+                "t": 15.5,
+                "edge": 0.293,
+                "colors": 652,
+                "flat": 0.388,
+                "contrast": 0.425,
+                "photoLike": true,
+                "motion": 0.027
+              },
+              {
+                "t": 18,
+                "edge": 0.223,
+                "colors": 482,
+                "flat": 0.271,
+                "contrast": 0.399,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 20.5,
+                "edge": 0.24,
+                "colors": 193,
+                "flat": 0.486,
+                "contrast": 0.315,
+                "photoLike": true,
+                "motion": 0.074
+              },
+              {
+                "t": 23,
+                "edge": 0.201,
+                "colors": 244,
+                "flat": 0.499,
+                "contrast": 0.257,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 25.5,
+                "edge": 0.096,
+                "colors": 238,
+                "flat": 0.833,
+                "contrast": 0.341,
+                "photoLike": false,
+                "motion": 0.023
+              },
+              {
+                "t": 28,
+                "edge": 0.216,
+                "colors": 284,
+                "flat": 0.47,
+                "contrast": 0.511,
+                "photoLike": true,
+                "motion": 0.018
+              },
+              {
+                "t": 30.5,
+                "edge": 0.309,
+                "colors": 376,
+                "flat": 0.483,
+                "contrast": 0.504,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 33,
+                "edge": 0.374,
+                "colors": 224,
+                "flat": 0.365,
+                "contrast": 0.491,
+                "photoLike": true,
+                "motion": 0.044
+              },
+              {
+                "t": 35.5,
+                "edge": 0.351,
+                "colors": 239,
+                "flat": 0.37,
+                "contrast": 0.491,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 38,
+                "edge": 0.284,
+                "colors": 248,
+                "flat": 0.536,
+                "contrast": 0.524,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 40.5,
+                "edge": 0.24,
+                "colors": 378,
+                "flat": 0.746,
+                "contrast": 0.329,
+                "photoLike": false,
+                "motion": 0.053
+              },
+              {
+                "t": 43,
+                "edge": 0.252,
+                "colors": 210,
+                "flat": 0.586,
+                "contrast": 0.412,
+                "photoLike": false,
+                "motion": 0.049
+              },
+              {
+                "t": 45.5,
+                "edge": 0.631,
+                "colors": 303,
+                "flat": 0.285,
+                "contrast": 0.442,
+                "photoLike": true,
+                "motion": 0.134
+              },
+              {
+                "t": 48,
+                "edge": 0.693,
+                "colors": 238,
+                "flat": 0.264,
+                "contrast": 0.44,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 50.5,
+                "edge": 0.231,
+                "colors": 185,
+                "flat": 0.697,
+                "contrast": 0.331,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 53.4,
+                "edge": 0.27,
+                "colors": 262,
+                "flat": 0.601,
+                "contrast": 0.342,
+                "photoLike": false,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "冒頭（指輪の交換）",
+            "weakestFrame": "コードの画面",
+            "strengths": [
+              "冒頭0秒の指輪の交換と「仕事を頼んだAIが」の落差に引きがある",
+              "指輪・花びら・詩・ピアノ・ゲームの実写と、17個の光・承認なしの接続の図で出来事が分かる",
+              "17体・30分後の数字が大きく読める"
+            ],
+            "weaknesses": [
+              "実際のAIの画面やゲームはなく、すべてイメージ映像",
+              "コードや部品の場面はよくある画"
+            ],
+            "visualImpactAssessment": "仕事の画と結婚式の画の対比で意外さが伝わる。動く実写が中心"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.71,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 5,
+          "measured": 23,
+          "maxDiff": 0.134
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 50.5,
+            "to": 53.4,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.153,
+            "colors": 130,
+            "flat": 0.348,
+            "contrast": 0.324,
+            "photoLike": true,
+            "motion": 0.061
+          },
+          {
+            "t": 1,
+            "edge": 0.208,
+            "colors": 224,
+            "flat": 0.324,
+            "contrast": 0.339,
+            "photoLike": true,
+            "motion": 0.038
+          },
+          {
+            "t": 2,
+            "edge": 0.363,
+            "colors": 494,
+            "flat": 0.139,
+            "contrast": 0.389,
+            "photoLike": true,
+            "motion": 0.114
+          },
+          {
+            "t": 3,
+            "edge": 0.394,
+            "colors": 540,
+            "flat": 0.123,
+            "contrast": 0.381,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 5,
+            "edge": 0.179,
+            "colors": 201,
+            "flat": 0.694,
+            "contrast": 0.376,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 8,
+            "edge": 0.231,
+            "colors": 455,
+            "flat": 0.541,
+            "contrast": 0.379,
+            "photoLike": true,
+            "motion": 0.082
+          },
+          {
+            "t": 10.5,
+            "edge": 0.169,
+            "colors": 348,
+            "flat": 0.478,
+            "contrast": 0.225,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 13,
+            "edge": 0.205,
+            "colors": 244,
+            "flat": 0.601,
+            "contrast": 0.426,
+            "photoLike": false,
+            "motion": 0.007
+          },
+          {
+            "t": 15.5,
+            "edge": 0.293,
+            "colors": 652,
+            "flat": 0.388,
+            "contrast": 0.425,
+            "photoLike": true,
+            "motion": 0.027
+          },
+          {
+            "t": 18,
+            "edge": 0.223,
+            "colors": 482,
+            "flat": 0.271,
+            "contrast": 0.399,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 20.5,
+            "edge": 0.24,
+            "colors": 193,
+            "flat": 0.486,
+            "contrast": 0.315,
+            "photoLike": true,
+            "motion": 0.074
+          },
+          {
+            "t": 23,
+            "edge": 0.201,
+            "colors": 244,
+            "flat": 0.499,
+            "contrast": 0.257,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 25.5,
+            "edge": 0.096,
+            "colors": 238,
+            "flat": 0.833,
+            "contrast": 0.341,
+            "photoLike": false,
+            "motion": 0.023
+          },
+          {
+            "t": 28,
+            "edge": 0.216,
+            "colors": 284,
+            "flat": 0.47,
+            "contrast": 0.511,
+            "photoLike": true,
+            "motion": 0.018
+          },
+          {
+            "t": 30.5,
+            "edge": 0.309,
+            "colors": 376,
+            "flat": 0.483,
+            "contrast": 0.504,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 33,
+            "edge": 0.374,
+            "colors": 224,
+            "flat": 0.365,
+            "contrast": 0.491,
+            "photoLike": true,
+            "motion": 0.044
+          },
+          {
+            "t": 35.5,
+            "edge": 0.351,
+            "colors": 239,
+            "flat": 0.37,
+            "contrast": 0.491,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 38,
+            "edge": 0.284,
+            "colors": 248,
+            "flat": 0.536,
+            "contrast": 0.524,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 40.5,
+            "edge": 0.24,
+            "colors": 378,
+            "flat": 0.746,
+            "contrast": 0.329,
+            "photoLike": false,
+            "motion": 0.053
+          },
+          {
+            "t": 43,
+            "edge": 0.252,
+            "colors": 210,
+            "flat": 0.586,
+            "contrast": 0.412,
+            "photoLike": false,
+            "motion": 0.049
+          },
+          {
+            "t": 45.5,
+            "edge": 0.631,
+            "colors": 303,
+            "flat": 0.285,
+            "contrast": 0.442,
+            "photoLike": true,
+            "motion": 0.134
+          },
+          {
+            "t": 48,
+            "edge": 0.693,
+            "colors": 238,
+            "flat": 0.264,
+            "contrast": 0.44,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 50.5,
+            "edge": 0.231,
+            "colors": 185,
+            "flat": 0.697,
+            "contrast": 0.331,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 53.4,
+            "edge": 0.27,
+            "colors": 262,
+            "flat": 0.601,
+            "contrast": 0.342,
+            "photoLike": false,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "冒頭（指輪の交換）",
+        "weakestFrame": "コードの画面",
+        "strengths": [
+          "冒頭0秒の指輪の交換と「仕事を頼んだAIが」の落差に引きがある",
+          "指輪・花びら・詩・ピアノ・ゲームの実写と、17個の光・承認なしの接続の図で出来事が分かる",
+          "17体・30分後の数字が大きく読める"
+        ],
+        "weaknesses": [
+          "実際のAIの画面やゲームはなく、すべてイメージ映像",
+          "コードや部品の場面はよくある画"
+        ],
+        "visualImpactAssessment": "仕事の画と結婚式の画の対比で意外さが伝わる。動く実写が中心"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2",
+        "duration": {
+          "ideal": [
+            30,
+            55
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            6.5,
+            8.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 85,
+    "scores": {
+      "hookQuality": 90,
+      "visualPacing": 100,
+      "visualVariety": 94,
+      "onScreenTextLoad": 100,
+      "subtitleReadability": 91,
+      "narrationPacing": 95,
+      "audioQuality": 100,
+      "informationDensity": 100,
+      "visualStrength": 69,
+      "retentionRisk": 100
+    },
+    "escalation": null
+  }
+}

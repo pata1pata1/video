@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-onnashogatsu-20261226",
+  "key": "main",
+  "requestId": "pr-tsugumi-onnashogatsu-20261226-main-202612251657",
+  "requestPath": "campaigns/tsugumi-onnashogatsu-20261226/production/video-main.json",
+  "productionId": "tsugumi-onnashogatsu-20261226",
+  "importedAt": "2026-12-25T17:00:29.309Z"
+}

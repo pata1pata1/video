@@ -1,0 +1,211 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "wedding.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "指輪を交換する手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "office.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "窓辺の机に向かう人の後ろ姿（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "chip.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "光る電子回路（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c17.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "光るデータの粒に数字",
+      "onScreenText": [
+        "17体",
+        "AIのチーム"
+      ]
+    },
+    {
+      "file": "code.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "コードの画面とキーボード（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "writing.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ノートに文字を書く手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "piano.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ピアノの楽譜と手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "server.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "光の粒が波打つデータのイメージ（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "petals.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "花びら（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "game.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "画面を見る人の後ろ姿（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "wedding2.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "重ねた手と指輪（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "crep.jpg",
+      "category": "footage",
+      "layout": "headline-over-photo",
+      "realness": "generic-real",
+      "description": "机に向かう人の後ろ姿に見出し",
+      "onScreenText": [
+        "報告書",
+        "OpenAI 公開"
+      ]
+    },
+    {
+      "file": "cmus.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "generic-real",
+      "description": "詩から小さなAIを育てて娘と呼んだ関係の図（自作）",
+      "onScreenText": [
+        "詩で育てたAI",
+        "娘"
+      ]
+    },
+    {
+      "file": "cd17.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "generic-real",
+      "description": "17体の参加を17個の光で表した図（自作）",
+      "onScreenText": []
+    },
+    {
+      "file": "cstop.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "generic-real",
+      "description": "承認なしの接続で利用が一時停止した流れの図（自作）",
+      "onScreenText": [
+        "承認なしの接続",
+        "一時停止"
+      ]
+    },
+    {
+      "file": "lake.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "夜の水辺に浮かぶ灯り（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "piano2.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ピアノを弾く手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c30.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "夜の灯りに数字",
+      "onScreenText": [
+        "約30分後"
+      ]
+    },
+    {
+      "file": "code2.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "コードの画面（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "server2.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "光るコンピューターの部品（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "cable.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ネットワークの通信を確かめる文字の画面（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "office2.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "夜にキーボードを打つ手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

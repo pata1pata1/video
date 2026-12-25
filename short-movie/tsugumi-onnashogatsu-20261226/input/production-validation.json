@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-25T17:10:16.061Z",
+  "requestId": "pr-tsugumi-onnashogatsu-20261226-main-202612251657",
+  "scriptSha256": "9bfaeb2bf3f8d81111390f4b8da1d44c4391ddea9a9244d2c6b11b0206c1622c",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}
