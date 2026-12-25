@@ -29,7 +29,12 @@
       "kind": "person",
       "aliases": [],
       "misrecognitions": [
-        "ユタティ"
+        "ユタティ",
+        "イタティ",
+        "ユータティ",
+        "イタツT",
+        "ゆえたT",
+        "ユーザーT"
       ],
       "contextHints": [],
       "matchPolicy": "auto",
@@ -270,6 +275,91 @@
       "matchPolicy": "auto",
       "source": "user-instruction",
       "addedAt": "2026-11-28T20:15:54.349Z"
+    },
+    {
+      "id": "person-abae7196",
+      "surface": "なぶみ",
+      "readings": [
+        "なぶみ"
+      ],
+      "readingConfirmed": true,
+      "kind": "person",
+      "aliases": [],
+      "misrecognitions": [
+        "ナブミ",
+        "なぷみ",
+        "ナプミ"
+      ],
+      "contextHints": [],
+      "matchPolicy": "auto",
+      "source": "user-instruction",
+      "addedAt": "2026-12-23T06:51:54.355Z"
+    },
+    {
+      "id": "person-85b6038b",
+      "surface": "USERちゃん",
+      "readings": [
+        "ゆーざーちゃん"
+      ],
+      "readingConfirmed": true,
+      "kind": "person",
+      "aliases": [],
+      "misrecognitions": [
+        "ユーザーちゃん"
+      ],
+      "contextHints": [],
+      "matchPolicy": "auto",
+      "source": "user-instruction",
+      "addedAt": "2026-12-23T06:51:54.545Z"
+    },
+    {
+      "id": "term-475bb4dc",
+      "surface": "アニマルハピネス",
+      "readings": [
+        "あにまるはぴねす"
+      ],
+      "readingConfirmed": true,
+      "kind": "term",
+      "aliases": [],
+      "misrecognitions": [],
+      "contextHints": [],
+      "matchPolicy": "auto",
+      "source": "user-instruction",
+      "addedAt": "2026-12-23T06:51:54.743Z"
+    },
+    {
+      "id": "person-6c77cd68",
+      "surface": "りおな",
+      "readings": [
+        "りおな"
+      ],
+      "readingConfirmed": true,
+      "kind": "person",
+      "aliases": [],
+      "misrecognitions": [
+        "リオナ"
+      ],
+      "contextHints": [],
+      "matchPolicy": "auto",
+      "source": "user-instruction",
+      "addedAt": "2026-12-23T06:51:54.937Z"
+    },
+    {
+      "id": "term-note",
+      "surface": "note",
+      "readings": [
+        "のーと"
+      ],
+      "readingConfirmed": true,
+      "kind": "term",
+      "aliases": [],
+      "misrecognitions": [
+        "ノート"
+      ],
+      "contextHints": [],
+      "matchPolicy": "auto",
+      "source": "user-instruction",
+      "addedAt": "2026-12-23T16:04:41.715Z"
     }
   ]
 }
