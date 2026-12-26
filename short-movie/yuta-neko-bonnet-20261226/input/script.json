@@ -1,0 +1,321 @@
+{
+  "id": "yuta-neko-bonnet-20261226",
+  "template": "x-clip-narration",
+  "live": true,
+  "source": {
+    "file": "a15.mp4",
+    "note": "本人の撮影（Google ドライブ ゆたてぃ_撮影）"
+  },
+  "clip": {
+    "file": "source.mp4",
+    "start": 0,
+    "end": 52.467,
+    "width": 1080,
+    "height": 1920
+  },
+  "layout": {
+    "fit": "cover",
+    "videoOffsetY": 370,
+    "captionY": 960,
+    "lineMaxFont": 100,
+    "lineColor": "#ffffff",
+    "lineStroke": "#cc2c20",
+    "band": {
+      "text": "車に乗る前に\nボンネットを\nコンコン",
+      "items": [
+        {
+          "start": 0,
+          "end": 4.35,
+          "video": "video/band-0.mp4"
+        },
+        {
+          "start": 4.35,
+          "end": 8.4,
+          "video": "video/band-1.mp4"
+        },
+        {
+          "start": 8.4,
+          "end": 13.3,
+          "video": "video/band-2.mp4",
+          "text": "JAFへの依頼\n1か月で83件",
+          "fontSize": 120,
+          "textColor": "#ffd400"
+        },
+        {
+          "start": 13.3,
+          "end": 16,
+          "video": "video/band-3.mp4"
+        },
+        {
+          "start": 16,
+          "end": 20.36,
+          "video": "video/band-4.mp4",
+          "text": "うち5件は\nかけた後に気づいた",
+          "fontSize": 100,
+          "textColor": "#ffd400"
+        },
+        {
+          "start": 20.36,
+          "end": 24.76,
+          "video": "video/band-5.mp4"
+        },
+        {
+          "start": 24.76,
+          "end": 28.46,
+          "video": "video/band-6.mp4"
+        },
+        {
+          "start": 28.46,
+          "end": 39.86,
+          "image": "video/band-7.png"
+        },
+        {
+          "start": 39.86,
+          "end": 43.51,
+          "video": "video/band-8.mp4"
+        },
+        {
+          "start": 43.51,
+          "end": 47.56,
+          "video": "video/band-9.mp4"
+        },
+        {
+          "start": 47.56,
+          "end": 52.46,
+          "video": "video/band-10.mp4"
+        }
+      ],
+      "top": 1308,
+      "fontSize": 84
+    }
+  },
+  "mix": {
+    "sourceGainDb": 0
+  },
+  "voice": {
+    "speaker": 3,
+    "name": "なし（本人の声だけ）",
+    "speedScale": 1
+  },
+  "pronunciation": {},
+  "sentences": [
+    {
+      "at": 0,
+      "style": "title",
+      "cards": [
+        {
+          "text": "車に乗る前にボンネットをコンコン",
+          "caption": "車に乗る前に\nボンネットを\nコンコン"
+        }
+      ]
+    }
+  ],
+  "lines": [
+    {
+      "start": 0,
+      "end": 0.99,
+      "text": "今朝あなたが"
+    },
+    {
+      "start": 0.99,
+      "end": 2.52,
+      "text": "エンジンを\nかけた車"
+    },
+    {
+      "start": 2.52,
+      "end": 3.18,
+      "text": "その中に猫が"
+    },
+    {
+      "start": 3.18,
+      "end": 4.43,
+      "text": "いたかも\nしれません"
+    },
+    {
+      "start": 4.43,
+      "end": 5.57,
+      "text": "車のエンジンの\n中に"
+    },
+    {
+      "start": 5.57,
+      "end": 6.6,
+      "text": "入り込んだ\n猫を"
+    },
+    {
+      "start": 6.6,
+      "end": 8.48,
+      "text": "助けてほしい\nという依頼が"
+    },
+    {
+      "start": 8.48,
+      "end": 9.66,
+      "text": "去年の11月"
+    },
+    {
+      "start": 9.66,
+      "end": 11.23,
+      "text": "1か月だけで"
+    },
+    {
+      "start": 11.23,
+      "end": 13.67,
+      "text": "JAFに83件も\nありました"
+    },
+    {
+      "start": 13.67,
+      "end": 14.43,
+      "text": "寒い時期は"
+    },
+    {
+      "start": 14.43,
+      "end": 16.06,
+      "text": "特に注意が\n必要です"
+    },
+    {
+      "start": 16.06,
+      "end": 18.18,
+      "text": "83件のうち\n5件は"
+    },
+    {
+      "start": 18.18,
+      "end": 19.29,
+      "text": "エンジンを\nかけてから"
+    },
+    {
+      "start": 19.29,
+      "end": 20.46,
+      "text": "気づいたそうです"
+    },
+    {
+      "start": 20.46,
+      "end": 21.02,
+      "text": "気づかずに"
+    },
+    {
+      "start": 21.02,
+      "end": 22.25,
+      "text": "エンジンを\nかけると"
+    },
+    {
+      "start": 22.25,
+      "end": 22.99,
+      "text": "猫がベルトに"
+    },
+    {
+      "start": 22.99,
+      "end": 24.86,
+      "text": "巻き込まれることが\nあります"
+    },
+    {
+      "start": 24.86,
+      "end": 26.7,
+      "text": "猫の命にも\nかかわるし"
+    },
+    {
+      "start": 26.7,
+      "end": 28.54,
+      "text": "車の故障にも\nつながります"
+    },
+    {
+      "start": 28.54,
+      "end": 29.74,
+      "text": "だから\n乗る前に"
+    },
+    {
+      "start": 29.74,
+      "end": 31.38,
+      "text": "ボンネットを\n軽く"
+    },
+    {
+      "start": 31.38,
+      "end": 32.58,
+      "text": "コンコンと\n叩く"
+    },
+    {
+      "start": 32.58,
+      "end": 33.28,
+      "text": "でも\n叩いても"
+    },
+    {
+      "start": 33.28,
+      "end": 34.83,
+      "text": "出てこない猫も\nいます"
+    },
+    {
+      "start": 34.83,
+      "end": 35.39,
+      "text": "叩いたら"
+    },
+    {
+      "start": 35.39,
+      "end": 36.51,
+      "text": "耳をすませる"
+    },
+    {
+      "start": 36.51,
+      "end": 37.77,
+      "text": "動く音がしたら"
+    },
+    {
+      "start": 37.77,
+      "end": 38.76,
+      "text": "ボンネットを\n開けて"
+    },
+    {
+      "start": 38.76,
+      "end": 39.9,
+      "text": "確かめて\nください"
+    },
+    {
+      "start": 39.9,
+      "end": 40.97,
+      "text": "たった10秒で"
+    },
+    {
+      "start": 40.97,
+      "end": 41.79,
+      "text": "1つの命が"
+    },
+    {
+      "start": 41.79,
+      "end": 43.59,
+      "text": "守られるかも\nしれない"
+    },
+    {
+      "start": 43.59,
+      "end": 44.61,
+      "text": "僕も\nこれからの"
+    },
+    {
+      "start": 44.61,
+      "end": 45.49,
+      "text": "寒い季節"
+    },
+    {
+      "start": 45.49,
+      "end": 47.03,
+      "text": "車に乗る\nときは"
+    },
+    {
+      "start": 47.03,
+      "end": 48.17,
+      "text": "やってみようと\n思います"
+    },
+    {
+      "start": 48.17,
+      "end": 49.9,
+      "text": "あなたも\n乗る前に"
+    },
+    {
+      "start": 49.9,
+      "end": 50.93,
+      "text": "ボンネット"
+    },
+    {
+      "start": 50.93,
+      "end": 52.47,
+      "text": "コンコン\nしていますか？"
+    }
+  ],
+  "credit": "出典：JAF Mate Online／映像：Pexels"
+}

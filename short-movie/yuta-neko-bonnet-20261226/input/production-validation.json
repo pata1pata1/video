@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-26T13:08:20.969Z",
+  "requestId": "pr-yuta-neko-bonnet-20261226-main-202612261230",
+  "scriptSha256": "e271e9128b7a2d0a1c3a0352b4ff83b50ef656bd2aa2408bf50bcf4204eeb29e",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

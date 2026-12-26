@@ -1,0 +1,73 @@
+[
+ {
+  "start": 0,
+  "end": 4.35,
+  "video": "band/pexels-27543031.mp4",
+  "from": 0
+ },
+ {
+  "start": 4.35,
+  "end": 8.4,
+  "video": "band/pexels-40278471.mp4",
+  "from": 0
+ },
+ {
+  "start": 8.4,
+  "end": 13.3,
+  "video": "band/pexels-40278471.mp4",
+  "from": 4.1,
+  "text": "JAFへの依頼\n1か月で83件",
+  "fontSize": 120,
+  "textColor": "#ffd400"
+ },
+ {
+  "start": 13.3,
+  "end": 16,
+  "video": "band/pexels-12128351.mp4",
+  "from": 0
+ },
+ {
+  "start": 16,
+  "end": 20.36,
+  "video": "band/pexels-6421467.mp4",
+  "from": 0,
+  "text": "うち5件は\nかけた後に気づいた",
+  "fontSize": 100,
+  "textColor": "#ffd400"
+ },
+ {
+  "start": 20.36,
+  "end": 24.76,
+  "video": "band/pexels-13464861.mp4",
+  "from": 0
+ },
+ {
+  "start": 24.76,
+  "end": 28.46,
+  "video": "band/pexels-36095650.mp4",
+  "from": 0
+ },
+ {
+  "start": 28.46,
+  "end": 39.86,
+  "image": "band/gstep.png"
+ },
+ {
+  "start": 39.86,
+  "end": 43.51,
+  "video": "band/pexels-36095650.mp4",
+  "from": 5
+ },
+ {
+  "start": 43.51,
+  "end": 47.56,
+  "video": "band/pexels-12128351.mp4",
+  "from": 4
+ },
+ {
+  "start": 47.56,
+  "end": 52.46,
+  "video": "band/pexels-27543031.mp4",
+  "from": 6
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "start": 0,
+  "end": 4.7,
+  "video": "band/pexels-33942937.mp4",
+  "from": 0
+ },
+ {
+  "start": 4.7,
+  "end": 15.7,
+  "image": "band/g25.png"
+ },
+ {
+  "start": 15.7,
+  "end": 23.95,
+  "video": "band/pexels-32538553.mp4",
+  "from": 0
+ },
+ {
+  "start": 23.95,
+  "end": 32.3,
+  "video": "band/pexels-28828935.mp4",
+  "from": 0
+ },
+ {
+  "start": 32.3,
+  "end": 36.4,
+  "video": "band/pexels-6611941.mp4",
+  "from": 0
+ },
+ {
+  "start": 36.4,
+  "end": 43,
+  "video": "band/pexels-6611941.mp4",
+  "from": 4.1,
+  "text": "警察が守った件数\n870件超",
+  "fontSize": 120,
+  "textColor": "#ffd400"
+ },
+ {
+  "start": 43,
+  "end": 47,
+  "video": "band/pexels-33942937.mp4",
+  "from": 6
+ },
+ {
+  "start": 47,
+  "end": 58,
+  "image": "band/g9110.png"
+ }
+]
