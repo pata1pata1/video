@@ -1,0 +1,24 @@
+{
+  "mp4Sha256": "7d8ed1ca2fcb96aafee560366265d990a08cffa4a0c411690c9ec0f3d64a647a",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-26T17:20:02.142Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒から、あや先生と「優しいのに」",
+    "明るい実写の笑顔が中心で、字幕が顔に重ならない",
+    "初対面と付き合ってからの逆転が字幕だけで伝わる"
+  ],
+  "weaknesses": [
+    "研究の場面のカフェは動きが少ない",
+    "画面の上の部分はぼかした背景"
+  ],
+  "strongestFrame": "庭でほほえむ女性と「いい人で終わっていませんか？」",
+  "weakestFrame": "カフェの横顔",
+  "visualImpactAssessment": "明るい人物の画が続き、本編への引きがある"
+}

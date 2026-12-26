@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-kagamibiraki-20261227",
+  "key": "main",
+  "requestId": "pr-tsugumi-kagamibiraki-20261227-main-202612261641",
+  "requestPath": "campaigns/tsugumi-kagamibiraki-20261227/production/video-main.json",
+  "productionId": "tsugumi-kagamibiraki-20261227",
+  "importedAt": "2026-12-26T16:42:00.001Z"
+}

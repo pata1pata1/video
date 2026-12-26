@@ -1,0 +1,137 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "h01.jpg",
+      "category": "footage",
+      "layout": "headline-over-photo",
+      "realness": "subject",
+      "description": "飾りつきの鏡餅（Wikimedia Commons、CC0）に見出し",
+      "onScreenText": [
+        "割る？"
+      ]
+    },
+    {
+      "file": "h02.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "みかんを載せた鏡餅（Wikimedia Commons、CC BY 2.0）",
+      "onScreenText": []
+    },
+    {
+      "file": "shrine.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "神社の提灯（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "sunrise.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "紫の朝焼けの雲海（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n1.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "紫の朝焼けに番号",
+      "onScreenText": [
+        "1"
+      ]
+    },
+    {
+      "file": "mochi1.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "扇と水引の正月の鏡餅飾り（Wikimedia Commons、パブリックドメイン）",
+      "onScreenText": []
+    },
+    {
+      "file": "n2.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "鏡開きの浮世絵に番号",
+      "onScreenText": [
+        "2"
+      ]
+    },
+    {
+      "file": "ukiyo1.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "楊洲周延「千代田之御表 鏡開き」の武家（パブリックドメイン）",
+      "onScreenText": []
+    },
+    {
+      "file": "ukiyo2.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "楊洲周延「千代田之御表 鏡開き」の膳を囲む人たち（パブリックドメイン）",
+      "onScreenText": []
+    },
+    {
+      "file": "kitchen.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "湯気の立つ鍋（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n3.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "subject",
+      "description": "鏡餅の拡大に番号",
+      "onScreenText": [
+        "3"
+      ]
+    },
+    {
+      "file": "mochi3.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "鏡餅の拡大（Wikimedia Commons、CC BY 2.0）",
+      "onScreenText": []
+    },
+    {
+      "file": "oshiruko.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "餅の入ったおしるこ（Wikimedia Commons、CC BY 2.0）",
+      "onScreenText": []
+    },
+    {
+      "file": "marumochi.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "鉢の中の手作りの餅（Wikimedia Commons、CC0）",
+      "onScreenText": []
+    },
+    {
+      "file": "moon.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "桃色の雲と月（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

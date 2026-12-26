@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-26T17:00:26.401Z",
+  "requestId": "pr-nagicho-skydive-windows-20261227-main-202612261641",
+  "scriptSha256": "fa637e8c46fd3a8db5fb71777c0ed99837c31e4a7f711ecfea7e125008640b2c",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "mp4Sha256": "39fffd501b01e21113aefc2caf186b586c21bd0007fc81818cb8ac8bdea7f90b",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-26T17:17:43.742Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒の、パソコンの前で手を離してくつろぐ人の画で「代わりに動かす」が伝わる",
+    "Plus なら週1時間・1月3日午前3時が大きく読める",
+    "始め方の3段の図が、説明の最初から出ている"
+  ],
+  "weaknesses": [
+    "実際の Skydive の画面はなく、すべてイメージ映像",
+    "文字のカードが4種類あり、後半は暗い画が続く"
+  ],
+  "strongestFrame": "冒頭（手を離してくつろぐ人）",
+  "weakestFrame": "始め方のカード（暗い背景）",
+  "visualImpactAssessment": "動く実写が中心で、条件・期限・手順だけをカードで見せている"
+}

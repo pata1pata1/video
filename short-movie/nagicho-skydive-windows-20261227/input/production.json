@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "nagicho-skydive-windows-20261227",
+  "key": "main",
+  "requestId": "pr-nagicho-skydive-windows-20261227-main-202612261641",
+  "requestPath": "campaigns/nagicho-skydive-windows-20261227/production/video-main.json",
+  "productionId": "nagicho-skydive-windows-20261227",
+  "importedAt": "2026-12-26T16:42:00.400Z"
+}

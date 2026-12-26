@@ -1,0 +1,66 @@
+{
+  "policy": "story-safe",
+  "version": 1,
+  "images": [
+    {
+      "file": "aya-up.jpg",
+      "category": "photo",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "あや先生（AI 生成の架空の講師）",
+      "onScreenText": []
+    },
+    {
+      "file": "woman.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "庭でほほえむ女性（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "listen.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "カフェで向かい合う男女（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "aya-x.jpg",
+      "category": "photo",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "あや先生 ×のポーズ",
+      "onScreenText": []
+    },
+    {
+      "file": "happy.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "笑い合うカップル（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "cafe.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ほほえむ女性（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "aya-ok.jpg",
+      "category": "photo",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "あや先生 OK のポーズ",
+      "onScreenText": []
+    }
+  ]
+}

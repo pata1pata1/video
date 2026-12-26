@@ -1,0 +1,24 @@
+{
+  "mp4Sha256": "89110eeb2ef0bbbe408657ca19c89faa7bd945d37d5b3b4e6353b37e7a353f86",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-26T17:14:09.224Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒から飾りつきの鏡餅の実物と「割る？」の大きな文字",
+    "鏡開きを描いた浮世絵が、語っている内容そのものの実物になっている",
+    "提灯・紫の朝焼け・月と雲で神秘的な世界観"
+  ],
+  "weaknesses": [
+    "朝焼けの場面は下半分が暗い",
+    "カビたお餅の場面は白い粉の餅で、説明用の画"
+  ],
+  "strongestFrame": "冒頭（鏡餅と「割る？」）",
+  "weakestFrame": "8秒台の暗い朝焼け",
+  "visualImpactAssessment": "鏡餅・浮世絵・おしるこの実物が主役で、色に引きがある"
+}

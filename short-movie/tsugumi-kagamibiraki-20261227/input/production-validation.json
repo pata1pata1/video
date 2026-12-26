@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-26T16:53:26.418Z",
+  "requestId": "pr-tsugumi-kagamibiraki-20261227-main-202612261641",
+  "scriptSha256": "6fca7689ed08e45557a21902af11f4786c5216ef5aa9cd9cd89534d6c39960b6",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

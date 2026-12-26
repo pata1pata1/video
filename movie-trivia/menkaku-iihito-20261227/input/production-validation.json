@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-12-26T16:51:25.827Z",
+  "requestId": "pr-menkaku-iihito-20261227-main-202612261641",
+  "scriptSha256": "d232ec7ef25b0c5364ea23a9b6ce6cbcb567266ebd1f9218503a95556856c36f",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

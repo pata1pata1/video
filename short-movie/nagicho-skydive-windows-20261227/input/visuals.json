@@ -1,0 +1,145 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "relax.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ノートパソコンの前で手を休める人（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "typing.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "2画面のパソコンを使う人（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c1.jpg",
+      "category": "footage",
+      "layout": "headline-over-photo",
+      "realness": "generic-real",
+      "description": "ノートパソコンの写真に機能名",
+      "onScreenText": [
+        "Skydive"
+      ]
+    },
+    {
+      "file": "desk.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "文字の並ぶノートパソコン（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "voice.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "パソコンに話しかける人（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "multi.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "大きな画面のパソコン作業（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "mouse.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "マウスとキーボードを使う手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "email.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ノートパソコンの画面を見る人（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c2.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "2画面のパソコンに数字",
+      "onScreenText": [
+        "週1時間"
+      ]
+    },
+    {
+      "file": "c3.jpg",
+      "category": "footage",
+      "layout": "number-closeup",
+      "realness": "generic-real",
+      "description": "目覚まし時計に期限",
+      "onScreenText": [
+        "1月3日"
+      ]
+    },
+    {
+      "file": "clock.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "目覚まし時計（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "night.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "夜の机でパソコンを使う人（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c4.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "generic-real",
+      "description": "開き方の順番",
+      "onScreenText": [
+        "Skydive"
+      ]
+    },
+    {
+      "file": "lock.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ノートパソコンを使う手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c5.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "generic-real",
+      "description": "頼む→クリック・入力→代わりに進む、の流れ",
+      "onScreenText": [
+        "頼む"
+      ]
+    }
+  ]
+}

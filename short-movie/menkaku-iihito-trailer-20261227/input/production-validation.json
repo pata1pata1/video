@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-26T17:14:08.412Z",
+  "requestId": "pr-menkaku-iihito-20261227-trailer-202612261641",
+  "scriptSha256": "b24d737abcae653e278ee299836690cf624be8cb5ca6e8803897da9de662eab3",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：why・special・nice"
+    ],
+    "blockingWarnings": []
+  }
+}

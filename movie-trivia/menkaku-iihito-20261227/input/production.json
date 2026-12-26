@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "menkaku-iihito-20261227",
+  "key": "main",
+  "requestId": "pr-menkaku-iihito-20261227-main-202612261641",
+  "requestPath": "campaigns/menkaku-iihito-20261227/production/video-main.json",
+  "productionId": "menkaku-iihito-20261227",
+  "pattern": "pattern-05",
+  "importedAt": "2026-12-26T16:42:01.322Z"
+}

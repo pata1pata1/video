@@ -1,0 +1,251 @@
+{
+  "id": "nagicho-skydive-windows-20261227",
+  "voice": {
+    "speaker": 11,
+    "name": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "speakerName": "JVNV 男性1",
+    "length": 0.77,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+    "speedScale": 1.25
+  },
+  "frame": "full",
+  "sentenceGap": 0.22,
+  "captionColor": "#1d4ed8",
+  "captionAccent": "#4de3ff",
+  "headingColor": "#0b5cff",
+  "warnColor": "#4de3ff",
+  "bgm": {
+    "file": "_shared/bgm/nagicho-calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+  "pronunciation": {
+    "ChatGPT": "チャットジーピーティー",
+    "OpenAI": "オープンエーアイ",
+    "Skydive": "スカイダイブ",
+    "Windows": "ウィンドウズ",
+    "12月18日": "じゅうにがつじゅうはちにち",
+    "1月3日": "いちがつみっか",
+    "午前3時": "ごぜんさんじ",
+    "Plus": "プラス",
+    "3,000円": "さんぜんえん",
+    "1時間": "いちじかん",
+    "何を": "なにを",
+    "Pro": "プロ"
+  },
+  "footage": {
+    "typing": {
+      "query": "laptop keyboard typing close up"
+    },
+    "voice": {
+      "query": "woman talking to laptop desk"
+    },
+    "mouse": {
+      "query": "computer mouse hand click"
+    },
+    "desk": {
+      "query": "windows laptop office desk screen"
+    },
+    "clock": {
+      "query": "clock night midnight"
+    },
+    "multi": {
+      "query": "multiple monitors office work"
+    },
+    "relax": {
+      "query": "man relaxing coffee office laptop"
+    },
+    "lock": {
+      "query": "laptop security hands"
+    },
+    "night": {
+      "query": "laptop night home"
+    },
+    "email": {
+      "query": "person using laptop scrolling"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "do"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ChatGPTが、",
+          "image": "relax.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "パソコンを代わりに動かします。",
+          "caption": "パソコンを\n{代わりに}動かします",
+          "image": "typing.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "win"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "機能の名前は、Skydive。",
+          "caption": "機能の名前は\n{Skydive}",
+          "image": "c1.jpg"
+        },
+        {
+          "text": "12月18日に、",
+          "caption": "12月18日に",
+          "image": "desk.mp4"
+        },
+        {
+          "text": "Windowsでも、",
+          "caption": "{Windows}でも"
+        },
+        {
+          "text": "始まりました。"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "do"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "声か文字で頼むと、",
+          "caption": "声か文字で\n頼むと",
+          "image": "voice.mp4"
+        },
+        {
+          "text": "画面を見ながら、",
+          "caption": "画面を\n見ながら",
+          "image": "c5.jpg"
+        },
+        {
+          "text": "クリックも、文字入力も、",
+          "caption": "クリックも\n文字入力も",
+          "image": "mouse.mp4"
+        },
+        {
+          "text": "代わりにやってくれます。",
+          "caption": "{代わりに}\nやってくれます"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "promo",
+        "plans"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "しかも今だけ、",
+          "caption": "しかも{今だけ}",
+          "image": "email.mp4"
+        },
+        {
+          "text": "月3,000円のPlusでも、",
+          "caption": "月3,000円の\n{Plus}でも",
+          "image": "c2.jpg"
+        },
+        {
+          "text": "週に1時間まで使えます。",
+          "caption": "{週に1時間}まで\n使えます"
+        },
+        {
+          "text": "普段は、もっと高いプランが対象です。",
+          "caption": "普段はもっと\n高いプランが対象です",
+          "image": "multi.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "promo"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "期限は、1月3日の午前3時。",
+          "caption": "期限は1月3日の\n{午前3時}",
+          "image": "c3.jpg"
+        },
+        {
+          "text": "無料プランは、対象外です。",
+          "caption": "無料プランは\n{対象外}です",
+          "image": "clock.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "start"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "始め方は、アプリを開いて、",
+          "caption": "始め方は\nアプリを開いて",
+          "image": "c4.jpg"
+        },
+        {
+          "text": "横のメニューの下にある、",
+          "caption": "横のメニューの\n下にある"
+        },
+        {
+          "text": "Skydiveを選ぶだけ。",
+          "caption": "{Skydive}を\n選ぶだけ"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "permit"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "画面を見せる許可が必要で、",
+          "caption": "画面を見せる\n{許可}が必要で",
+          "image": "lock.mp4"
+        },
+        {
+          "text": "いつでも止められます。",
+          "caption": "いつでも\n止められます",
+          "image": "night.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたなら、",
+          "caption": "あなたなら",
+          "image": "relax.mp4"
+        },
+        {
+          "text": "どんな仕事を任せますか？",
+          "caption": "{どんな仕事}を\n任せますか？"
+        }
+      ]
+    }
+  ],
+  "motion": {}
+}

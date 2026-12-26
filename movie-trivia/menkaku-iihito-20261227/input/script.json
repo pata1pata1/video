@@ -1,0 +1,428 @@
+{
+  "id": "menkaku-iihito-20261227",
+  "pattern": "pattern-05",
+  "title": "優しいのに「いい人」で終わる男性へ 女性が惹かれる優しさの違い",
+  "titleTop": "（サムネイル・説明用の小見出し）",
+  "titleMain": "（番組名に使う短いタイトル）",
+  "titleSub": "（補足の一言）",
+  "program": "（ヘッダーの番組名。例：〇〇界隈 逮捕者まとめ）",
+  "asOf": "（ヘッダー右。例：2026年11月16日時点）",
+  "pronunciation": {
+    "2014年": "にせんじゅうよねん",
+    "2016年": "にせんじゅうろくねん",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "3つ": "みっつ",
+    "100組": "ひゃくくみ",
+    "初対面": "しょたいめん",
+    "惹かれる": "ひかれる"
+  },
+  "media": {
+    "cafe": {
+      "query": "asian woman smiling cafe date"
+    },
+    "listen": {
+      "query": "asian couple talking cafe table"
+    },
+    "doubt": {
+      "query": "asian woman thinking looking away"
+    },
+    "happy": {
+      "query": "asian couple laughing together bright"
+    },
+    "walk": {
+      "query": "asian couple walking city daytime"
+    },
+    "woman": {
+      "query": "beautiful asian woman smiling portrait"
+    },
+    "drink": {
+      "query": "asian man giving coffee to woman"
+    },
+    "listen2": {
+      "query": "asian couple restaurant dinner smiling"
+    },
+    "woman2": {
+      "query": "asian woman happy smiling outdoors"
+    }
+  },
+  "roster": [
+    {
+      "id": "p1",
+      "date": "2024.03",
+      "name": "（通称）",
+      "role": "（立場。例：BreakingDown 出場）",
+      "charge": "（容疑）",
+      "status": "dropped",
+      "result": "（その後。例：不起訴）",
+      "source": "（報道機関）"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "text": "研究では、初対面だと、親身な優しさは女性に響きにくかったんです。",
+          "kind": "hook",
+          "factIds": [
+            "first"
+          ],
+          "visual": {
+            "footage": "b-hook",
+            "headline": {
+              "title": "いい人で終わる理由"
+            }
+          }
+        },
+        {
+          "id": "o2",
+          "text": "今日も女性の心理、教えちゃいます。これを知って、モテる男になってね。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "woman"
+          }
+        },
+        {
+          "id": "o3",
+          "text": "優しいのに、いい人で終わる。その理由は、順番にあるの。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "b-host"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c0",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "初対面で起きること",
+      "lines": [
+        {
+          "id": "c0a",
+          "text": "2014年の心理学の研究で、初めて会う男女に話をしてもらいました。",
+          "kind": "fact",
+          "factIds": [
+            "first"
+          ],
+          "visual": {
+            "footage": "listen"
+          }
+        },
+        {
+          "id": "c0b",
+          "text": "研究では、男性は、親身に聞いてくれた女性を、より魅力的に感じたの。",
+          "kind": "fact",
+          "factIds": [
+            "first"
+          ],
+          "visual": {
+            "footage": "b-men"
+          }
+        },
+        {
+          "id": "c0c",
+          "text": "ところが女性は、親身な男性を、より魅力的とは感じなかった。そういう研究結果でした。",
+          "kind": "fact",
+          "factIds": [
+            "first"
+          ],
+          "visual": {
+            "footage": "b-women"
+          }
+        },
+        {
+          "id": "c0d",
+          "text": "がっかりしないで。優しさが嫌われた、という話じゃないからね。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "b-ok"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "女性はどう受け取る？",
+      "lines": [
+        {
+          "id": "c1a",
+          "text": "実は、はっきりした理由は、まだ分かっていません。",
+          "kind": "fact",
+          "factIds": [
+            "why"
+          ],
+          "visual": {
+            "footage": "doubt"
+          }
+        },
+        {
+          "id": "c1b",
+          "text": "研究者によると、何か狙っているのかな、と感じる女性もいれば、",
+          "kind": "fact",
+          "factIds": [
+            "why"
+          ],
+          "visual": {
+            "footage": "b-think"
+          }
+        },
+        {
+          "id": "c1c",
+          "text": "長く付き合う相手として、温かい人だと感じる女性もいます。",
+          "kind": "fact",
+          "factIds": [
+            "why"
+          ],
+          "visual": {
+            "footage": "cafe"
+          }
+        },
+        {
+          "id": "c1d",
+          "text": "会ったばかりで尽くされると、どうして私に？って、考えちゃう人もいるのよ。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "b-think2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "付き合うと逆になる",
+      "lines": [
+        {
+          "id": "c2a",
+          "text": "でもね、ここからが大事。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "b-up"
+          }
+        },
+        {
+          "id": "c2b",
+          "text": "2016年の研究で、付き合っているカップルを調べると、話が変わります。",
+          "kind": "fact",
+          "factIds": [
+            "couple"
+          ],
+          "visual": {
+            "footage": "walk"
+          }
+        },
+        {
+          "id": "c2c",
+          "text": "この研究では、相手が親身だと、惹かれる気持ちが高まる。しかも、影響は女性のほうが強かったんです。",
+          "kind": "fact",
+          "factIds": [
+            "couple"
+          ],
+          "visual": {
+            "footage": "b-reverse"
+          }
+        },
+        {
+          "id": "c2d",
+          "text": "カギは、自分は特別だ、と感じられること。",
+          "kind": "fact",
+          "factIds": [
+            "special"
+          ],
+          "visual": {
+            "footage": "happy"
+          }
+        },
+        {
+          "id": "c2e",
+          "text": "ただのいい人は、相手が誰でも同じ優しさ、になりがちなんです。",
+          "kind": "fact",
+          "factIds": [
+            "nice"
+          ],
+          "visual": {
+            "footage": "b-same"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "いい人で終わらないコツ3つ",
+      "lines": [
+        {
+          "id": "c3a",
+          "text": "じゃあ、どうすればいい？コツを3つ、教えるね。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "b-three"
+          }
+        },
+        {
+          "id": "c3b",
+          "text": "1つ目。最初は、尽くすより楽しむ。初めて会う日は、一緒に笑えたら十分よ。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "b-t1"
+          }
+        },
+        {
+          "id": "c3c",
+          "text": "プレゼントや送り迎えは、仲良くなってからで大丈夫。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "drink"
+          }
+        },
+        {
+          "id": "c3d",
+          "text": "2つ目。前に聞いた話を、覚えておく。この前の試験、どうだった？って聞かれると、うれしいの。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "b-t2"
+          }
+        },
+        {
+          "id": "c3e",
+          "text": "3つ目。何でもいいよ、で終わらせない。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "b-t3"
+          }
+        },
+        {
+          "id": "c3f",
+          "text": "辛いの好きだったよね、この店どう？って言われたら、私のことを見てくれてるって感じます。",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "listen2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e1",
+          "text": "優しさは、やめなくていいの。誰にでも、から、あなただけに、へ。",
+          "kind": "closing",
+          "factIds": [
+            "special"
+          ],
+          "visual": {
+            "footage": "b-end"
+          }
+        },
+        {
+          "id": "e2",
+          "text": "あなたは、いい人だねって言われたこと、ありますか？コメントで教えてね。",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "b-q",
+            "headline": {
+              "title": "言われたことある？"
+            }
+          }
+        },
+        {
+          "id": "e3",
+          "text": "チャンネル登録もしてくれると、うれしいです。",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "woman2"
+          }
+        }
+      ]
+    }
+  ],
+  "thumbnails": [],
+  "voice": {
+    "engine": "sbv2",
+    "model": "hamuko",
+    "speakerName": "はむ子",
+    "length": 0.85,
+    "credit": "",
+    "speaker": 13,
+    "speedScale": 1.15
+  },
+  "bgm": {
+    "file": "bgm/menkaku-bright-pad-01.wav",
+    "belowVoiceDb": 12
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "hideIllustrativeNotice": true,
+  "sfx": [
+    {
+      "sound": "menkaku/quiz-chime",
+      "line": "o1"
+    },
+    {
+      "sound": "menkaku/answer-ding",
+      "line": "c0c"
+    },
+    {
+      "sound": "menkaku/pop-soft",
+      "line": "c1b"
+    },
+    {
+      "sound": "menkaku/bell-warm",
+      "line": "c2c"
+    },
+    {
+      "sound": "menkaku/answer-ding",
+      "line": "c3b"
+    },
+    {
+      "sound": "menkaku/answer-ding",
+      "line": "c3d"
+    },
+    {
+      "sound": "menkaku/answer-ding",
+      "line": "c3e"
+    },
+    {
+      "sound": "menkaku/bell-warm",
+      "line": "e1"
+    },
+    {
+      "sound": "menkaku/whoosh-light",
+      "scene": "c1"
+    },
+    {
+      "sound": "menkaku/whoosh-light",
+      "scene": "c2"
+    },
+    {
+      "sound": "menkaku/whoosh-light",
+      "scene": "c3"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "tsugumi-kagamibiraki-20261227",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.93,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+  "pronunciation": {
+    "鏡餅": "かがみもち",
+    "鏡開き": "かがみびらき",
+    "1月11日": "いちがつじゅういちにち",
+    "末広がり": "すえひろがり",
+    "切腹": "せっぷく",
+    "木づち": "きづち",
+    "年神様": "としがみさま",
+    "無病息災": "むびょうそくさい",
+    "お餅": "おもち",
+    "開く": "ひらく",
+    "3つ": "みっつ",
+    "今年": "ことし",
+    "何に": "なにに",
+    "刃物": "はもの"
+  },
+  "footage": {
+    "sunrise": {
+      "query": "sunrise mist mountains purple"
+    },
+    "shrine": {
+      "query": "japanese shrine morning light"
+    },
+    "kitchen": {
+      "query": "steam pot kitchen hands"
+    },
+    "moon": {
+      "query": "full moon night clouds"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "word"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "鏡餅を、割る。",
+          "image": "h01.jpg",
+          "style": "heading"
+        },
+        {
+          "text": "実は、言ってはいけない言葉です。",
+          "caption": "実は\n{言ってはいけない}\n言葉です",
+          "image": "h02.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "day"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1月11日は、鏡開き。",
+          "caption": "1月11日は{鏡開き}",
+          "image": "shrine.mp4"
+        },
+        {
+          "text": "地域で日は違います。"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "避けたいことは、3つあります。",
+          "caption": "避けたいことは\n{3つ}あります",
+          "image": "sunrise.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "word"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "ひとつめ、割ると言うこと。",
+          "caption": "1つ目\n割ると言うこと",
+          "image": "n1.jpg"
+        },
+        {
+          "text": "割るは、縁起が悪いとされ、",
+          "caption": "割るは\n縁起が悪いとされ",
+          "image": "mochi1.jpg"
+        },
+        {
+          "text": "末広がりの、",
+          "caption": "末広がりの"
+        },
+        {
+          "text": "開くと言います。",
+          "caption": "{開く}と言います"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "blade"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "ふたつめ、刃物で切ること。",
+          "caption": "2つ目\n刃物で切ること",
+          "image": "n2.jpg"
+        },
+        {
+          "text": "切腹を思わせるので、",
+          "caption": "{切腹}を\n思わせるので",
+          "image": "ukiyo1.jpg"
+        },
+        {
+          "text": "避けるとされます。"
+        },
+        {
+          "text": "使うのは、木づちか手です。",
+          "caption": "使うのは\n{木づち}か手です",
+          "image": "ukiyo2.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "soft"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "硬いお餅は、",
+          "caption": "硬いお餅は",
+          "image": "kitchen.mp4"
+        },
+        {
+          "text": "半日ほど水につけて、",
+          "caption": "半日ほど\n水につけて"
+        },
+        {
+          "text": "レンジで温めると、"
+        },
+        {
+          "text": "手でちぎれます。",
+          "caption": "{手で}ちぎれます"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "eat"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "みっつめ、かけらを捨てること。",
+          "caption": "3つ目\nかけらを捨てること",
+          "image": "n3.jpg"
+        },
+        {
+          "text": "お餅には、",
+          "caption": "お餅には",
+          "image": "mochi3.jpg"
+        },
+        {
+          "text": "年神様の力が宿るとされます。",
+          "caption": "{年神様の力}が\n宿るとされます"
+        },
+        {
+          "text": "小さなかけらも食べて、",
+          "caption": "小さなかけらも\n食べて",
+          "image": "oshiruko.jpg"
+        },
+        {
+          "text": "無病息災を願うんです。",
+          "caption": "{無病息災}を\n願うんです"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "mold"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ただ、カビたお餅は、",
+          "caption": "ただ\nカビたお餅は",
+          "image": "marumochi.jpg"
+        },
+        {
+          "text": "無理に食べないでくださいね。",
+          "caption": "{無理に食べないで}\nくださいね"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "今年の鏡餅、",
+          "caption": "今年の鏡餅",
+          "image": "moon.mp4"
+        },
+        {
+          "text": "あなたは何にして食べますか？",
+          "caption": "あなたは{何にして}\n食べますか？"
+        }
+      ]
+    }
+  ],
+  "motion": {}
+}

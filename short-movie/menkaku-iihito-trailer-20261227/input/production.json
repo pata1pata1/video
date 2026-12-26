@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "menkaku-iihito-20261227",
+  "key": "trailer",
+  "requestId": "pr-menkaku-iihito-20261227-trailer-202612261641",
+  "requestPath": "campaigns/menkaku-iihito-20261227/production/video-trailer.json",
+  "productionId": "menkaku-iihito-trailer-20261227",
+  "importedAt": "2026-12-26T16:42:00.799Z"
+}

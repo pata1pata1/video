@@ -1,0 +1,120 @@
+{
+  "id": "menkaku-iihito-trailer-20261227",
+  "frame": "full",
+  "caption": "top",
+  "voice": {
+    "engine": "sbv2",
+    "model": "hamuko",
+    "speakerName": "はむ子",
+    "length": 0.85,
+    "credit": "",
+    "speaker": 13,
+    "speedScale": 1.12
+  },
+  "sentenceGap": 0.35,
+  "captionColor": "#7a1631",
+  "captionAccent": "#f0c27a",
+  "headingColor": "#7a1631",
+  "warnColor": "#f0c27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/menkaku-bright-pad-01.wav",
+    "gainDb": -12
+  },
+  "pronunciation": {
+    "初対面": "しょたいめん",
+    "3つ": "みっつ",
+    "惹かれる": "ひかれる"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "優しいのに、",
+          "caption": "優しいのに",
+          "image": "aya-up.jpg",
+          "style": "heading"
+        },
+        {
+          "text": "いい人で、終わっていませんか？",
+          "caption": "{いい人}で\n終わっていませんか？",
+          "image": "woman.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "first"
+      ],
+      "attribution": [
+        "研究"
+      ],
+      "cards": [
+        {
+          "text": "ある研究では、",
+          "caption": "ある研究では",
+          "image": "listen.mp4"
+        },
+        {
+          "text": "初対面だと、",
+          "caption": "{初対面}だと"
+        },
+        {
+          "text": "女性は親身な男性を、",
+          "caption": "女性は\n親身な男性を",
+          "image": "aya-x.jpg"
+        },
+        {
+          "text": "より魅力的とは、",
+          "caption": "より魅力的とは"
+        },
+        {
+          "text": "感じませんでした。",
+          "caption": "{感じません}\nでした"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "couple"
+      ],
+      "attribution": [
+        "研究"
+      ],
+      "cards": [
+        {
+          "text": "でも別の研究では、",
+          "caption": "でも\n別の研究では",
+          "image": "happy.mp4"
+        },
+        {
+          "text": "付き合うと、逆になるんです。",
+          "caption": "付き合うと\n{逆になる}んです"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "いい人で終わらないコツ3つは、",
+          "caption": "いい人で終わらない\n{コツ3つ}は",
+          "image": "cafe.mp4"
+        },
+        {
+          "text": "本編で教えるね。",
+          "caption": "{本編}で教えるね",
+          "image": "aya-ok.jpg"
+        }
+      ]
+    }
+  ],
+  "motion": {}
+}

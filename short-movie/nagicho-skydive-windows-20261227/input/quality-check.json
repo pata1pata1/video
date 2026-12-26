@@ -1,0 +1,1148 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-26T16:57:35.536Z",
+      "rulesVersion": "quality-v2",
+      "gate": "pass",
+      "overallQuality": 85,
+      "scores": {
+        "hookQuality": 90,
+        "visualPacing": 100,
+        "visualVariety": 88,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 85,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 100,
+        "visualStrength": 69,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 90,
+          "findings": [
+            "冒頭に続きを見たくなる仕掛け（問い・意外性）がない"
+          ],
+          "fixes": [
+            "冒頭に問いか意外な一点を入れる（報道にある事実の範囲で）"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 88,
+          "findings": [
+            "同じデザインの画面が 5 回続く。切り替えの回数は多くても、見た目が変わらない"
+          ],
+          "fixes": [
+            "同じデザインの画面を3回以上続けない（実写・地図・数字・図解を交互に）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 85,
+          "findings": [
+            "5 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 69,
+          "findings": [
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "冒頭の画が実物ではない",
+            "映像の強さで overallQuality を 85 点までに抑えた（重み付きの平均 91）"
+          ],
+          "fixes": [
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す",
+            "冒頭1〜3秒には一番強い画（実物・公式素材）を置く"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.68,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 4,
+              "measured": 18,
+              "maxDiff": 0.074
+            },
+            "repeatedVisualPatterns": [],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.185,
+                "colors": 147,
+                "flat": 0.412,
+                "contrast": 0.458,
+                "photoLike": true,
+                "motion": 0.074
+              },
+              {
+                "t": 1,
+                "edge": 0.23,
+                "colors": 217,
+                "flat": 0.443,
+                "contrast": 0.479,
+                "photoLike": true,
+                "motion": 0.04
+              },
+              {
+                "t": 2,
+                "edge": 0.256,
+                "colors": 368,
+                "flat": 0.374,
+                "contrast": 0.358,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 3,
+                "edge": 0.249,
+                "colors": 339,
+                "flat": 0.367,
+                "contrast": 0.365,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 5,
+                "edge": 0.2,
+                "colors": 286,
+                "flat": 0.685,
+                "contrast": 0.376,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 8,
+                "edge": 0.273,
+                "colors": 333,
+                "flat": 0.415,
+                "contrast": 0.345,
+                "photoLike": true,
+                "motion": 0.024
+              },
+              {
+                "t": 10.5,
+                "edge": 0.239,
+                "colors": 258,
+                "flat": 0.341,
+                "contrast": 0.333,
+                "photoLike": true,
+                "motion": 0.026
+              },
+              {
+                "t": 13,
+                "edge": 0.14,
+                "colors": 140,
+                "flat": 0.692,
+                "contrast": 0.288,
+                "photoLike": false,
+                "motion": 0.017
+              },
+              {
+                "t": 15.5,
+                "edge": 0.17,
+                "colors": 234,
+                "flat": 0.639,
+                "contrast": 0.313,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.469,
+                "colors": 450,
+                "flat": 0.238,
+                "contrast": 0.398,
+                "photoLike": true,
+                "motion": 0.062
+              },
+              {
+                "t": 20.5,
+                "edge": 0.441,
+                "colors": 388,
+                "flat": 0.23,
+                "contrast": 0.425,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 23,
+                "edge": 0.207,
+                "colors": 304,
+                "flat": 0.625,
+                "contrast": 0.395,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 25.5,
+                "edge": 0.258,
+                "colors": 264,
+                "flat": 0.705,
+                "contrast": 0.445,
+                "photoLike": false,
+                "motion": 0.009
+              },
+              {
+                "t": 28,
+                "edge": 0.312,
+                "colors": 214,
+                "flat": 0.696,
+                "contrast": 0.525,
+                "photoLike": false,
+                "motion": 0.04
+              },
+              {
+                "t": 30.5,
+                "edge": 0.326,
+                "colors": 332,
+                "flat": 0.263,
+                "contrast": 0.429,
+                "photoLike": true,
+                "motion": 0.04
+              },
+              {
+                "t": 33,
+                "edge": 0.328,
+                "colors": 334,
+                "flat": 0.284,
+                "contrast": 0.435,
+                "photoLike": true,
+                "motion": 0.063
+              },
+              {
+                "t": 35.5,
+                "edge": 0.284,
+                "colors": 261,
+                "flat": 0.454,
+                "contrast": 0.448,
+                "photoLike": true,
+                "motion": 0.061
+              },
+              {
+                "t": 38,
+                "edge": 0.296,
+                "colors": 224,
+                "flat": 0.426,
+                "contrast": 0.43,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 40.13,
+                "edge": 0.243,
+                "colors": 290,
+                "flat": 0.454,
+                "contrast": 0.461,
+                "photoLike": true,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "冒頭（手を離してくつろぐ人）",
+            "weakestFrame": "期限のカード（暗い時計）",
+            "strengths": [
+              "冒頭0秒の、パソコンの前で手を離してくつろぐ人の画で「代わりに動かす」が伝わる",
+              "週1時間・1月3日午前3時が大きく読める",
+              "話しかける人・マウス・キーボードと、語っている動作の実写が続く"
+            ],
+            "weaknesses": [
+              "実際の Skydive の画面はなく、すべてイメージ映像",
+              "18〜26秒は文字のカードが2枚続く"
+            ],
+            "visualImpactAssessment": "動く実写が中心で、期限と条件の数字だけをカードで見せている"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.68,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 4,
+          "measured": 18,
+          "maxDiff": 0.074
+        },
+        "repeatedVisualPatterns": [],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.185,
+            "colors": 147,
+            "flat": 0.412,
+            "contrast": 0.458,
+            "photoLike": true,
+            "motion": 0.074
+          },
+          {
+            "t": 1,
+            "edge": 0.23,
+            "colors": 217,
+            "flat": 0.443,
+            "contrast": 0.479,
+            "photoLike": true,
+            "motion": 0.04
+          },
+          {
+            "t": 2,
+            "edge": 0.256,
+            "colors": 368,
+            "flat": 0.374,
+            "contrast": 0.358,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 3,
+            "edge": 0.249,
+            "colors": 339,
+            "flat": 0.367,
+            "contrast": 0.365,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 5,
+            "edge": 0.2,
+            "colors": 286,
+            "flat": 0.685,
+            "contrast": 0.376,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 8,
+            "edge": 0.273,
+            "colors": 333,
+            "flat": 0.415,
+            "contrast": 0.345,
+            "photoLike": true,
+            "motion": 0.024
+          },
+          {
+            "t": 10.5,
+            "edge": 0.239,
+            "colors": 258,
+            "flat": 0.341,
+            "contrast": 0.333,
+            "photoLike": true,
+            "motion": 0.026
+          },
+          {
+            "t": 13,
+            "edge": 0.14,
+            "colors": 140,
+            "flat": 0.692,
+            "contrast": 0.288,
+            "photoLike": false,
+            "motion": 0.017
+          },
+          {
+            "t": 15.5,
+            "edge": 0.17,
+            "colors": 234,
+            "flat": 0.639,
+            "contrast": 0.313,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.469,
+            "colors": 450,
+            "flat": 0.238,
+            "contrast": 0.398,
+            "photoLike": true,
+            "motion": 0.062
+          },
+          {
+            "t": 20.5,
+            "edge": 0.441,
+            "colors": 388,
+            "flat": 0.23,
+            "contrast": 0.425,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 23,
+            "edge": 0.207,
+            "colors": 304,
+            "flat": 0.625,
+            "contrast": 0.395,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 25.5,
+            "edge": 0.258,
+            "colors": 264,
+            "flat": 0.705,
+            "contrast": 0.445,
+            "photoLike": false,
+            "motion": 0.009
+          },
+          {
+            "t": 28,
+            "edge": 0.312,
+            "colors": 214,
+            "flat": 0.696,
+            "contrast": 0.525,
+            "photoLike": false,
+            "motion": 0.04
+          },
+          {
+            "t": 30.5,
+            "edge": 0.326,
+            "colors": 332,
+            "flat": 0.263,
+            "contrast": 0.429,
+            "photoLike": true,
+            "motion": 0.04
+          },
+          {
+            "t": 33,
+            "edge": 0.328,
+            "colors": 334,
+            "flat": 0.284,
+            "contrast": 0.435,
+            "photoLike": true,
+            "motion": 0.063
+          },
+          {
+            "t": 35.5,
+            "edge": 0.284,
+            "colors": 261,
+            "flat": 0.454,
+            "contrast": 0.448,
+            "photoLike": true,
+            "motion": 0.061
+          },
+          {
+            "t": 38,
+            "edge": 0.296,
+            "colors": 224,
+            "flat": 0.426,
+            "contrast": 0.43,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 40.13,
+            "edge": 0.243,
+            "colors": 290,
+            "flat": 0.454,
+            "contrast": 0.461,
+            "photoLike": true,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "冒頭（手を離してくつろぐ人）",
+        "weakestFrame": "期限のカード（暗い時計）",
+        "strengths": [
+          "冒頭0秒の、パソコンの前で手を離してくつろぐ人の画で「代わりに動かす」が伝わる",
+          "週1時間・1月3日午前3時が大きく読める",
+          "話しかける人・マウス・キーボードと、語っている動作の実写が続く"
+        ],
+        "weaknesses": [
+          "実際の Skydive の画面はなく、すべてイメージ映像",
+          "18〜26秒は文字のカードが2枚続く"
+        ],
+        "visualImpactAssessment": "動く実写が中心で、期限と条件の数字だけをカードで見せている"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2",
+        "duration": {
+          "ideal": [
+            30,
+            55
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            6.5,
+            8.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-26T17:18:11.050Z",
+      "rulesVersion": "quality-v2",
+      "gate": "pass",
+      "overallQuality": 81,
+      "scores": {
+        "hookQuality": 90,
+        "visualPacing": 100,
+        "visualVariety": 100,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 76,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 100,
+        "visualStrength": 61,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 90,
+          "findings": [
+            "冒頭に続きを見たくなる仕掛け（問い・意外性）がない"
+          ],
+          "fixes": [
+            "冒頭に問いか意外な一点を入れる（報道にある事実の範囲で）"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 76,
+          "findings": [
+            "1 枚の字幕が 16 字を超える（最長 17 字。文字が小さくなる）",
+            "6 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": [
+            "字幕1枚は 16 字以内（1行5〜12字×最大2行）。長文を一度に出さない"
+          ]
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 61,
+          "findings": [
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "冒頭の画が実物ではない",
+            "映像の強さで overallQuality を 81 点までに抑えた（重み付きの平均 91）"
+          ],
+          "fixes": [
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す",
+            "冒頭1〜3秒には一番強い画（実物・公式素材）を置く"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.53,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 2,
+              "measured": 19,
+              "maxDiff": 0.093
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 18,
+                "to": 20.5,
+                "frames": 2
+              },
+              {
+                "from": 30.5,
+                "to": 33,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.185,
+                "colors": 147,
+                "flat": 0.412,
+                "contrast": 0.458,
+                "photoLike": true,
+                "motion": 0.074
+              },
+              {
+                "t": 1,
+                "edge": 0.23,
+                "colors": 217,
+                "flat": 0.443,
+                "contrast": 0.479,
+                "photoLike": true,
+                "motion": 0.04
+              },
+              {
+                "t": 2,
+                "edge": 0.256,
+                "colors": 368,
+                "flat": 0.374,
+                "contrast": 0.358,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 3,
+                "edge": 0.249,
+                "colors": 339,
+                "flat": 0.367,
+                "contrast": 0.365,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 5,
+                "edge": 0.2,
+                "colors": 286,
+                "flat": 0.685,
+                "contrast": 0.376,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 8,
+                "edge": 0.273,
+                "colors": 333,
+                "flat": 0.415,
+                "contrast": 0.345,
+                "photoLike": true,
+                "motion": 0.024
+              },
+              {
+                "t": 10.5,
+                "edge": 0.237,
+                "colors": 260,
+                "flat": 0.343,
+                "contrast": 0.333,
+                "photoLike": true,
+                "motion": 0.026
+              },
+              {
+                "t": 13,
+                "edge": 0.139,
+                "colors": 143,
+                "flat": 0.692,
+                "contrast": 0.288,
+                "photoLike": false,
+                "motion": 0.017
+              },
+              {
+                "t": 15.5,
+                "edge": 0.169,
+                "colors": 233,
+                "flat": 0.643,
+                "contrast": 0.313,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.197,
+                "colors": 277,
+                "flat": 0.639,
+                "contrast": 0.387,
+                "photoLike": false,
+                "motion": 0.002
+              },
+              {
+                "t": 20.5,
+                "edge": 0.211,
+                "colors": 296,
+                "flat": 0.623,
+                "contrast": 0.397,
+                "photoLike": false,
+                "motion": 0.001
+              },
+              {
+                "t": 23,
+                "edge": 0.407,
+                "colors": 239,
+                "flat": 0.246,
+                "contrast": 0.451,
+                "photoLike": true,
+                "motion": 0.038
+              },
+              {
+                "t": 25.5,
+                "edge": 0.255,
+                "colors": 266,
+                "flat": 0.705,
+                "contrast": 0.444,
+                "photoLike": false,
+                "motion": 0.008
+              },
+              {
+                "t": 28,
+                "edge": 0.315,
+                "colors": 223,
+                "flat": 0.682,
+                "contrast": 0.516,
+                "photoLike": false,
+                "motion": 0.019
+              },
+              {
+                "t": 30.5,
+                "edge": 0.228,
+                "colors": 256,
+                "flat": 0.662,
+                "contrast": 0.361,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 33,
+                "edge": 0.228,
+                "colors": 284,
+                "flat": 0.656,
+                "contrast": 0.348,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 35.5,
+                "edge": 0.295,
+                "colors": 271,
+                "flat": 0.438,
+                "contrast": 0.444,
+                "photoLike": true,
+                "motion": 0.059
+              },
+              {
+                "t": 38,
+                "edge": 0.237,
+                "colors": 218,
+                "flat": 0.436,
+                "contrast": 0.484,
+                "photoLike": true,
+                "motion": 0.093
+              },
+              {
+                "t": 39.93,
+                "edge": 0.266,
+                "colors": 327,
+                "flat": 0.434,
+                "contrast": 0.434,
+                "photoLike": true,
+                "motion": 0
+              }
+            ],
+            "strongestFrame": "冒頭（手を離してくつろぐ人）",
+            "weakestFrame": "始め方のカード（暗い背景）",
+            "strengths": [
+              "冒頭0秒の、パソコンの前で手を離してくつろぐ人の画で「代わりに動かす」が伝わる",
+              "Plus なら週1時間・1月3日午前3時が大きく読める",
+              "始め方の3段の図が、説明の最初から出ている"
+            ],
+            "weaknesses": [
+              "実際の Skydive の画面はなく、すべてイメージ映像",
+              "文字のカードが4種類あり、後半は暗い画が続く"
+            ],
+            "visualImpactAssessment": "動く実写が中心で、条件・期限・手順だけをカードで見せている"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.53,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 2,
+          "measured": 19,
+          "maxDiff": 0.093
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 18,
+            "to": 20.5,
+            "frames": 2
+          },
+          {
+            "from": 30.5,
+            "to": 33,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.185,
+            "colors": 147,
+            "flat": 0.412,
+            "contrast": 0.458,
+            "photoLike": true,
+            "motion": 0.074
+          },
+          {
+            "t": 1,
+            "edge": 0.23,
+            "colors": 217,
+            "flat": 0.443,
+            "contrast": 0.479,
+            "photoLike": true,
+            "motion": 0.04
+          },
+          {
+            "t": 2,
+            "edge": 0.256,
+            "colors": 368,
+            "flat": 0.374,
+            "contrast": 0.358,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 3,
+            "edge": 0.249,
+            "colors": 339,
+            "flat": 0.367,
+            "contrast": 0.365,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 5,
+            "edge": 0.2,
+            "colors": 286,
+            "flat": 0.685,
+            "contrast": 0.376,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 8,
+            "edge": 0.273,
+            "colors": 333,
+            "flat": 0.415,
+            "contrast": 0.345,
+            "photoLike": true,
+            "motion": 0.024
+          },
+          {
+            "t": 10.5,
+            "edge": 0.237,
+            "colors": 260,
+            "flat": 0.343,
+            "contrast": 0.333,
+            "photoLike": true,
+            "motion": 0.026
+          },
+          {
+            "t": 13,
+            "edge": 0.139,
+            "colors": 143,
+            "flat": 0.692,
+            "contrast": 0.288,
+            "photoLike": false,
+            "motion": 0.017
+          },
+          {
+            "t": 15.5,
+            "edge": 0.169,
+            "colors": 233,
+            "flat": 0.643,
+            "contrast": 0.313,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.197,
+            "colors": 277,
+            "flat": 0.639,
+            "contrast": 0.387,
+            "photoLike": false,
+            "motion": 0.002
+          },
+          {
+            "t": 20.5,
+            "edge": 0.211,
+            "colors": 296,
+            "flat": 0.623,
+            "contrast": 0.397,
+            "photoLike": false,
+            "motion": 0.001
+          },
+          {
+            "t": 23,
+            "edge": 0.407,
+            "colors": 239,
+            "flat": 0.246,
+            "contrast": 0.451,
+            "photoLike": true,
+            "motion": 0.038
+          },
+          {
+            "t": 25.5,
+            "edge": 0.255,
+            "colors": 266,
+            "flat": 0.705,
+            "contrast": 0.444,
+            "photoLike": false,
+            "motion": 0.008
+          },
+          {
+            "t": 28,
+            "edge": 0.315,
+            "colors": 223,
+            "flat": 0.682,
+            "contrast": 0.516,
+            "photoLike": false,
+            "motion": 0.019
+          },
+          {
+            "t": 30.5,
+            "edge": 0.228,
+            "colors": 256,
+            "flat": 0.662,
+            "contrast": 0.361,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 33,
+            "edge": 0.228,
+            "colors": 284,
+            "flat": 0.656,
+            "contrast": 0.348,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 35.5,
+            "edge": 0.295,
+            "colors": 271,
+            "flat": 0.438,
+            "contrast": 0.444,
+            "photoLike": true,
+            "motion": 0.059
+          },
+          {
+            "t": 38,
+            "edge": 0.237,
+            "colors": 218,
+            "flat": 0.436,
+            "contrast": 0.484,
+            "photoLike": true,
+            "motion": 0.093
+          },
+          {
+            "t": 39.93,
+            "edge": 0.266,
+            "colors": 327,
+            "flat": 0.434,
+            "contrast": 0.434,
+            "photoLike": true,
+            "motion": 0
+          }
+        ],
+        "strongestFrame": "冒頭（手を離してくつろぐ人）",
+        "weakestFrame": "始め方のカード（暗い背景）",
+        "strengths": [
+          "冒頭0秒の、パソコンの前で手を離してくつろぐ人の画で「代わりに動かす」が伝わる",
+          "Plus なら週1時間・1月3日午前3時が大きく読める",
+          "始め方の3段の図が、説明の最初から出ている"
+        ],
+        "weaknesses": [
+          "実際の Skydive の画面はなく、すべてイメージ映像",
+          "文字のカードが4種類あり、後半は暗い画が続く"
+        ],
+        "visualImpactAssessment": "動く実写が中心で、条件・期限・手順だけをカードで見せている"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2",
+        "duration": {
+          "ideal": [
+            30,
+            55
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            6.5,
+            8.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 81,
+    "scores": {
+      "hookQuality": 90,
+      "visualPacing": 100,
+      "visualVariety": 100,
+      "onScreenTextLoad": 100,
+      "subtitleReadability": 76,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "informationDensity": 100,
+      "visualStrength": 61,
+      "retentionRisk": 100
+    },
+    "escalation": null
+  }
+}
