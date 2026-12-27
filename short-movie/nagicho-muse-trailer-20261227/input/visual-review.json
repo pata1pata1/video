@@ -1,7 +1,7 @@
 {
-  "mp4Sha256": "71fc756c06c835d3f16a843f8066c68e06a870a584c38f66d08f58d080711e12",
+  "mp4Sha256": "eae9a4cf6119277fee56be482a2efae94884bc7d15d3c6c6d9e4eeeb279a7f1b",
   "reviewedBy": "claude",
-  "reviewedAt": "2026-12-27T00:49:56.371Z",
+  "reviewedAt": "2026-12-27T01:17:12.823Z",
   "judgments": {
     "thumbStopping": true,
     "visualImpact": true,
@@ -12,7 +12,7 @@
   "strengths": [
     "冒頭から、スマホに話しかける人の画で「話した好み」が伝わる",
     "メイクの相談の場面が、広告の例と合っている",
-    "12月22日と設定3つだけを大きな文字で見せている"
+    "12月22日・3月31日・設定3つだけを大きな文字で見せている"
   ],
   "weaknesses": [
     "実際の Muse の画面はなく、すべてイメージ映像",

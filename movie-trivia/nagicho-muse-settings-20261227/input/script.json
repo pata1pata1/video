@@ -76,6 +76,9 @@
     },
     "city": {
       "query": "city night lights timelapse"
+    },
+    "cosme": {
+      "query": "woman makeup cosmetics mirror"
     }
   },
   "scenes": [
@@ -208,7 +211,7 @@
           "visual": {
             "footage": "card_flow"
           },
-          "text": "会話から好みの要約を作って、InstagramやFacebookと共有する機能です。"
+          "text": "会話から好みの要約を作って、同じアカウントセンターのInstagramなどと共有する機能です。"
         },
         {
           "id": "c2c",
@@ -228,7 +231,7 @@
             "example"
           ],
           "visual": {
-            "footage": "feed"
+            "footage": "cosme"
           },
           "text": "たとえば、メイクの相談をすると、化粧品の広告が出るようになる、という具合です。"
         },
@@ -257,8 +260,14 @@
             "adsdate"
           ],
           "visual": {
-            "footage": "city",
-            "clear": true
+            "footage": "phone_night",
+            "spec": {
+              "label": "広告に使われない期間",
+              "value": "3月31日",
+              "unit": "より前",
+              "note": "2027年3月31日より前は、広告には使われない",
+              "product": "muse"
+            }
           },
           "text": "ただし、2027年3月31日より前は、広告には使われません。"
         },

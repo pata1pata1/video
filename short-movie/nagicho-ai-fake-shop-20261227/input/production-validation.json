@@ -1,7 +1,7 @@
 {
-  "validatedAt": "2026-12-27T00:27:48.567Z",
+  "validatedAt": "2026-12-27T00:54:42.254Z",
   "requestId": "pr-nagicho-ai-fake-shop-20261227-main-202612270010",
-  "scriptSha256": "e6baf2d2f5181b9cad6a12eafb9cee49838bd5dd31f23d728e53bd38f394da40",
+  "scriptSha256": "0556a331301a91a9e1618a9b5ef7746682d975ef4b77699d6d74be33ec6b82d2",
   "status": "pass",
   "proceed": true,
   "precheck": [],
