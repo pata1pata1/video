@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "nagicho-ai-fake-shop-20261227",
-  "key": "main",
-  "requestId": "pr-nagicho-ai-fake-shop-20261227-main-202612270010",
-  "requestPath": "campaigns/nagicho-ai-fake-shop-20261227/production/video-main.json",
-  "productionId": "nagicho-ai-fake-shop-20261227",
-  "importedAt": "2026-12-27T00:12:20.638Z"
-}

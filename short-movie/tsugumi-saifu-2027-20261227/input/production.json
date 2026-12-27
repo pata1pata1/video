@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "tsugumi-saifu-2027-20261227",
-  "key": "main",
-  "requestId": "pr-tsugumi-saifu-2027-20261227-main-202612270008",
-  "requestPath": "campaigns/tsugumi-saifu-2027-20261227/production/video-main.json",
-  "productionId": "tsugumi-saifu-2027-20261227",
-  "importedAt": "2026-12-27T00:13:49.022Z"
-}
