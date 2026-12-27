@@ -1,0 +1,943 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-27T15:55:14.120Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 83,
+      "scores": {
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "visualVariety": 90,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 71,
+        "visualStrength": 65,
+        "retentionRisk": 90
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 90,
+          "findings": [
+            "全画面が同じレイアウト（同じ枠・同じ配色）"
+          ],
+          "fixes": [
+            "レイアウトを章ごとに変える（全面の画・数字の大写し・地図・比較）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 71,
+          "findings": [
+            "前置き・つなぎ・締めの文が 1/4 文",
+            "事実が1分あたり 4.4 個"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 65,
+          "findings": [
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "冒頭の画が実物ではない",
+            "映像の強さで overallQuality を 83 点までに抑えた（重み付きの平均 91）"
+          ],
+          "fixes": [
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す",
+            "冒頭1〜3秒には一番強い画（実物・公式素材）を置く"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.93,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 1,
+              "measured": 13,
+              "maxDiff": 0.15
+            },
+            "repeatedVisualPatterns": [],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.235,
+                "colors": 122,
+                "flat": 0.584,
+                "contrast": 0.297,
+                "photoLike": false,
+                "motion": 0.062
+              },
+              {
+                "t": 1,
+                "edge": 0.28,
+                "colors": 172,
+                "flat": 0.538,
+                "contrast": 0.344,
+                "photoLike": true,
+                "motion": 0.035
+              },
+              {
+                "t": 2,
+                "edge": 0.265,
+                "colors": 168,
+                "flat": 0.543,
+                "contrast": 0.356,
+                "photoLike": true,
+                "motion": 0.033
+              },
+              {
+                "t": 3,
+                "edge": 0.188,
+                "colors": 193,
+                "flat": 0.454,
+                "contrast": 0.256,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 5,
+                "edge": 0.217,
+                "colors": 188,
+                "flat": 0.242,
+                "contrast": 0.285,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 8,
+                "edge": 0.33,
+                "colors": 299,
+                "flat": 0.269,
+                "contrast": 0.558,
+                "photoLike": true,
+                "motion": 0.006
+              },
+              {
+                "t": 10.5,
+                "edge": 0.25,
+                "colors": 234,
+                "flat": 0.321,
+                "contrast": 0.321,
+                "photoLike": true,
+                "motion": 0.038
+              },
+              {
+                "t": 13,
+                "edge": 0.209,
+                "colors": 216,
+                "flat": 0.424,
+                "contrast": 0.465,
+                "photoLike": true,
+                "motion": 0.15
+              },
+              {
+                "t": 15.5,
+                "edge": 0.202,
+                "colors": 222,
+                "flat": 0.303,
+                "contrast": 0.388,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.374,
+                "colors": 310,
+                "flat": 0.268,
+                "contrast": 0.4,
+                "photoLike": true,
+                "motion": 0.053
+              },
+              {
+                "t": 20.5,
+                "edge": 0.309,
+                "colors": 300,
+                "flat": 0.31,
+                "contrast": 0.567,
+                "photoLike": true,
+                "motion": 0.009
+              },
+              {
+                "t": 23,
+                "edge": 0.203,
+                "colors": 167,
+                "flat": 0.373,
+                "contrast": 0.35,
+                "photoLike": true,
+                "motion": 0.032
+              },
+              {
+                "t": 25.5,
+                "edge": 0.221,
+                "colors": 286,
+                "flat": 0.413,
+                "contrast": 0.591,
+                "photoLike": true,
+                "motion": 0.004
+              },
+              {
+                "t": 27.06,
+                "edge": 0.226,
+                "colors": 290,
+                "flat": 0.414,
+                "contrast": 0.592,
+                "photoLike": true,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "考え込む男性と「これって脈あり？」",
+            "weakestFrame": "横を向いて髪で顔が隠れる「でも別の研究では」の出だし",
+            "strengths": [
+              "冒頭0秒から、グラスを持ってこちらを見る女性と「二人で食事に来てくれた」で場面が伝わる",
+              "考え込む男性の大きな顔に「これって脈あり？」が重なり、問いがすぐわかる",
+              "勘違いしやすいという研究と、友達から始まるという研究で、答えが割れる作りになっている"
+            ],
+            "weaknesses": [
+              "冒頭の女性の映像は背景が暗め",
+              "画面の上の部分はぼかした背景",
+              "話して笑う女性の場面は、手や髪で顔が隠れる瞬間がある"
+            ],
+            "visualImpactAssessment": "人物の大きな顔が続き、問いから本編への引きがある。動きはゆるやか"
+          }
+        },
+        "retentionRisk": {
+          "score": 90,
+          "findings": [
+            "最後が事務的な締め（「あの人は、どっちだと思う？二人で食事に来る女性の、心理5つは、本編で教えるね。」）。最後まで見る理由・コメントする理由がない"
+          ],
+          "fixes": [
+            "最後は本題の一番強い一言か、内容に合う問いかけで終える（無理に問いの形にしない。出典は概要欄にだけ書く）"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.93,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 1,
+          "measured": 13,
+          "maxDiff": 0.15
+        },
+        "repeatedVisualPatterns": [],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.235,
+            "colors": 122,
+            "flat": 0.584,
+            "contrast": 0.297,
+            "photoLike": false,
+            "motion": 0.062
+          },
+          {
+            "t": 1,
+            "edge": 0.28,
+            "colors": 172,
+            "flat": 0.538,
+            "contrast": 0.344,
+            "photoLike": true,
+            "motion": 0.035
+          },
+          {
+            "t": 2,
+            "edge": 0.265,
+            "colors": 168,
+            "flat": 0.543,
+            "contrast": 0.356,
+            "photoLike": true,
+            "motion": 0.033
+          },
+          {
+            "t": 3,
+            "edge": 0.188,
+            "colors": 193,
+            "flat": 0.454,
+            "contrast": 0.256,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 5,
+            "edge": 0.217,
+            "colors": 188,
+            "flat": 0.242,
+            "contrast": 0.285,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 8,
+            "edge": 0.33,
+            "colors": 299,
+            "flat": 0.269,
+            "contrast": 0.558,
+            "photoLike": true,
+            "motion": 0.006
+          },
+          {
+            "t": 10.5,
+            "edge": 0.25,
+            "colors": 234,
+            "flat": 0.321,
+            "contrast": 0.321,
+            "photoLike": true,
+            "motion": 0.038
+          },
+          {
+            "t": 13,
+            "edge": 0.209,
+            "colors": 216,
+            "flat": 0.424,
+            "contrast": 0.465,
+            "photoLike": true,
+            "motion": 0.15
+          },
+          {
+            "t": 15.5,
+            "edge": 0.202,
+            "colors": 222,
+            "flat": 0.303,
+            "contrast": 0.388,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.374,
+            "colors": 310,
+            "flat": 0.268,
+            "contrast": 0.4,
+            "photoLike": true,
+            "motion": 0.053
+          },
+          {
+            "t": 20.5,
+            "edge": 0.309,
+            "colors": 300,
+            "flat": 0.31,
+            "contrast": 0.567,
+            "photoLike": true,
+            "motion": 0.009
+          },
+          {
+            "t": 23,
+            "edge": 0.203,
+            "colors": 167,
+            "flat": 0.373,
+            "contrast": 0.35,
+            "photoLike": true,
+            "motion": 0.032
+          },
+          {
+            "t": 25.5,
+            "edge": 0.221,
+            "colors": 286,
+            "flat": 0.413,
+            "contrast": 0.591,
+            "photoLike": true,
+            "motion": 0.004
+          },
+          {
+            "t": 27.06,
+            "edge": 0.226,
+            "colors": 290,
+            "flat": 0.414,
+            "contrast": 0.592,
+            "photoLike": true,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "考え込む男性と「これって脈あり？」",
+        "weakestFrame": "横を向いて髪で顔が隠れる「でも別の研究では」の出だし",
+        "strengths": [
+          "冒頭0秒から、グラスを持ってこちらを見る女性と「二人で食事に来てくれた」で場面が伝わる",
+          "考え込む男性の大きな顔に「これって脈あり？」が重なり、問いがすぐわかる",
+          "勘違いしやすいという研究と、友達から始まるという研究で、答えが割れる作りになっている"
+        ],
+        "weaknesses": [
+          "冒頭の女性の映像は背景が暗め",
+          "画面の上の部分はぼかした背景",
+          "話して笑う女性の場面は、手や髪で顔が隠れる瞬間がある"
+        ],
+        "visualImpactAssessment": "人物の大きな顔が続き、問いから本編への引きがある。動きはゆるやか"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-27T16:33:46.673Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 83,
+      "scores": {
+        "hookQuality": 85,
+        "visualPacing": 100,
+        "visualVariety": 90,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 71,
+        "visualStrength": 65,
+        "retentionRisk": 90
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 85,
+          "findings": [
+            "最初の1文が 5.0 秒と長い（3〜4秒で言い切る）"
+          ],
+          "fixes": [
+            "最初の1文を3〜4秒（約25字以内）にする"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 90,
+          "findings": [
+            "全画面が同じレイアウト（同じ枠・同じ配色）"
+          ],
+          "fixes": [
+            "レイアウトを章ごとに変える（全面の画・数字の大写し・地図・比較）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 71,
+          "findings": [
+            "前置き・つなぎ・締めの文が 1/4 文",
+            "事実が1分あたり 4.6 個"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 65,
+          "findings": [
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "冒頭の画が実物ではない",
+            "映像の強さで overallQuality を 83 点までに抑えた（重み付きの平均 89）"
+          ],
+          "fixes": [
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す",
+            "冒頭1〜3秒には一番強い画（実物・公式素材）を置く"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.92,
+            "diagramRatio": 0,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 1,
+              "measured": 13,
+              "maxDiff": 0.07
+            },
+            "repeatedVisualPatterns": [],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.235,
+                "colors": 125,
+                "flat": 0.583,
+                "contrast": 0.297,
+                "photoLike": false,
+                "motion": 0.07
+              },
+              {
+                "t": 1,
+                "edge": 0.285,
+                "colors": 216,
+                "flat": 0.48,
+                "contrast": 0.331,
+                "photoLike": true,
+                "motion": 0.035
+              },
+              {
+                "t": 2,
+                "edge": 0.269,
+                "colors": 213,
+                "flat": 0.494,
+                "contrast": 0.344,
+                "photoLike": true,
+                "motion": 0.033
+              },
+              {
+                "t": 3,
+                "edge": 0.223,
+                "colors": 162,
+                "flat": 0.376,
+                "contrast": 0.338,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 5,
+                "edge": 0.162,
+                "colors": 96,
+                "flat": 0.441,
+                "contrast": 0.312,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 8,
+                "edge": 0.324,
+                "colors": 307,
+                "flat": 0.269,
+                "contrast": 0.557,
+                "photoLike": true,
+                "motion": 0.019
+              },
+              {
+                "t": 10.5,
+                "edge": 0.194,
+                "colors": 178,
+                "flat": 0.416,
+                "contrast": 0.333,
+                "photoLike": true,
+                "motion": 0.03
+              },
+              {
+                "t": 13,
+                "edge": 0.221,
+                "colors": 331,
+                "flat": 0.256,
+                "contrast": 0.378,
+                "photoLike": true,
+                "motion": 0.066
+              },
+              {
+                "t": 15.5,
+                "edge": 0.367,
+                "colors": 335,
+                "flat": 0.268,
+                "contrast": 0.39,
+                "photoLike": true,
+                "motion": 0.036
+              },
+              {
+                "t": 18,
+                "edge": 0.373,
+                "colors": 307,
+                "flat": 0.261,
+                "contrast": 0.398,
+                "photoLike": true,
+                "motion": 0.04
+              },
+              {
+                "t": 20.5,
+                "edge": 0.298,
+                "colors": 295,
+                "flat": 0.315,
+                "contrast": 0.568,
+                "photoLike": true,
+                "motion": 0.008
+              },
+              {
+                "t": 23,
+                "edge": 0.196,
+                "colors": 212,
+                "flat": 0.384,
+                "contrast": 0.325,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 26.31,
+                "edge": 0.199,
+                "colors": 289,
+                "flat": 0.419,
+                "contrast": 0.588,
+                "photoLike": true,
+                "motion": 0
+              }
+            ],
+            "strongestFrame": "冒頭の女性と「脈あり？」",
+            "weakestFrame": "暗い背景で話す男性の「男性もいるんです」",
+            "strengths": [
+              "冒頭0秒から「二人で食事って脈あり？」と、グラスを持ってこちらを見る女性で問いがすぐわかる",
+              "考える同じ男性が2回出て、視聴者の立場に見える",
+              "最後の問いが「友達のつもり？」「恋の始まり？」と対になっている"
+            ],
+            "weaknesses": [
+              "冒頭の女性と男性の映像は背景が暗め",
+              "画面の上の部分はぼかした背景",
+              "動きはゆるやか"
+            ],
+            "visualImpactAssessment": "人物の大きな顔が続き、問いから本編への引きがある。動きはゆるやか"
+          }
+        },
+        "retentionRisk": {
+          "score": 90,
+          "findings": [
+            "最後が事務的な締め（「あの人は、友達のつもり？それとも、恋の始まり？女性の心理5つは、本編で教えるね。」）。最後まで見る理由・コメントする理由がない"
+          ],
+          "fixes": [
+            "最後は本題の一番強い一言か、内容に合う問いかけで終える（無理に問いの形にしない。出典は概要欄にだけ書く）"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.92,
+        "diagramRatio": 0,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 1,
+          "measured": 13,
+          "maxDiff": 0.07
+        },
+        "repeatedVisualPatterns": [],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.235,
+            "colors": 125,
+            "flat": 0.583,
+            "contrast": 0.297,
+            "photoLike": false,
+            "motion": 0.07
+          },
+          {
+            "t": 1,
+            "edge": 0.285,
+            "colors": 216,
+            "flat": 0.48,
+            "contrast": 0.331,
+            "photoLike": true,
+            "motion": 0.035
+          },
+          {
+            "t": 2,
+            "edge": 0.269,
+            "colors": 213,
+            "flat": 0.494,
+            "contrast": 0.344,
+            "photoLike": true,
+            "motion": 0.033
+          },
+          {
+            "t": 3,
+            "edge": 0.223,
+            "colors": 162,
+            "flat": 0.376,
+            "contrast": 0.338,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 5,
+            "edge": 0.162,
+            "colors": 96,
+            "flat": 0.441,
+            "contrast": 0.312,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 8,
+            "edge": 0.324,
+            "colors": 307,
+            "flat": 0.269,
+            "contrast": 0.557,
+            "photoLike": true,
+            "motion": 0.019
+          },
+          {
+            "t": 10.5,
+            "edge": 0.194,
+            "colors": 178,
+            "flat": 0.416,
+            "contrast": 0.333,
+            "photoLike": true,
+            "motion": 0.03
+          },
+          {
+            "t": 13,
+            "edge": 0.221,
+            "colors": 331,
+            "flat": 0.256,
+            "contrast": 0.378,
+            "photoLike": true,
+            "motion": 0.066
+          },
+          {
+            "t": 15.5,
+            "edge": 0.367,
+            "colors": 335,
+            "flat": 0.268,
+            "contrast": 0.39,
+            "photoLike": true,
+            "motion": 0.036
+          },
+          {
+            "t": 18,
+            "edge": 0.373,
+            "colors": 307,
+            "flat": 0.261,
+            "contrast": 0.398,
+            "photoLike": true,
+            "motion": 0.04
+          },
+          {
+            "t": 20.5,
+            "edge": 0.298,
+            "colors": 295,
+            "flat": 0.315,
+            "contrast": 0.568,
+            "photoLike": true,
+            "motion": 0.008
+          },
+          {
+            "t": 23,
+            "edge": 0.196,
+            "colors": 212,
+            "flat": 0.384,
+            "contrast": 0.325,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 26.31,
+            "edge": 0.199,
+            "colors": 289,
+            "flat": 0.419,
+            "contrast": 0.588,
+            "photoLike": true,
+            "motion": 0
+          }
+        ],
+        "strongestFrame": "冒頭の女性と「脈あり？」",
+        "weakestFrame": "暗い背景で話す男性の「男性もいるんです」",
+        "strengths": [
+          "冒頭0秒から「二人で食事って脈あり？」と、グラスを持ってこちらを見る女性で問いがすぐわかる",
+          "考える同じ男性が2回出て、視聴者の立場に見える",
+          "最後の問いが「友達のつもり？」「恋の始まり？」と対になっている"
+        ],
+        "weaknesses": [
+          "冒頭の女性と男性の映像は背景が暗め",
+          "画面の上の部分はぼかした背景",
+          "動きはゆるやか"
+        ],
+        "visualImpactAssessment": "人物の大きな顔が続き、問いから本編への引きがある。動きはゆるやか"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 83,
+    "scores": {
+      "hookQuality": 85,
+      "visualPacing": 100,
+      "visualVariety": 90,
+      "onScreenTextLoad": 100,
+      "subtitleReadability": 100,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "informationDensity": 71,
+      "visualStrength": 65,
+      "retentionRisk": 90
+    },
+    "escalation": null
+  }
+}

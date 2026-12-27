@@ -1,0 +1,25 @@
+{
+  "mp4Sha256": "f4eb3cb7f090e5367f2250dbdde9a6b05a77a68ab6bdafa10171d48b43d64a0b",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-27T16:33:35.316Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒から「二人で食事って脈あり？」と、グラスを持ってこちらを見る女性で問いがすぐわかる",
+    "考える同じ男性が2回出て、視聴者の立場に見える",
+    "最後の問いが「友達のつもり？」「恋の始まり？」と対になっている"
+  ],
+  "weaknesses": [
+    "冒頭の女性と男性の映像は背景が暗め",
+    "画面の上の部分はぼかした背景",
+    "動きはゆるやか"
+  ],
+  "strongestFrame": "冒頭の女性と「脈あり？」",
+  "weakestFrame": "暗い背景で話す男性の「男性もいるんです」",
+  "visualImpactAssessment": "人物の大きな顔が続き、問いから本編への引きがある。動きはゆるやか"
+}

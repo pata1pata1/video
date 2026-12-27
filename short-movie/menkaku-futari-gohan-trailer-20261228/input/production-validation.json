@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-27T15:58:54.229Z",
+  "requestId": "pr-menkaku-futari-gohan-20261228-trailer-202612271535",
+  "scriptSha256": "b280e109f0f909ad6dbc0b00975f64fa6c88f4654d225374f48251ce0b546a2f",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：laugh・plate・under"
+    ],
+    "blockingWarnings": []
+  }
+}

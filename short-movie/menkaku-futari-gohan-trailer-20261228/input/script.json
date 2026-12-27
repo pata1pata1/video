@@ -1,0 +1,128 @@
+{
+  "id": "menkaku-futari-gohan-trailer-20261228",
+  "frame": "full",
+  "caption": "top",
+  "voice": {
+    "engine": "sbv2",
+    "model": "hamuko",
+    "speakerName": "はむ子",
+    "length": 0.85,
+    "credit": "",
+    "speaker": 13,
+    "speedScale": 1.12
+  },
+  "sentenceGap": 0.22,
+  "captionColor": "#7a1631",
+  "captionAccent": "#f0c27a",
+  "headingColor": "#7a1631",
+  "warnColor": "#f0c27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/menkaku-bright-pad-01.wav",
+    "gainDb": -12
+  },
+  "pronunciation": {
+    "3人": "さんにん",
+    "2人": "ふたり",
+    "二人": "ふたり",
+    "脈あり": "みゃくあり",
+    "5つ": "いつつ"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "二人で食事って、脈あり？",
+          "caption": "二人で食事って\n{脈あり}？",
+          "image": "xmore.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "うれしいけど、ちょっと待って。",
+          "caption": "うれしいけど\nちょっと待って",
+          "image": "xmyaku.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "mis"
+      ],
+      "attribution": [
+        "研究"
+      ],
+      "cards": [
+        {
+          "text": "研究では、女性の関心を、",
+          "caption": "研究では\n女性の関心を",
+          "image": "aya-x.jpg"
+        },
+        {
+          "text": "実際より大きく受け取りやすい、",
+          "caption": "実際より{大きく}\n受け取りやすい"
+        },
+        {
+          "text": "男性もいるんです。",
+          "caption": "男性も\nいるんです",
+          "image": "manwonder.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "friend"
+      ],
+      "attribution": [
+        "研究"
+      ],
+      "cards": [
+        {
+          "text": "でも、3人に2人は、",
+          "caption": "でも\n{3人に2人}は",
+          "image": "womanlisten.mp4"
+        },
+        {
+          "text": "恋の始まりが友達だった、",
+          "caption": "恋の始まりが\n{友達}だった",
+          "image": "xword.mp4"
+        },
+        {
+          "text": "という研究もあります。",
+          "caption": "という研究も\nあります"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あの人は、友達のつもり？",
+          "caption": "あの人は\n友達のつもり？",
+          "image": "aya-up.jpg"
+        },
+        {
+          "text": "それとも、恋の始まり？",
+          "caption": "それとも\n{恋の始まり}？",
+          "image": "womanhappy.mp4"
+        },
+        {
+          "text": "女性の心理5つは、",
+          "caption": "女性の\n{心理5つ}は",
+          "image": "aya-ok.jpg"
+        },
+        {
+          "text": "本編で教えるね。",
+          "caption": "{本編}で\n教えるね"
+        }
+      ]
+    }
+  ],
+  "motion": {}
+}
