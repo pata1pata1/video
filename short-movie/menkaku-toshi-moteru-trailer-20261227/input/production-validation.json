@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-27T10:03:26.024Z",
+  "requestId": "pr-menkaku-toshi-moteru-20261227-trailer-202612270902",
+  "scriptSha256": "9a941fd75eab69d2e8ee830a550b3268b13ebc3eef778dea33e8a961ef6e7ba5",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：near・ask・second・posture・dominant・hitogara・kaji・grow・anyage"
+    ],
+    "blockingWarnings": []
+  }
+}

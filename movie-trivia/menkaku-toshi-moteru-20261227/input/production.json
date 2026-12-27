@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "menkaku-toshi-moteru-20261227",
+  "key": "main",
+  "requestId": "pr-menkaku-toshi-moteru-20261227-main-202612270902",
+  "requestPath": "campaigns/menkaku-toshi-moteru-20261227/production/video-main.json",
+  "productionId": "menkaku-toshi-moteru-20261227",
+  "pattern": "pattern-05",
+  "importedAt": "2026-12-27T09:02:32.119Z"
+}

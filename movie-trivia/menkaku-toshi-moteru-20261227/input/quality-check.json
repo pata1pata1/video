@@ -1,0 +1,197 @@
+{
+  "maxAttempts": 3,
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 97,
+    "scores": {
+      "visualStrength": 100,
+      "hookQuality": 100,
+      "visualPacing": 100,
+      "onScreenTextLoad": 100,
+      "duration": 100,
+      "narrationPacing": 96,
+      "audioQuality": 100,
+      "structure": 70
+    },
+    "escalation": null
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-27T10:02:56.275Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 93,
+      "scores": {
+        "visualStrength": 100,
+        "hookQuality": 75,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 96,
+        "audioQuality": 100,
+        "structure": 70
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 75,
+          "findings": [
+            "冒頭が 29 秒（pattern の目安 15 秒の 1.5 倍まで）"
+          ],
+          "fixes": [
+            "冒頭 3 秒はこの出来事の一番強い映像・写真と結論の1文。タイトル画面・イメージ映像・「今回は〜」で始めない"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 100,
+          "findings": [],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "measured",
+            "realFootageRatio": 1,
+            "eventRatio": 0.352929597879283,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 96,
+          "findings": [
+            "ナレーションが遅い（5.3 字/秒、5.5〜9）"
+          ],
+          "fixes": [
+            "文を短く区切る・pattern の voice.json の速さに合わせる"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 70,
+          "findings": [
+            "サムネイルがない（mt.mjs thumbnails）"
+          ],
+          "fixes": [
+            "pattern の構成（opening・chapter × N・ending）・注意書きの位置・タイトルの長さ・サムネイルをそろえる"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "measured",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "d176326c492824f0b367e0d056a52f7d7b52ceec1c6b13d6776fc3507896e82e",
+      "escalation": null
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-27T10:35:37.373Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 97,
+      "scores": {
+        "visualStrength": 100,
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 96,
+        "audioQuality": 100,
+        "structure": 70
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 100,
+          "findings": [],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "measured",
+            "realFootageRatio": 1,
+            "eventRatio": 0.35875469150151706,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 96,
+          "findings": [
+            "ナレーションが遅い（5.3 字/秒、5.5〜9）"
+          ],
+          "fixes": [
+            "文を短く区切る・pattern の voice.json の速さに合わせる"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 70,
+          "findings": [
+            "サムネイルがない（mt.mjs thumbnails）"
+          ],
+          "fixes": [
+            "pattern の構成（opening・chapter × N・ending）・注意書きの位置・タイトルの長さ・サムネイルをそろえる"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "measured",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "6cb068cceb8acc067df2c3880951cde677ec3efe11b11a1cb93c3c33b19eff5d",
+      "escalation": null
+    }
+  ]
+}
