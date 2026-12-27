@@ -1,0 +1,24 @@
+{
+  "mp4Sha256": "b9834254e2fa269b36d472d567687a5aaa7700e4f8482466c0d54035d117d844",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-27T00:49:01.468Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "語っている大神神社の拝殿の実物の写真から始まる",
+    "スマホを構える手・拝殿・暗転の×で、撮影のお断りが音なしでも伝わる",
+    "絵馬の列と夕焼けの海の鳥居に色の引きがある"
+  ],
+  "weaknesses": [
+    "スマホの映像は神社ではなく海の景色のイメージ",
+    "鈴緒と紙垂の場面は暗く寄りすぎている"
+  ],
+  "strongestFrame": "大神神社の拝殿の正面",
+  "weakestFrame": "9秒台の鈴緒の寄り",
+  "visualImpactAssessment": "実物の拝殿と夕焼けの鳥居が主役"
+}

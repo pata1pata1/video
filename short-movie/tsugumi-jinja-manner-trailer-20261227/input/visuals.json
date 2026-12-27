@@ -1,0 +1,68 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "omiwa.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "大神神社の拝殿（Wikimedia Commons、KishujiRapid、CC BY-SA 4.0）",
+      "onScreenText": []
+    },
+    {
+      "file": "phone.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スマートフォンで撮影する手元（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "omiwa2.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "大神神社の拝殿の正面（同上、拡大）",
+      "onScreenText": []
+    },
+    {
+      "file": "naka.jpg",
+      "category": "footage",
+      "layout": "panel-text",
+      "realness": "subject",
+      "description": "大神神社の拝殿に「建物の中 ×」",
+      "onScreenText": [
+        "建物の中",
+        "×"
+      ]
+    },
+    {
+      "file": "lantern.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "拝殿の鈴緒と紙垂（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "ema.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "絵馬が並ぶ境内（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "torii.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "夕焼けの海の鳥居（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

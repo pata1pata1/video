@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-12-27T00:21:45.991Z",
+  "requestId": "pr-tsugumi-jinja-manner-20261227-main-202612270009",
+  "scriptSha256": "dece29865c44f0cf2df77ebcc8226a53243ed37daae06200cbb41fdfbf4e3d68",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-jinja-manner-20261227",
+  "key": "main",
+  "requestId": "pr-tsugumi-jinja-manner-20261227-main-202612270009",
+  "requestPath": "campaigns/tsugumi-jinja-manner-20261227/production/video-main.json",
+  "productionId": "tsugumi-jinja-manner-20261227",
+  "pattern": "pattern-02",
+  "importedAt": "2026-12-27T00:13:48.785Z"
+}

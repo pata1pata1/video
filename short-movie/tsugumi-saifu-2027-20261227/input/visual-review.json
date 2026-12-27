@@ -1,0 +1,24 @@
+{
+  "mp4Sha256": "53614cb42bc2b784e6eb2a410eb57ad684445b25b4a097bb392c54006c221bdb",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-27T01:04:36.661Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "3つの日を蛇・稲穂・虎の実物と名画で見分けられる",
+    "歌川国芳と葛飾北斎の虎、北斎の弁財天に絵の力がある",
+    "紫と金の一文字（巳・稲・寅）で日付の切り替わりが分かる"
+  ],
+  "weaknesses": [
+    "朝焼けの場面は下半分が暗い",
+    "財布の映像は男性の手元で、視聴者層と少し離れる"
+  ],
+  "strongestFrame": "歌川国芳の虎の正面",
+  "weakestFrame": "3〜5秒の暗い朝焼け",
+  "visualImpactAssessment": "虎の絵・黄金の稲穂・紅白の蛇に色の引きがある"
+}

@@ -1,0 +1,113 @@
+{
+  "maxAttempts": 3,
+  "latest": {
+    "attempt": 1,
+    "gate": "pass",
+    "overallQuality": 94,
+    "scores": {
+      "visualStrength": 88,
+      "hookQuality": 100,
+      "visualPacing": 100,
+      "onScreenTextLoad": 100,
+      "duration": 100,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "structure": 100
+    },
+    "escalation": null
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-27T01:01:12.561Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 94,
+      "scores": {
+        "visualStrength": 88,
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "structure": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 88,
+          "findings": [
+            "目視：冒頭は語っている大神神社の拝殿の実物の写真、続いて「境内のスナップ ○／拝殿の中・ご祈祷中 ×」のカードで要点が一目で分かる",
+            "目視：夕焼けの海の鳥居・霧の森・月と雲・雲海の朝焼け・天の川と、紫と金のカードで神秘的な世界観が通っている",
+            "目視：伊勢神宮の石段・宇治橋・大神神社の拝殿の実写が、名前を挙げた神社と一致している",
+            "目視：伊勢神宮と出雲大社のペットの違いを○×で並べて見せ、神社ごとに違うことが伝わる",
+            "目視：弱い点：カードの場面が5〜8秒続く所がある。スマホと三脚の映像は神社ではない景色のイメージ"
+          ],
+          "fixes": [
+            "この出来事そのものの映像・公式素材・報道写真（権利と出典を確認）を探す。イメージ映像と図だけで構成しない"
+          ],
+          "evidence": {
+            "judgmentSource": "measured+claude-review",
+            "realFootageRatio": 1,
+            "eventRatio": 0.314019078399776,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "冒頭は語っている大神神社の拝殿の実物の写真、続いて「境内のスナップ ○／拝殿の中・ご祈祷中 ×」のカードで要点が一目で分かる",
+        "夕焼けの海の鳥居・霧の森・月と雲・雲海の朝焼け・天の川と、紫と金のカードで神秘的な世界観が通っている",
+        "伊勢神宮の石段・宇治橋・大神神社の拝殿の実写が、名前を挙げた神社と一致している",
+        "伊勢神宮と出雲大社のペットの違いを○×で並べて見せ、神社ごとに違うことが伝わる",
+        "弱い点：カードの場面が5〜8秒続く所がある。スマホと三脚の映像は神社ではない景色のイメージ"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "measured+claude-review",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "9f5edd9bcab3cea0d321cb57a94f585d86a7e9f98ebb3d263f41c2846622a718",
+      "escalation": null
+    }
+  ]
+}

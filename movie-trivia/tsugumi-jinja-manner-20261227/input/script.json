@@ -1,0 +1,497 @@
+{
+  "id": "tsugumi-jinja-manner-20261227",
+  "pattern": "pattern-02",
+  "title": "初詣の前に知りたい！神社でしてはいけないこと3つ",
+  "titleTop": "初詣の前に知りたい",
+  "titleMain": "神社でしてはいけないこと",
+  "titleSub": "実は決まりがないことも2つ",
+  "program": "つぐみの開運チャンネル",
+  "asOf": "2026年12月27日時点",
+  "voice": {
+    "speaker": 31,
+    "speakerName": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "length": 0.93,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）"
+  },
+  "bgm": {
+    "file": "bgm/tsugumi-calm-pad-long.wav",
+    "belowVoiceDb": 12
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "pronunciation": {
+    "初詣": "はつもうで",
+    "ご祈祷": "ごきとう",
+    "大神神社": "おおみわじんじゃ",
+    "伊勢神宮": "いせじんぐう",
+    "出雲大社": "いずもおおやしろ",
+    "神社本庁": "じんじゃほんちょう",
+    "拝殿": "はいでん",
+    "社殿": "しゃでん",
+    "参道": "さんどう",
+    "絵馬": "えま",
+    "お賽銭": "おさいせん",
+    "冠婚葬祭": "かんこんそうさい",
+    "語呂": "ごろ",
+    "5円": "ごえん",
+    "3つ": "みっつ",
+    "2つ": "ふたつ",
+    "境内": "けいだい",
+    "飲食": "いんしょく",
+    "喫煙": "きつえん",
+    "三脚": "さんきゃく",
+    "節度": "せつど",
+    "端": "はし",
+    "敬意": "けいい",
+    "今年": "ことし"
+  },
+  "media": {
+    "card_robe": {
+      "query": "（自作：避けたい服装）"
+    },
+    "card_naka": {
+      "query": "（自作：撮影を断る場所）"
+    },
+    "card_pet": {
+      "query": "（自作：ペットの違い）"
+    },
+    "card_nashi": {
+      "query": "（自作：実は決まりがない2つ）"
+    },
+    "card_saisen": {
+      "query": "（自作：お賽銭の額に決まりなし）"
+    },
+    "omiwa": {
+      "query": "（大神神社 拝殿）"
+    },
+    "ise": {
+      "query": "（伊勢神宮 内宮の参道）"
+    },
+    "ujibashi": {
+      "query": "（宇治橋）"
+    },
+    "torii": {
+      "query": "japanese shrine torii sunrise"
+    },
+    "mist": {
+      "query": "misty forest morning light"
+    },
+    "phone": {
+      "query": "taking photo smartphone temple japan"
+    },
+    "kimono": {
+      "query": "woman kimono shrine back view"
+    },
+    "heels": {
+      "query": "low heel black pumps office woman walking"
+    },
+    "prayer": {
+      "query": "japanese shrine prayer back view"
+    },
+    "ema": {
+      "query": "ema wooden plaques shrine"
+    },
+    "tripod": {
+      "query": "camera tripod silhouette sunset"
+    },
+    "yatai": {
+      "query": "japanese festival food stall night"
+    },
+    "dog": {
+      "query": "dog walking leash back view"
+    },
+    "dog2": {
+      "query": "dog waiting sitting outdoors"
+    },
+    "coins": {
+      "query": "japanese coins hand"
+    },
+    "sando": {
+      "query": "japanese shrine path stone lanterns"
+    },
+    "crowd": {
+      "query": "japanese shrine crowd new year"
+    },
+    "lantern": {
+      "query": "japanese lantern shrine night"
+    },
+    "moon": {
+      "query": "full moon night clouds"
+    },
+    "sunrise": {
+      "query": "sunrise sea of clouds mountain"
+    },
+    "stars": {
+      "query": "starry night sky timelapse"
+    }
+  },
+  "roster": [],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "kind": "hook",
+          "factIds": [
+            "satsuei"
+          ],
+          "visual": {
+            "footage": "omiwa"
+          },
+          "text": "初詣で、神社の中を撮っていませんか？"
+        },
+        {
+          "id": "o2",
+          "kind": "fact",
+          "factIds": [
+            "satsuei"
+          ],
+          "visual": {
+            "footage": "card_naka"
+          },
+          "text": "大神神社では、拝殿の中や、ご祈祷中の撮影を、固くお断りしています。"
+        },
+        {
+          "id": "o3",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "torii"
+          },
+          "text": "してはいけないことを3つ、そして、実は決まりがないことを2つ、お話しします。"
+        },
+        {
+          "id": "o4",
+          "kind": "fact",
+          "factIds": [
+            "chigau"
+          ],
+          "notice": true,
+          "visual": {
+            "footage": "mist"
+          },
+          "text": "決まりは、神社によって違います。お参りする神社の案内も、確かめてくださいね。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "ご祈祷の服装",
+      "lines": [
+        {
+          "id": "c1a",
+          "kind": "fact",
+          "factIds": [
+            "fuku-iz"
+          ],
+          "visual": {
+            "footage": "kimono"
+          },
+          "text": "ひとつめは、ご祈祷に、くだけた服装で行くことです。"
+        },
+        {
+          "id": "c1b",
+          "kind": "fact",
+          "factIds": [
+            "fuku-iz"
+          ],
+          "visual": {
+            "footage": "card_robe"
+          },
+          "text": "ふさわしくないとされるのは、ジーンズやサンダル、露出の多い服など。"
+        },
+        {
+          "id": "c1c",
+          "kind": "fact",
+          "factIds": [
+            "fuku-iz"
+          ],
+          "visual": {
+            "footage": "lantern"
+          },
+          "text": "正式な参拝では、服装によって、断られることもあるそうです。"
+        },
+        {
+          "id": "c1d",
+          "kind": "fact",
+          "factIds": [
+            "fuku-iz"
+          ],
+          "visual": {
+            "footage": "heels"
+          },
+          "text": "女性なら、スーツか冠婚葬祭の服に、革のローヒールがよいとされます。"
+        },
+        {
+          "id": "c1e",
+          "kind": "fact",
+          "factIds": [
+            "fudan"
+          ],
+          "visual": {
+            "footage": "prayer"
+          },
+          "text": "でも、普段のお参りなら、そこまで深く気にしなくてもよいとされています。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "撮影",
+      "lines": [
+        {
+          "id": "c2a",
+          "kind": "fact",
+          "factIds": [
+            "satsuei"
+          ],
+          "visual": {
+            "footage": "phone"
+          },
+          "text": "ふたつめは、撮影です。大神神社では、境内での個人的な写真は、節度の範囲で撮れます。"
+        },
+        {
+          "id": "c2b",
+          "kind": "fact",
+          "factIds": [
+            "satsuei"
+          ],
+          "visual": {
+            "footage": "omiwa"
+          },
+          "text": "断られているのは、拝殿など、建物の中。動画も、録音もです。"
+        },
+        {
+          "id": "c2c",
+          "kind": "fact",
+          "factIds": [
+            "ema"
+          ],
+          "visual": {
+            "footage": "ema"
+          },
+          "text": "見落としやすいのが、絵馬。書かれた名前や住所が、写らないようにしましょう。"
+        },
+        {
+          "id": "c2d",
+          "kind": "fact",
+          "factIds": [
+            "live"
+          ],
+          "visual": {
+            "footage": "tripod"
+          },
+          "text": "伊勢神宮では、三脚を使った長時間の撮影や、ライブ配信も、固く断られています。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "飲食とペット",
+      "lines": [
+        {
+          "id": "c3a",
+          "kind": "fact",
+          "factIds": [
+            "inshoku"
+          ],
+          "visual": {
+            "footage": "yatai"
+          },
+          "text": "みっつめは、参道での飲食です。"
+        },
+        {
+          "id": "c3b",
+          "kind": "fact",
+          "factIds": [
+            "inshoku"
+          ],
+          "visual": {
+            "footage": "ise"
+          },
+          "text": "伊勢神宮の参道では、飲食も喫煙も、遠慮するよう案内されています。水分補給は、休憩所で。"
+        },
+        {
+          "id": "c3c",
+          "kind": "fact",
+          "factIds": [
+            "chigau"
+          ],
+          "visual": {
+            "footage": "dog"
+          },
+          "text": "ペット連れのお参りは、神社によって決まりが違います。"
+        },
+        {
+          "id": "c3d",
+          "kind": "fact",
+          "factIds": [
+            "pet-ise"
+          ],
+          "visual": {
+            "footage": "ujibashi"
+          },
+          "text": "伊勢神宮では、一緒にお参りできず、入口で預けます。"
+        },
+        {
+          "id": "c3e",
+          "kind": "fact",
+          "factIds": [
+            "pet-iz"
+          ],
+          "visual": {
+            "footage": "card_pet"
+          },
+          "text": "出雲大社では、飼い主の責任でお参りできますが、拝殿など、建物の中には入れません。"
+        },
+        {
+          "id": "c3f",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "dog2"
+          },
+          "text": "連れて行く前に、調べておくと安心ですね。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "実は決まりがない2つ",
+      "lines": [
+        {
+          "id": "c4a",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "card_nashi"
+          },
+          "text": "ここからは、実は決まりがないことです。"
+        },
+        {
+          "id": "c4b",
+          "kind": "fact",
+          "factIds": [
+            "saisen"
+          ],
+          "visual": {
+            "footage": "coins"
+          },
+          "text": "まず、お賽銭の金額。ご縁がありますようにと、5円を入れる方もいますよね。"
+        },
+        {
+          "id": "c4c",
+          "kind": "fact",
+          "factIds": [
+            "saisen"
+          ],
+          "visual": {
+            "footage": "card_saisen"
+          },
+          "text": "でも、神社本庁によると、正式に決められた額はありません。"
+        },
+        {
+          "id": "c4d",
+          "kind": "fact",
+          "factIds": [
+            "saisen"
+          ],
+          "visual": {
+            "footage": "moon"
+          },
+          "text": "額や語呂よりも、気持ちを込めることが大切だそうです。"
+        },
+        {
+          "id": "c4e",
+          "kind": "fact",
+          "factIds": [
+            "sandou"
+          ],
+          "visual": {
+            "footage": "sando"
+          },
+          "text": "もうひとつは、参道の真ん中。端を歩くのは、神様への敬意の表し方です。"
+        },
+        {
+          "id": "c4f",
+          "kind": "fact",
+          "factIds": [
+            "sandou"
+          ],
+          "visual": {
+            "footage": "crowd"
+          },
+          "text": "ただ、厳格な決まりはありません。混み合う初詣では、ぶつからないことも大切です。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e1",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "sunrise"
+          },
+          "text": "服装も、写真も、お賽銭も、大切なのは相手を思う気持ち。気持ちのよい初詣になりますように。"
+        },
+        {
+          "id": "e2",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "stars"
+          },
+          "text": "あなたが気になったのは、いくつめでしたか？コメントで教えてくださいね。"
+        },
+        {
+          "id": "e3",
+          "kind": "closing",
+          "factIds": [],
+          "text": "高評価とチャンネル登録も、よろしくお願いします。"
+        }
+      ]
+    }
+  ],
+  "thumbnails": [
+    {
+      "id": "A",
+      "layout": "mystic",
+      "photo": "torii",
+      "ribbon": "初詣の前に知りたい",
+      "lines": [
+        "神社で"
+      ],
+      "accent": "してはいけない",
+      "question": "3つのこと"
+    },
+    {
+      "id": "B",
+      "layout": "mystic",
+      "photo": "omiwa",
+      "ribbon": "ご祈祷中の撮影は？",
+      "lines": [
+        "それ、神社で"
+      ],
+      "accent": "断られます",
+      "question": "服装・撮影・ペット"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-27T00:40:22.357Z",
+  "requestId": "pr-tsugumi-saifu-2027-20261227-main-202612270008",
+  "scriptSha256": "215d2aa370787f2b95c50b8ca8dbaf53514f5fd65a1236a166ad9ae3bcb7cfb3",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}
