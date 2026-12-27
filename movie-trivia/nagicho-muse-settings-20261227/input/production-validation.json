@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-12-27T00:18:46.491Z",
+  "requestId": "pr-nagicho-muse-settings-20261227-main-202612270018",
+  "scriptSha256": "7846ffcb9bbe429dd13f3b3c59891c5c66c810018330fedb2e2aedafa3a66fc4",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

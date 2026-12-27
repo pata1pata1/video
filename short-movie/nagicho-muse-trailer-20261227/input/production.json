@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "nagicho-muse-settings-20261227",
+  "key": "trailer",
+  "requestId": "pr-nagicho-muse-settings-20261227-trailer-202612270023",
+  "requestPath": "campaigns/nagicho-muse-settings-20261227/production/video-trailer.json",
+  "productionId": "nagicho-muse-trailer-20261227",
+  "importedAt": "2026-12-27T00:23:36.684Z"
+}

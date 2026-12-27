@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "nagicho-muse-settings-20261227",
+  "key": "main",
+  "requestId": "pr-nagicho-muse-settings-20261227-main-202612270018",
+  "requestPath": "campaigns/nagicho-muse-settings-20261227/production/video-main.json",
+  "productionId": "nagicho-muse-settings-20261227",
+  "pattern": "pattern-04",
+  "importedAt": "2026-12-27T00:18:44.247Z"
+}

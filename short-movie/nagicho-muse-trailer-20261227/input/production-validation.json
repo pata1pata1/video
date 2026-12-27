@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-27T00:25:56.295Z",
+  "requestId": "pr-nagicho-muse-settings-20261227-trailer-202612270023",
+  "scriptSha256": "b17e7c684bb3353a0bae776940a1d6d6c2be654744c41aa9cde55d242ebff639",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：launch・can・uses・summaryonly・interestoff・train・approve・grant・always・mistake"
+    ],
+    "blockingWarnings": []
+  }
+}

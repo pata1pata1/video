@@ -1,0 +1,24 @@
+{
+  "mp4Sha256": "81042af59e64efa6e5a8260fa71fe25b2a900846b3ca535a0f89559e06a31ae8",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-27T00:43:27.316Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒が、スマホとカードを持つ人の画で「買い物」とすぐ分かる",
+    "「偽物」の判を押した検索結果のカードで、何が危ないかが音なしでも伝わる",
+    "確認する3つが、セールの袋・ATM・建設中の建物の実写と合っている"
+  ],
+  "weaknesses": [
+    "海外の人物・場所の素材が中心",
+    "動きの大きい映像は少なく、ゆっくりした画が多い"
+  ],
+  "strongestFrame": "偽物の判を押した検索結果のカード",
+  "weakestFrame": "住所の場面（建設中の建物）",
+  "visualImpactAssessment": "実写が中心で、数字と偽サイトの説明だけをカードにしている"
+}

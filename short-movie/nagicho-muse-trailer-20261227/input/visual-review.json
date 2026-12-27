@@ -1,0 +1,24 @@
+{
+  "mp4Sha256": "71fc756c06c835d3f16a843f8066c68e06a870a584c38f66d08f58d080711e12",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-27T00:49:56.371Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭から、スマホに話しかける人の画で「話した好み」が伝わる",
+    "メイクの相談の場面が、広告の例と合っている",
+    "12月22日と設定3つだけを大きな文字で見せている"
+  ],
+  "weaknesses": [
+    "実際の Muse の画面はなく、すべてイメージ映像",
+    "暗い画が数か所ある"
+  ],
+  "strongestFrame": "冒頭（スマホに話しかける人）",
+  "weakestFrame": "暗い部屋でスマホを持つ手",
+  "visualImpactAssessment": "実写が中心で、日付と流れだけをカードにしている"
+}
