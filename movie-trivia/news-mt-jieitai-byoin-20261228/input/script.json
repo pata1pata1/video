@@ -9,11 +9,9 @@
   "asOf": "2026年12月28日時点",
   "voice": {
     "speaker": 13,
-    "speakerName": "雪代 香乃",
-    "engine": "sbv2",
-    "model": "Kano-Yukishiro",
-    "length": 0.78,
-    "credit": ""
+    "speakerName": "青山龍星",
+    "speedScale": 1.15,
+    "credit": "VOICEVOX:青山龍星"
   },
   "bgm": {
     "file": "bgm/pattern-03-dark.mp3",
@@ -70,6 +68,15 @@
     "委ねられて": "ユダネラレテ"
   },
   "media": {
+    "abeA": {
+      "query": "（時事通信：松本署に入る阿部亮容疑者）"
+    },
+    "abeB": {
+      "query": "（同じ写真の寄り）"
+    },
+    "abeC": {
+      "query": "（NEWSポストセブン：阿部亮容疑者、知人提供）"
+    },
     "gate": {
       "query": "（Commons：松本駐屯地の正門）"
     },
@@ -148,8 +155,7 @@
             "doc"
           ],
           "visual": {
-            "diagram": "quote",
-            "step": 1
+            "footage": "abeA"
           },
           "text": "その理由は、陸自OBが作ったとされる、逮捕前の陳述書に書かれていました。"
         },
@@ -206,8 +212,7 @@
             "doc"
           ],
           "visual": {
-            "diagram": "doc",
-            "step": 1
+            "footage": "abeC"
           },
           "text": "訓練を企画した陸自OB、阿部亮容疑者が作ったとされる、陳述書です。"
         },
@@ -270,7 +275,7 @@
             "relation"
           ],
           "visual": {
-            "footage": "tsukue"
+            "footage": "abeB"
           },
           "text": "陳述書の冒頭には、亡くなった3尉との関係が書かれていました。"
         },
@@ -386,7 +391,7 @@
           "kind": "transition",
           "factIds": [],
           "visual": {
-            "footage": "rouka"
+            "footage": "abeC"
           },
           "text": "では、阿部容疑者は、逮捕の直後に何と話したのでしょうか。"
         },
@@ -680,7 +685,7 @@
             "doc-refuse"
           ],
           "visual": {
-            "footage": "shorui"
+            "footage": "abeB"
           },
           "text": "さらに、こう続きます。"
         },
@@ -831,7 +836,7 @@
             "move"
           ],
           "visual": {
-            "footage": "road"
+            "footage": "abeA"
           },
           "text": "一緒にいたのは、阿部容疑者です。"
         },
@@ -892,10 +897,7 @@
             "death"
           ],
           "visual": {
-            "footage": "byouin",
-            "words": [
-              "病院へ搬送"
-            ]
+            "footage": "abeC"
           },
           "text": "阿部容疑者が救急搬送を要請し、3尉は病院へ運ばれたといいます。"
         },
@@ -942,10 +944,7 @@
             "excuse"
           ],
           "visual": {
-            "footage": "tsukue",
-            "words": [
-              "捜査関係者の指摘"
-            ]
+            "footage": "abeB"
           },
           "text": "ある捜査関係者は、陳述書は「言い訳書」に過ぎないと指摘しています。"
         },

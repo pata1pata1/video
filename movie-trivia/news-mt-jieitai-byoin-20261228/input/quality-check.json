@@ -1,12 +1,12 @@
 {
   "maxAttempts": 3,
   "latest": {
-    "attempt": 2,
+    "attempt": 3,
     "gate": "pass",
-    "overallQuality": 93,
+    "overallQuality": 100,
     "scores": {
-      "visualStrength": 85,
-      "hookQuality": 75,
+      "visualStrength": 100,
+      "hookQuality": 100,
       "visualPacing": 100,
       "onScreenTextLoad": 100,
       "duration": 100,
@@ -187,6 +187,86 @@
         "weakestFrame": null
       },
       "mp4Sha256": "c622fca2bc43556b9d0ee91081cf0e64ec891cb9c75da5494a55077ea3889a65",
+      "escalation": null
+    },
+    {
+      "attempt": 3,
+      "checkedAt": "2026-12-28T11:31:02.592Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 100,
+      "scores": {
+        "visualStrength": 100,
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "structure": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 100,
+          "findings": [],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "measured",
+            "realFootageRatio": 0.7003577152014652,
+            "eventRatio": 0.2501148265796703,
+            "movingRatio": 0.4778678027701463
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "青山龍星の版の全体62枚（5秒ごと）と、容疑者の写真を入れた8場面・最後のクレジットを見て確認"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "measured",
+        "realFootageRatio": 0.7003577152014652,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "878b831a75bb4d3f7b8c71f237a03a261fdc0fc9099e2906bf85ccd3d6b71a46",
       "escalation": null
     }
   ]
