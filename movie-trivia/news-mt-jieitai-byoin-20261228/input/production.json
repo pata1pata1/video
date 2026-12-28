@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "news-mt-jieitai-zokuho-20261212",
+  "key": "byoin",
+  "requestId": "pr-news-mt-jieitai-zokuho-20261212-byoin-202612280628",
+  "requestPath": "campaigns/news-mt-jieitai-zokuho-20261212/production/video-byoin.json",
+  "productionId": "news-mt-jieitai-byoin-20261228",
+  "pattern": "pattern-03",
+  "importedAt": "2026-12-28T06:28:15.464Z"
+}

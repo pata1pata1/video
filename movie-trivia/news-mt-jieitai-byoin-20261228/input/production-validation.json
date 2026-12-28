@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-12-28T07:33:13.543Z",
+  "requestId": "pr-news-mt-jieitai-zokuho-20261212-byoin-202612280628",
+  "scriptSha256": "08810fff1db6cd5f6cfc4d56ab1d45e0569dff9273d752301b98f20b40119d58",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

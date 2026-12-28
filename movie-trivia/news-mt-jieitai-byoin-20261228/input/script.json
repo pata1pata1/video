@@ -1,0 +1,1057 @@
+{
+  "id": "news-mt-jieitai-byoin-20261228",
+  "pattern": "pattern-03",
+  "title": "3尉はなぜ病院へ運ばれなかったのか 陸自OBの陳述書と食い違う証言",
+  "titleTop": "2026年9月 長野県松本市",
+  "titleMain": "陸自3尉死亡事件",
+  "titleSub": "陳述書と食い違う証言",
+  "program": "ニュースMT",
+  "asOf": "2026年12月28日時点",
+  "voice": {
+    "speaker": 13,
+    "speakerName": "雪代 香乃",
+    "engine": "sbv2",
+    "model": "Kano-Yukishiro",
+    "length": 0.78,
+    "credit": ""
+  },
+  "bgm": {
+    "file": "bgm/pattern-03-dark.mp3",
+    "belowVoiceDb": 12
+  },
+  "thumbnails": [
+    {
+      "id": "A",
+      "photo": "sign",
+      "ribbon": "陸自OBの説明",
+      "lines": [
+        "なぜ病院へ",
+        "運ばなかった？"
+      ],
+      "accent": "陳述書",
+      "small": "2026年9月 長野県松本市"
+    },
+    {
+      "id": "B",
+      "photo": "gate",
+      "ribbon": "食い違う証言",
+      "lines": [
+        "病院ではなく",
+        "駐屯地の部屋"
+      ],
+      "accent": "陸自3尉死亡",
+      "small": "2026年9月 長野県松本市"
+    }
+  ],
+  "subtitle": {
+    "chunk": true,
+    "maxRowChars": 20,
+    "fontSize": 72
+  },
+  "pronunciation": {
+    "3等陸尉": "サントウリクイ",
+    "3尉": "サンイ",
+    "陸自OB": "リクジオービー",
+    "阿部亮": "アベリョウ",
+    "陳述書": "ちんじゅつしょ",
+    "松本駐屯地": "マツモトチュウトンチ",
+    "駐屯地": "チュウトンチ",
+    "衛生科": "エイセイカ",
+    "竹刀": "シナイ",
+    "「活」": "カツ",
+    "他言": "タゴン",
+    "警察沙汰": "ケイサツザタ",
+    "言い訳書": "イイワケショ",
+    "両県警": "リョウケンケイ",
+    "官舎": "カンシャ",
+    "免れる": "マヌガレル",
+    "未明": "ミメイ",
+    "私が": "ワタシが",
+    "委ねられて": "ユダネラレテ"
+  },
+  "media": {
+    "gate": {
+      "query": "（Commons：松本駐屯地の正門）"
+    },
+    "sign": {
+      "query": "（Commons：松本駐屯地の看板）"
+    },
+    "kaiken": {
+      "query": "（防衛省公式：防衛大臣記者会見 12/11）"
+    },
+    "mori": {
+      "query": "dark forest night trees"
+    },
+    "yama": {
+      "query": "misty mountain forest japan"
+    },
+    "saka": {
+      "query": "steep mountain trail forest path"
+    },
+    "yoru": {
+      "query": "night forest moonlight"
+    },
+    "shorui": {
+      "query": "stack of paper documents dark desk"
+    },
+    "tsukue": {
+      "query": "writing document pen dark desk close up"
+    },
+    "rouka": {
+      "query": "dark empty corridor building"
+    },
+    "heya": {
+      "query": "dark empty room window light"
+    },
+    "ketsuatsu": {
+      "query": "blood pressure monitor cuff"
+    },
+    "byouin": {
+      "query": "empty hospital corridor"
+    },
+    "mizu": {
+      "query": "pouring water glass dark"
+    },
+    "shinbun": {
+      "query": "newspaper printing press"
+    },
+    "road": {
+      "query": "night highway driving car view"
+    },
+    "asa": {
+      "query": "early morning sky clouds dawn"
+    },
+    "sora": {
+      "query": "grey sky clouds time lapse"
+    }
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "o1",
+          "kind": "hook",
+          "factIds": [
+            "room"
+          ],
+          "visual": {
+            "footage": "sign"
+          },
+          "text": "3尉が運び込まれたのは、病院ではなく、駐屯地の部屋でした。"
+        },
+        {
+          "id": "o2",
+          "kind": "fact",
+          "factIds": [
+            "doc"
+          ],
+          "visual": {
+            "diagram": "quote",
+            "step": 1
+          },
+          "text": "その理由は、陸自OBが作ったとされる、逮捕前の陳述書に書かれていました。"
+        },
+        {
+          "id": "o3",
+          "kind": "fact",
+          "factIds": [
+            "arrest"
+          ],
+          "visual": {
+            "footage": "gate",
+            "words": [
+              "容疑の段階"
+            ]
+          },
+          "text": "5人は傷害の疑いで逮捕された段階で、有罪が決まったわけではありません。",
+          "notice": true
+        },
+        {
+          "id": "o4",
+          "kind": "transition",
+          "factIds": [
+            "keisatsuzata"
+          ],
+          "visual": {
+            "footage": "mori",
+            "words": [
+              "食い違う証言"
+            ]
+          },
+          "text": "そして、陳述書と食い違う証言も、報じられています。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "逮捕前の陳述書",
+      "footage": "shorui",
+      "lines": [
+        {
+          "id": "c1a",
+          "kind": "transition",
+          "factIds": [
+            "doc"
+          ],
+          "text": "日本テレビが報じた、ある文書があります。"
+        },
+        {
+          "id": "c1b",
+          "kind": "fact",
+          "factIds": [
+            "doc"
+          ],
+          "visual": {
+            "diagram": "doc",
+            "step": 1
+          },
+          "text": "訓練を企画した陸自OB、阿部亮容疑者が作ったとされる、陳述書です。"
+        },
+        {
+          "id": "c1c",
+          "kind": "fact",
+          "factIds": [
+            "doc"
+          ],
+          "visual": {
+            "stat": {
+              "value": "20",
+              "unit": "ページ以上",
+              "label": "逮捕前に警察へ提出"
+            },
+            "footage": "shorui"
+          },
+          "text": "20ページ以上にわたる陳述書は、逮捕の前に、警察へ提出されていました。"
+        },
+        {
+          "id": "c1d",
+          "kind": "fact",
+          "factIds": [
+            "death"
+          ],
+          "visual": {
+            "diagram": "timeline",
+            "step": 1
+          },
+          "text": "時間の順に見てみましょう。3尉が亡くなったのは、9月24日。"
+        },
+        {
+          "id": "c1e",
+          "kind": "fact",
+          "factIds": [
+            "doc"
+          ],
+          "visual": {
+            "diagram": "timeline",
+            "step": 2
+          },
+          "text": "陳述書の日付は、10月21日。警察の捜索が行われた、直後でした。"
+        },
+        {
+          "id": "c1f",
+          "kind": "fact",
+          "factIds": [
+            "arrest"
+          ],
+          "visual": {
+            "diagram": "timeline",
+            "step": 3
+          },
+          "text": "そして12月17日、5人が逮捕されます。"
+        },
+        {
+          "id": "c1g",
+          "kind": "fact",
+          "factIds": [
+            "relation"
+          ],
+          "visual": {
+            "footage": "tsukue"
+          },
+          "text": "陳述書の冒頭には、亡くなった3尉との関係が書かれていました。"
+        },
+        {
+          "id": "c1h",
+          "kind": "fact",
+          "factIds": [
+            "relation"
+          ],
+          "visual": {
+            "diagram": "quote",
+            "step": 2
+          },
+          "text": "「3年のお付き合いがあり、ずっと面倒を見てきました」"
+        },
+        {
+          "id": "c1i",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "yama",
+            "words": [
+              "山の中の4日間"
+            ]
+          },
+          "text": "では、山の中で、何があったのでしょうか。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "「気づき」と「リンチ」",
+      "footage": "yama",
+      "lines": [
+        {
+          "id": "c2a",
+          "kind": "fact",
+          "factIds": [
+            "arrest"
+          ],
+          "text": "9月19日の未明。長野県松本市の、山の中です。"
+        },
+        {
+          "id": "c2b",
+          "kind": "fact",
+          "factIds": [
+            "people"
+          ],
+          "visual": {
+            "diagram": "people",
+            "step": 1
+          },
+          "text": "指導役が5人。受講者は、3尉ともう1人の隊員でした。"
+        },
+        {
+          "id": "c2c",
+          "kind": "fact",
+          "factIds": [
+            "doc-train"
+          ],
+          "visual": {
+            "footage": "saka",
+            "words": [
+              "陳述書の説明"
+            ]
+          },
+          "text": "陳述書によると、3尉は重い荷物を背負い、坂道を往復しました。"
+        },
+        {
+          "id": "c2d",
+          "kind": "fact",
+          "factIds": [
+            "doc-train"
+          ],
+          "visual": {
+            "diagram": "quote",
+            "step": 3
+          },
+          "text": "竹刀で「活」を入れ、ムチで「気づきを与えた」とも書かれています。"
+        },
+        {
+          "id": "c2e",
+          "kind": "fact",
+          "factIds": [
+            "doc-train"
+          ],
+          "visual": {
+            "footage": "mori",
+            "words": [
+              "3回使用"
+            ]
+          },
+          "text": "スタンガンは、動作が緩慢だったため、3回使用したという説明です。"
+        },
+        {
+          "id": "c2f",
+          "kind": "fact",
+          "factIds": [
+            "whip-none"
+          ],
+          "visual": {
+            "footage": "shorui",
+            "words": [
+              "回数の記載なし"
+            ]
+          },
+          "text": "ところが、ムチを使った回数は、書かれていませんでした。"
+        },
+        {
+          "id": "c2g",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "rouka"
+          },
+          "text": "では、阿部容疑者は、逮捕の直後に何と話したのでしょうか。"
+        },
+        {
+          "id": "c2h",
+          "kind": "fact",
+          "factIds": [
+            "whip50"
+          ],
+          "visual": {
+            "stat": {
+              "value": "50",
+              "unit": "回以上",
+              "label": "逮捕直後の供述（捜査関係者による）"
+            },
+            "footage": "rouka"
+          },
+          "text": "捜査関係者によると、「50回以上、ムチでたたいた」と供述したといいます。"
+        },
+        {
+          "id": "c2i",
+          "kind": "fact",
+          "factIds": [
+            "lynch"
+          ],
+          "visual": {
+            "footage": "yoru"
+          },
+          "text": "現場にいた隊員も、警察にこう話しています。"
+        },
+        {
+          "id": "c2j",
+          "kind": "fact",
+          "factIds": [
+            "lynch"
+          ],
+          "visual": {
+            "diagram": "quote",
+            "step": 4
+          },
+          "text": "「訓練とは言わない。いじめ、リンチのようだった」と話しています。"
+        },
+        {
+          "id": "c2k",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "diagram": "versus",
+            "step": 1
+          },
+          "text": "「気づき」と「リンチ」。同じ訓練の説明が、ここまで違います。"
+        },
+        {
+          "id": "c2l",
+          "kind": "fact",
+          "factIds": [
+            "doc-care"
+          ],
+          "visual": {
+            "footage": "yama"
+          },
+          "text": "陳述書によると、3尉は、自力で立ち上がれない状態になっていました。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "駐屯地の部屋",
+      "footage": "sign",
+      "lines": [
+        {
+          "id": "c3a",
+          "kind": "fact",
+          "factIds": [
+            "arrest"
+          ],
+          "text": "9月22日の朝、4日間の活動が終わります。"
+        },
+        {
+          "id": "c3b",
+          "kind": "fact",
+          "factIds": [
+            "room"
+          ],
+          "visual": {
+            "footage": "gate",
+            "words": [
+              "隊員の部屋へ"
+            ]
+          },
+          "text": "3尉は、松本駐屯地の中にある、逮捕された隊員の部屋へ運び込まれました。"
+        },
+        {
+          "id": "c3c",
+          "kind": "transition",
+          "factIds": [
+            "doc-care"
+          ],
+          "visual": {
+            "footage": "tsukue"
+          },
+          "text": "陳述書には、このあとの様子も書かれています。"
+        },
+        {
+          "id": "c3d",
+          "kind": "fact",
+          "factIds": [
+            "doc-care"
+          ],
+          "visual": {
+            "diagram": "care",
+            "step": 1
+          },
+          "text": "ゼリーを口にしたあと、おう吐。その後も、2時間に1回、繰り返しました。"
+        },
+        {
+          "id": "c3e",
+          "kind": "fact",
+          "factIds": [
+            "doc-care"
+          ],
+          "visual": {
+            "diagram": "care",
+            "step": 2
+          },
+          "text": "水分は1時間に1回、温めて飲ませていた、という主張です。"
+        },
+        {
+          "id": "c3f",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "heya"
+          },
+          "text": "一方、時事通信は、意識の状態について、こう報じています。"
+        },
+        {
+          "id": "c3g",
+          "kind": "fact",
+          "factIds": [
+            "unconscious"
+          ],
+          "visual": {
+            "footage": "heya",
+            "words": [
+              "意識のない状態"
+            ]
+          },
+          "text": "捜査関係者によると、運び込まれた時点で、すでに意識のない状態でした。"
+        },
+        {
+          "id": "c3h",
+          "kind": "fact",
+          "factIds": [
+            "doc-care",
+            "unconscious"
+          ],
+          "visual": {
+            "diagram": "versus",
+            "step": 2
+          },
+          "text": "陳述書では「飲ませていた」。捜査関係者によると「意識のない状態」。説明が、食い違っています。"
+        },
+        {
+          "id": "c3i",
+          "kind": "fact",
+          "factIds": [
+            "medic"
+          ],
+          "visual": {
+            "footage": "sign"
+          },
+          "text": "この部屋に、駐屯地の衛生科の隊員が呼ばれます。"
+        },
+        {
+          "id": "c3j",
+          "kind": "fact",
+          "factIds": [
+            "medic"
+          ],
+          "visual": {
+            "stat": {
+              "value": "2",
+              "unit": "回",
+              "label": "部屋で血圧を測った回数"
+            },
+            "footage": "ketsuatsu"
+          },
+          "text": "測った血圧は、2回。"
+        },
+        {
+          "id": "c3k",
+          "kind": "fact",
+          "factIds": [
+            "advice"
+          ],
+          "visual": {
+            "footage": "ketsuatsu",
+            "words": [
+              "病院へ搬送を"
+            ]
+          },
+          "text": "捜査関係者によると、隊員は、病院へ運ぶよう助言していました。"
+        },
+        {
+          "id": "c3l",
+          "kind": "fact",
+          "factIds": [
+            "advice"
+          ],
+          "visual": {
+            "footage": "gate"
+          },
+          "text": "それでも、容疑者らは聞き入れなかったとされています。"
+        },
+        {
+          "id": "c3m",
+          "kind": "fact",
+          "factIds": [
+            "silence"
+          ],
+          "visual": {
+            "footage": "gate",
+            "words": [
+              "他言しないよう"
+            ]
+          },
+          "text": "さらに、他言しないよう求めたとみられています。"
+        },
+        {
+          "id": "c3n",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "byouin",
+            "words": [
+              "なぜ？"
+            ]
+          },
+          "text": "なぜ、病院へ連れていかなかったのでしょうか。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "なぜ病院へ運ばなかったのか",
+      "footage": "byouin",
+      "lines": [
+        {
+          "id": "c4a",
+          "kind": "transition",
+          "factIds": [
+            "doc-reason"
+          ],
+          "text": "陳述書の答えは、こうです。"
+        },
+        {
+          "id": "c4b",
+          "kind": "fact",
+          "factIds": [
+            "doc-reason"
+          ],
+          "visual": {
+            "diagram": "quote",
+            "step": 5
+          },
+          "text": "「けいれんなど、緊急性が高いと思える症状はありませんでした」"
+        },
+        {
+          "id": "c4c",
+          "kind": "fact",
+          "factIds": [
+            "doc-reason"
+          ],
+          "visual": {
+            "footage": "mizu",
+            "words": [
+              "回復すると考えた"
+            ]
+          },
+          "text": "熱中症や脱水の一種で、水分補給と休養で回復すると考えていた、としています。"
+        },
+        {
+          "id": "c4d",
+          "kind": "transition",
+          "factIds": [
+            "doc-refuse"
+          ],
+          "visual": {
+            "footage": "shorui"
+          },
+          "text": "さらに、こう続きます。"
+        },
+        {
+          "id": "c4e",
+          "kind": "fact",
+          "factIds": [
+            "doc-refuse"
+          ],
+          "visual": {
+            "diagram": "quote",
+            "step": 6
+          },
+          "text": "「病院に行きたいと言ったのに、私が断ったことはありません」"
+        },
+        {
+          "id": "c4f",
+          "kind": "fact",
+          "factIds": [
+            "suspect-say"
+          ],
+          "visual": {
+            "footage": "byouin"
+          },
+          "text": "容疑者の一人も、「病院に行きたくないと言っていた」と説明しています。"
+        },
+        {
+          "id": "c4g",
+          "kind": "fact",
+          "factIds": [
+            "before"
+          ],
+          "visual": {
+            "footage": "byouin",
+            "words": [
+              "遺族の説明"
+            ]
+          },
+          "text": "遺族によると、3尉は以前の訓練で骨折したときも、「病院に行きにくい」と話していたそうです。"
+        },
+        {
+          "id": "c4h",
+          "kind": "fact",
+          "factIds": [
+            "unconscious"
+          ],
+          "visual": {
+            "footage": "heya",
+            "words": [
+              "本人の意思は？"
+            ]
+          },
+          "text": "ただ、今回は、捜査関係者によると、意識のない状態でした。"
+        },
+        {
+          "id": "c4i",
+          "kind": "transition",
+          "factIds": [
+            "keisatsuzata"
+          ],
+          "visual": {
+            "footage": "yoru"
+          },
+          "text": "そして、まったく別の証言があります。"
+        },
+        {
+          "id": "c4j",
+          "kind": "fact",
+          "factIds": [
+            "keisatsuzata"
+          ],
+          "visual": {
+            "diagram": "quote",
+            "step": 7
+          },
+          "text": "「病院に連れて行ったら、警察沙汰になる」"
+        },
+        {
+          "id": "c4k",
+          "kind": "fact",
+          "factIds": [
+            "keisatsuzata"
+          ],
+          "visual": {
+            "footage": "yoru",
+            "words": [
+              "隊員の証言"
+            ]
+          },
+          "text": "容疑者らがそう話していたと、現場にいた隊員が証言しています。"
+        },
+        {
+          "id": "c4l",
+          "kind": "fact",
+          "factIds": [
+            "keisatsuzata"
+          ],
+          "visual": {
+            "footage": "shinbun"
+          },
+          "text": "朝日新聞も、同じ趣旨の証言を報じました。"
+        },
+        {
+          "id": "c4m",
+          "kind": "fact",
+          "factIds": [
+            "view"
+          ],
+          "visual": {
+            "diagram": "versus",
+            "step": 3
+          },
+          "text": "長野と青森の両県警は、発覚を免れるためだった可能性もあるとみています。"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "chapter",
+      "number": 5,
+      "heading": "青森へ向かった車",
+      "footage": "road",
+      "lines": [
+        {
+          "id": "c5a",
+          "kind": "fact",
+          "factIds": [
+            "move"
+          ],
+          "text": "翌23日。3尉は、病院ではなく、青森県へ向かいます。"
+        },
+        {
+          "id": "c5b",
+          "kind": "fact",
+          "factIds": [
+            "move"
+          ],
+          "visual": {
+            "diagram": "route",
+            "step": 1
+          },
+          "text": "所属する駐屯地のある県まで、車での移動でした。"
+        },
+        {
+          "id": "c5c",
+          "kind": "fact",
+          "factIds": [
+            "move"
+          ],
+          "visual": {
+            "footage": "road"
+          },
+          "text": "一緒にいたのは、阿部容疑者です。"
+        },
+        {
+          "id": "c5d",
+          "kind": "fact",
+          "factIds": [
+            "leave"
+          ],
+          "visual": {
+            "footage": "asa",
+            "words": [
+              "24日の朝"
+            ]
+          },
+          "text": "24日の朝、3尉の部隊には、休暇の報告があったとされています。"
+        },
+        {
+          "id": "c5e",
+          "kind": "fact",
+          "factIds": [
+            "leave"
+          ],
+          "visual": {
+            "diagram": "quote",
+            "step": 8
+          },
+          "text": "「体調不良のため、休ませてもらいたい」、という内容だったとされています。"
+        },
+        {
+          "id": "c5f",
+          "kind": "unknown",
+          "factIds": [],
+          "visual": {
+            "footage": "asa",
+            "words": [
+              "誰が連絡した？"
+            ]
+          },
+          "text": "この連絡は、誰がしたのか。両県警が、経緯を調べています。"
+        },
+        {
+          "id": "c5g",
+          "kind": "fact",
+          "factIds": [
+            "call"
+          ],
+          "visual": {
+            "footage": "byouin"
+          },
+          "text": "その日の午後、知り合いの救急救命士が、重篤だと判断したといいます。"
+        },
+        {
+          "id": "c5h",
+          "kind": "fact",
+          "factIds": [
+            "call",
+            "death"
+          ],
+          "visual": {
+            "footage": "byouin",
+            "words": [
+              "病院へ搬送"
+            ]
+          },
+          "text": "阿部容疑者が救急搬送を要請し、3尉は病院へ運ばれたといいます。"
+        },
+        {
+          "id": "c5i",
+          "kind": "fact",
+          "factIds": [
+            "death"
+          ],
+          "visual": {
+            "footage": "sora",
+            "words": [
+              "25歳"
+            ]
+          },
+          "text": "しかし、3尉の死亡が確認されました。25歳でした。"
+        },
+        {
+          "id": "c5j",
+          "kind": "fact",
+          "factIds": [
+            "minister"
+          ],
+          "visual": {
+            "footage": "kaiken"
+          },
+          "text": "小泉防衛大臣は、12月の会見で、こう述べています。"
+        },
+        {
+          "id": "c5k",
+          "kind": "fact",
+          "factIds": [
+            "minister"
+          ],
+          "visual": {
+            "footage": "kaiken"
+          },
+          "text": "このようなことをする者がいたら、それは「自衛官とすら呼べない」。"
+        },
+        {
+          "id": "c5l",
+          "kind": "fact",
+          "factIds": [
+            "excuse"
+          ],
+          "visual": {
+            "footage": "tsukue",
+            "words": [
+              "捜査関係者の指摘"
+            ]
+          },
+          "text": "ある捜査関係者は、陳述書は「言い訳書」に過ぎないと指摘しています。"
+        },
+        {
+          "id": "c5m",
+          "kind": "fact",
+          "factIds": [
+            "unknown"
+          ],
+          "visual": {
+            "footage": "sign"
+          },
+          "text": "一方で、5人が容疑を認めているかどうかは、明らかにされていません。"
+        },
+        {
+          "id": "c5n",
+          "kind": "fact",
+          "factIds": [
+            "unknown"
+          ],
+          "visual": {
+            "footage": "mori",
+            "words": [
+              "捜査中"
+            ]
+          },
+          "text": "傷害致死の疑いも視野に、暴行と死亡の因果関係が、調べられています。"
+        },
+        {
+          "id": "c5o",
+          "kind": "fact",
+          "factIds": [
+            "view"
+          ],
+          "visual": {
+            "diagram": "versus",
+            "step": 3
+          },
+          "text": "なぜ、病院へ運ばれなかったのか。詳しい経緯は、これからの捜査に委ねられています。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "e2",
+          "kind": "closing",
+          "factIds": [],
+          "text": "この説明を、あなたはどう受け止めましたか？コメントで教えてください。"
+        },
+        {
+          "id": "e3",
+          "kind": "closing",
+          "factIds": [],
+          "text": "高評価とチャンネル登録も、お願いします。"
+        }
+      ]
+    }
+  ],
+  "sfx": [
+    {
+      "line": "o2",
+      "sound": "news-mt/boom-low",
+      "offset": -0.3
+    },
+    {
+      "line": "c1h",
+      "sound": "news-mt/heartbeat",
+      "offset": -0.3
+    },
+    {
+      "line": "c2h",
+      "sound": "news-mt/boom-low",
+      "offset": -0.3
+    },
+    {
+      "line": "c2k",
+      "sound": "news-mt/sting-dissonant",
+      "offset": -0.3
+    },
+    {
+      "line": "c3g",
+      "sound": "news-mt/swell-rise",
+      "offset": -2
+    },
+    {
+      "line": "c3n",
+      "sound": "news-mt/heartbeat",
+      "offset": -0.3
+    },
+    {
+      "line": "c4j",
+      "sound": "news-mt/boom-low",
+      "offset": -0.3
+    },
+    {
+      "line": "c5a",
+      "sound": "news-mt/whoosh-dark",
+      "offset": -0.3
+    },
+    {
+      "line": "c5f",
+      "sound": "news-mt/sting-dissonant",
+      "offset": -0.3
+    }
+  ]
+}

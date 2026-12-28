@@ -1,0 +1,27 @@
+{
+  "mp4Sha256": "c622fca2bc43556b9d0ee91081cf0e64ec891cb9c75da5494a55077ea3889a65",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-28T08:06:59.968Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒から松本駐屯地の看板の実写で、どこの話かすぐわかる",
+    "陳述書は黄、証言は赤の札で、誰の言葉か音がなくてもわかる",
+    "主張と証言を上下に並べる画面で食い違いが一目で見える"
+  ],
+  "weaknesses": [
+    "事件そのものの映像はなく、駐屯地の写真2枚と大臣会見以外はイメージ映像",
+    "正門の写真は小さめ",
+    "文字だけの画面が続くところがある"
+  ],
+  "strongestFrame": "「病院に連れて行ったら警察沙汰になる」の引用",
+  "weakestFrame": "正門の小さい写真",
+  "notes": [
+    "初版の代表コマ72枚と、直した19文の場面38枚を見て確認"
+  ]
+}
