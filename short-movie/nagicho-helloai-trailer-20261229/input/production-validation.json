@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-28T22:09:25.705Z",
+  "requestId": "pr-nagicho-helloai-phone-20261229-trailer-202612282117",
+  "scriptSha256": "6e5349402ed5b1535a50ded8ea901449d87f812417caf277792f55b04280f5be",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：confirm・receive・web・free・price・planunk・nolearn・consent・age"
+    ],
+    "blockingWarnings": []
+  }
+}

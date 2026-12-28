@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-hamaya-20261229",
+  "key": "main",
+  "requestId": "pr-tsugumi-hamaya-20261229-main-202612282111",
+  "requestPath": "campaigns/tsugumi-hamaya-20261229/production/video-main.json",
+  "productionId": "tsugumi-hamaya-20261229",
+  "importedAt": "2026-12-28T21:12:15.372Z"
+}

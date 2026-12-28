@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-28T22:09:26.610Z",
+  "requestId": "pr-tsugumi-hamaya-20261229-main-202612282111",
+  "scriptSha256": "360711d6aa38cd9a83031b39f828a86773c1ceb4a03cbdb33b5fa1c57bf06db5",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

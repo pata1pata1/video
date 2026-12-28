@@ -1,0 +1,178 @@
+{
+  "id": "nagicho-helloai-trailer-20261229",
+  "voice": {
+    "speaker": 11,
+    "name": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "speakerName": "JVNV 男性1",
+    "length": 0.77,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+    "speedScale": 1.25
+  },
+  "frame": "full",
+  "sentenceGap": 0.22,
+  "captionColor": "#1d4ed8",
+  "captionAccent": "#4de3ff",
+  "headingColor": "#0b5cff",
+  "warnColor": "#4de3ff",
+  "bgm": {
+    "file": "_shared/bgm/nagicho-calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+  "pronunciation": {
+    "AI": "エーアイ",
+    "Hello": "ハロー",
+    "3つ": "みっつ",
+    "個室": "こしつ"
+  },
+  "footage": {
+    "call": {
+      "query": "restaurant staff answering phone"
+    },
+    "hand": {
+      "query": "typing smartphone chat close up"
+    },
+    "rest": {
+      "query": "restaurant interior evening table"
+    },
+    "worry": {
+      "query": "worried man looking at smartphone"
+    },
+    "relax": {
+      "query": "woman smiling smartphone sofa"
+    },
+    "phone": {
+      "query": "man making phone call"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "call"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "お店への予約の電話、",
+          "caption": "お店への\n{予約の電話}",
+          "image": "call.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "AIが、代わりにかけてくれます。",
+          "caption": "{AI}が代わりに\nかけてくれます",
+          "image": "relax.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "launch",
+        "call"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "Helloという、",
+          "caption": "{Hello}という",
+          "image": "c1.jpg"
+        },
+        {
+          "text": "新しいアプリです。",
+          "caption": "新しいアプリです"
+        },
+        {
+          "text": "チャットで頼むと、",
+          "caption": "チャットで頼むと",
+          "image": "hand.mp4"
+        },
+        {
+          "text": "AIがお店に電話して、",
+          "caption": "AIがお店に\n電話して",
+          "image": "call.mp4"
+        },
+        {
+          "text": "空席を聞いてくれます。",
+          "caption": "{空席}を\n聞いてくれます",
+          "image": "rest.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "live"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "会話は、その場で文字に。",
+          "caption": "会話は\nその場で{文字}に",
+          "image": "c2a.jpg"
+        },
+        {
+          "text": "個室も聞いて、と、",
+          "caption": "「個室も聞いて」と",
+          "image": "c2.jpg"
+        },
+        {
+          "text": "途中で指示も足せます。",
+          "caption": "途中で{指示}も\n足せます",
+          "image": "phone.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "rec",
+        "keep"
+      ],
+      "attribution": [
+        "規約"
+      ],
+      "cards": [
+        {
+          "text": "ただし、規約では、",
+          "caption": "ただし規約では",
+          "image": "worry.mp4"
+        },
+        {
+          "text": "通話は録音されます。",
+          "caption": "通話は\n{録音}されます",
+          "image": "c3.jpg"
+        },
+        {
+          "text": "アカウントを消しても、",
+          "caption": "アカウントを\n消しても",
+          "image": "worry.mp4"
+        },
+        {
+          "text": "録音は、すぐには消えません。",
+          "caption": "録音は\n{すぐには消えません}"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "料金と、頼む前に見る3つは、",
+          "caption": "料金と、頼む前に\n見る{3つ}は",
+          "image": "hand.mp4"
+        },
+        {
+          "text": "本編で紹介しています。",
+          "caption": "{本編}で\n紹介しています",
+          "image": "relax.mp4"
+        }
+      ]
+    }
+  ]
+}

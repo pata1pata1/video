@@ -1,0 +1,1321 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-28T22:03:04.016Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 86,
+      "scores": {
+        "hookQuality": 100,
+        "visualPacing": 99,
+        "visualVariety": 88,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 97,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 90,
+        "visualStrength": 71,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 99,
+          "findings": [
+            "同じ画面が最長 6.2 秒続く（entrance.mp4。目安 6 秒以内）"
+          ],
+          "fixes": [
+            "1文ごと（2〜4秒）に画を変える。同じ画像を続けるならズーム先・切り抜きを変えて別カットにする"
+          ]
+        },
+        "visualVariety": {
+          "score": 88,
+          "findings": [
+            "同じデザインの画面が 5 回続く。切り替えの回数は多くても、見た目が変わらない"
+          ],
+          "fixes": [
+            "同じデザインの画面を3回以上続けない（実写・地図・数字・図解を交互に）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 97,
+          "findings": [
+            "1 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 90,
+          "findings": [
+            "前置き・つなぎ・締めの文が 2/10 文"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 71,
+          "findings": [
+            "映像の強さで overallQuality を 86 点までに抑えた（重み付きの平均 93）"
+          ],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.61,
+            "diagramRatio": 0.23,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 0,
+              "measured": 22,
+              "maxDiff": 0.053
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 2,
+                "to": 3,
+                "frames": 2
+              },
+              {
+                "from": 43,
+                "to": 45.5,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.444,
+                "colors": 508,
+                "flat": 0.233,
+                "contrast": 0.464,
+                "photoLike": true,
+                "motion": 0.036
+              },
+              {
+                "t": 1,
+                "edge": 0.463,
+                "colors": 584,
+                "flat": 0.232,
+                "contrast": 0.474,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 2,
+                "edge": 0.136,
+                "colors": 263,
+                "flat": 0.648,
+                "contrast": 0.341,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 3,
+                "edge": 0.139,
+                "colors": 275,
+                "flat": 0.641,
+                "contrast": 0.342,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 5,
+                "edge": 0.317,
+                "colors": 442,
+                "flat": 0.21,
+                "contrast": 0.329,
+                "photoLike": true,
+                "motion": 0.026
+              },
+              {
+                "t": 8,
+                "edge": 0.121,
+                "colors": 260,
+                "flat": 0.671,
+                "contrast": 0.349,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 10.5,
+                "edge": 0.308,
+                "colors": 433,
+                "flat": 0.19,
+                "contrast": 0.323,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 13,
+                "edge": 0.173,
+                "colors": 300,
+                "flat": 0.555,
+                "contrast": 0.353,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 15.5,
+                "edge": 0.467,
+                "colors": 421,
+                "flat": 0.223,
+                "contrast": 0.441,
+                "photoLike": true,
+                "motion": 0.012
+              },
+              {
+                "t": 18,
+                "edge": 0.469,
+                "colors": 424,
+                "flat": 0.218,
+                "contrast": 0.43,
+                "photoLike": true,
+                "motion": 0.015
+              },
+              {
+                "t": 20.5,
+                "edge": 0.347,
+                "colors": 274,
+                "flat": 0.301,
+                "contrast": 0.592,
+                "photoLike": true,
+                "motion": 0.027
+              },
+              {
+                "t": 23,
+                "edge": 0.357,
+                "colors": 243,
+                "flat": 0.286,
+                "contrast": 0.468,
+                "photoLike": true,
+                "motion": 0.034
+              },
+              {
+                "t": 25.5,
+                "edge": 0.128,
+                "colors": 217,
+                "flat": 0.601,
+                "contrast": 0.378,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 28,
+                "edge": 0.205,
+                "colors": 254,
+                "flat": 0.291,
+                "contrast": 0.429,
+                "photoLike": true,
+                "motion": 0.015
+              },
+              {
+                "t": 30.5,
+                "edge": 0.282,
+                "colors": 347,
+                "flat": 0.281,
+                "contrast": 0.45,
+                "photoLike": true,
+                "motion": 0.021
+              },
+              {
+                "t": 33,
+                "edge": 0.32,
+                "colors": 349,
+                "flat": 0.262,
+                "contrast": 0.434,
+                "photoLike": true,
+                "motion": 0.021
+              },
+              {
+                "t": 35.5,
+                "edge": 0.173,
+                "colors": 270,
+                "flat": 0.605,
+                "contrast": 0.357,
+                "photoLike": false,
+                "motion": 0.007
+              },
+              {
+                "t": 38,
+                "edge": 0.054,
+                "colors": 56,
+                "flat": 0.83,
+                "contrast": 0.194,
+                "photoLike": false,
+                "motion": 0.036
+              },
+              {
+                "t": 40.5,
+                "edge": 0.54,
+                "colors": 759,
+                "flat": 0.088,
+                "contrast": 0.466,
+                "photoLike": true,
+                "motion": 0.016
+              },
+              {
+                "t": 43,
+                "edge": 0.218,
+                "colors": 215,
+                "flat": 0.713,
+                "contrast": 0.467,
+                "photoLike": false,
+                "motion": 0.016
+              },
+              {
+                "t": 45.5,
+                "edge": 0.222,
+                "colors": 276,
+                "flat": 0.658,
+                "contrast": 0.449,
+                "photoLike": false,
+                "motion": 0.053
+              },
+              {
+                "t": 48,
+                "edge": 0.507,
+                "colors": 621,
+                "flat": 0.197,
+                "contrast": 0.465,
+                "photoLike": true,
+                "motion": 0.01
+              },
+              {
+                "t": 50.51,
+                "edge": 0.323,
+                "colors": 290,
+                "flat": 0.247,
+                "contrast": 0.311,
+                "photoLike": true,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "冒頭（赤い背景に並ぶ破魔矢）",
+            "weakestFrame": "満月の場面",
+            "strengths": [
+              "冒頭0秒から、授与所に並ぶ破魔矢の実物の写真",
+              "向き・場所・期間を、神棚・床の間の実写と自作の絵で1つずつ見せる"
+            ],
+            "weaknesses": [
+              "家を建てるお祭りの話は、作業場のイメージ映像で代えている",
+              "満月の場面はやや暗い"
+            ],
+            "visualImpactAssessment": "実物の写真が主役で、紫と金の色でまとまっている"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.61,
+        "diagramRatio": 0.23,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 0,
+          "measured": 22,
+          "maxDiff": 0.053
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 2,
+            "to": 3,
+            "frames": 2
+          },
+          {
+            "from": 43,
+            "to": 45.5,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.444,
+            "colors": 508,
+            "flat": 0.233,
+            "contrast": 0.464,
+            "photoLike": true,
+            "motion": 0.036
+          },
+          {
+            "t": 1,
+            "edge": 0.463,
+            "colors": 584,
+            "flat": 0.232,
+            "contrast": 0.474,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 2,
+            "edge": 0.136,
+            "colors": 263,
+            "flat": 0.648,
+            "contrast": 0.341,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 3,
+            "edge": 0.139,
+            "colors": 275,
+            "flat": 0.641,
+            "contrast": 0.342,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 5,
+            "edge": 0.317,
+            "colors": 442,
+            "flat": 0.21,
+            "contrast": 0.329,
+            "photoLike": true,
+            "motion": 0.026
+          },
+          {
+            "t": 8,
+            "edge": 0.121,
+            "colors": 260,
+            "flat": 0.671,
+            "contrast": 0.349,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 10.5,
+            "edge": 0.308,
+            "colors": 433,
+            "flat": 0.19,
+            "contrast": 0.323,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 13,
+            "edge": 0.173,
+            "colors": 300,
+            "flat": 0.555,
+            "contrast": 0.353,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 15.5,
+            "edge": 0.467,
+            "colors": 421,
+            "flat": 0.223,
+            "contrast": 0.441,
+            "photoLike": true,
+            "motion": 0.012
+          },
+          {
+            "t": 18,
+            "edge": 0.469,
+            "colors": 424,
+            "flat": 0.218,
+            "contrast": 0.43,
+            "photoLike": true,
+            "motion": 0.015
+          },
+          {
+            "t": 20.5,
+            "edge": 0.347,
+            "colors": 274,
+            "flat": 0.301,
+            "contrast": 0.592,
+            "photoLike": true,
+            "motion": 0.027
+          },
+          {
+            "t": 23,
+            "edge": 0.357,
+            "colors": 243,
+            "flat": 0.286,
+            "contrast": 0.468,
+            "photoLike": true,
+            "motion": 0.034
+          },
+          {
+            "t": 25.5,
+            "edge": 0.128,
+            "colors": 217,
+            "flat": 0.601,
+            "contrast": 0.378,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 28,
+            "edge": 0.205,
+            "colors": 254,
+            "flat": 0.291,
+            "contrast": 0.429,
+            "photoLike": true,
+            "motion": 0.015
+          },
+          {
+            "t": 30.5,
+            "edge": 0.282,
+            "colors": 347,
+            "flat": 0.281,
+            "contrast": 0.45,
+            "photoLike": true,
+            "motion": 0.021
+          },
+          {
+            "t": 33,
+            "edge": 0.32,
+            "colors": 349,
+            "flat": 0.262,
+            "contrast": 0.434,
+            "photoLike": true,
+            "motion": 0.021
+          },
+          {
+            "t": 35.5,
+            "edge": 0.173,
+            "colors": 270,
+            "flat": 0.605,
+            "contrast": 0.357,
+            "photoLike": false,
+            "motion": 0.007
+          },
+          {
+            "t": 38,
+            "edge": 0.054,
+            "colors": 56,
+            "flat": 0.83,
+            "contrast": 0.194,
+            "photoLike": false,
+            "motion": 0.036
+          },
+          {
+            "t": 40.5,
+            "edge": 0.54,
+            "colors": 759,
+            "flat": 0.088,
+            "contrast": 0.466,
+            "photoLike": true,
+            "motion": 0.016
+          },
+          {
+            "t": 43,
+            "edge": 0.218,
+            "colors": 215,
+            "flat": 0.713,
+            "contrast": 0.467,
+            "photoLike": false,
+            "motion": 0.016
+          },
+          {
+            "t": 45.5,
+            "edge": 0.222,
+            "colors": 276,
+            "flat": 0.658,
+            "contrast": 0.449,
+            "photoLike": false,
+            "motion": 0.053
+          },
+          {
+            "t": 48,
+            "edge": 0.507,
+            "colors": 621,
+            "flat": 0.197,
+            "contrast": 0.465,
+            "photoLike": true,
+            "motion": 0.01
+          },
+          {
+            "t": 50.51,
+            "edge": 0.323,
+            "colors": 290,
+            "flat": 0.247,
+            "contrast": 0.311,
+            "photoLike": true,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "冒頭（赤い背景に並ぶ破魔矢）",
+        "weakestFrame": "満月の場面",
+        "strengths": [
+          "冒頭0秒から、授与所に並ぶ破魔矢の実物の写真",
+          "向き・場所・期間を、神棚・床の間の実写と自作の絵で1つずつ見せる"
+        ],
+        "weaknesses": [
+          "家を建てるお祭りの話は、作業場のイメージ映像で代えている",
+          "満月の場面はやや暗い"
+        ],
+        "visualImpactAssessment": "実物の写真が主役で、紫と金の色でまとまっている"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-28T22:26:37.317Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 78,
+      "scores": {
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "visualVariety": 94,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 97,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 90,
+        "visualStrength": 55,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 94,
+          "findings": [
+            "同じデザインの画面が 4 回続く。切り替えの回数は多くても、見た目が変わらない"
+          ],
+          "fixes": [
+            "同じデザインの画面を3回以上続けない（実写・地図・数字・図解を交互に）"
+          ]
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 97,
+          "findings": [
+            "1 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 90,
+          "findings": [
+            "前置き・つなぎ・締めの文が 2/10 文"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 55,
+          "findings": [
+            "同じデザインの図・カードが 3 画面続く",
+            "実写の画面が画面時間の 30%（目安 60% 以上）",
+            "図・カード・抽象画像が画面時間の 57%（50% 以上なので上限 55 点）",
+            "映像の強さで overallQuality を 78 点までに抑えた（重み付きの平均 91）"
+          ],
+          "fixes": [
+            "模式図だけで構成しない。図解の間に実物・場所・公式素材を挟む",
+            "可能なら実物・公式素材・場所・物・車両・製品を見せる"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.39,
+            "diagramRatio": 0.57,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 0,
+              "measured": 22,
+              "maxDiff": 0.053
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 2,
+                "to": 3,
+                "frames": 2
+              },
+              {
+                "from": 13,
+                "to": 15.5,
+                "frames": 2
+              },
+              {
+                "from": 20.5,
+                "to": 23,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.444,
+                "colors": 508,
+                "flat": 0.233,
+                "contrast": 0.464,
+                "photoLike": true,
+                "motion": 0.036
+              },
+              {
+                "t": 1,
+                "edge": 0.463,
+                "colors": 584,
+                "flat": 0.232,
+                "contrast": 0.474,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 2,
+                "edge": 0.136,
+                "colors": 263,
+                "flat": 0.648,
+                "contrast": 0.341,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 3,
+                "edge": 0.139,
+                "colors": 275,
+                "flat": 0.641,
+                "contrast": 0.342,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 5,
+                "edge": 0.317,
+                "colors": 442,
+                "flat": 0.21,
+                "contrast": 0.329,
+                "photoLike": true,
+                "motion": 0.026
+              },
+              {
+                "t": 8,
+                "edge": 0.121,
+                "colors": 260,
+                "flat": 0.671,
+                "contrast": 0.349,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 10.5,
+                "edge": 0.308,
+                "colors": 433,
+                "flat": 0.19,
+                "contrast": 0.323,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 13,
+                "edge": 0.173,
+                "colors": 300,
+                "flat": 0.555,
+                "contrast": 0.353,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 15.5,
+                "edge": 0.176,
+                "colors": 288,
+                "flat": 0.573,
+                "contrast": 0.374,
+                "photoLike": false,
+                "motion": 0.004
+              },
+              {
+                "t": 18,
+                "edge": 0.191,
+                "colors": 305,
+                "flat": 0.546,
+                "contrast": 0.37,
+                "photoLike": true,
+                "motion": 0.003
+              },
+              {
+                "t": 20.5,
+                "edge": 0.201,
+                "colors": 217,
+                "flat": 0.571,
+                "contrast": 0.383,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 23,
+                "edge": 0.163,
+                "colors": 221,
+                "flat": 0.596,
+                "contrast": 0.364,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 25.5,
+                "edge": 0.123,
+                "colors": 225,
+                "flat": 0.611,
+                "contrast": 0.378,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 28,
+                "edge": 0.201,
+                "colors": 252,
+                "flat": 0.29,
+                "contrast": 0.429,
+                "photoLike": true,
+                "motion": 0.015
+              },
+              {
+                "t": 30.5,
+                "edge": 0.133,
+                "colors": 222,
+                "flat": 0.593,
+                "contrast": 0.371,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 33,
+                "edge": 0.174,
+                "colors": 168,
+                "flat": 0.643,
+                "contrast": 0.592,
+                "photoLike": false,
+                "motion": 0.012
+              },
+              {
+                "t": 35.5,
+                "edge": 0.112,
+                "colors": 246,
+                "flat": 0.671,
+                "contrast": 0.308,
+                "photoLike": false,
+                "motion": 0.003
+              },
+              {
+                "t": 38,
+                "edge": 0.054,
+                "colors": 55,
+                "flat": 0.831,
+                "contrast": 0.194,
+                "photoLike": false,
+                "motion": 0.036
+              },
+              {
+                "t": 40.5,
+                "edge": 0.219,
+                "colors": 286,
+                "flat": 0.569,
+                "contrast": 0.387,
+                "photoLike": false,
+                "motion": 0.006
+              },
+              {
+                "t": 43,
+                "edge": 0.534,
+                "colors": 742,
+                "flat": 0.09,
+                "contrast": 0.46,
+                "photoLike": true,
+                "motion": 0.012
+              },
+              {
+                "t": 45.5,
+                "edge": 0.224,
+                "colors": 274,
+                "flat": 0.658,
+                "contrast": 0.449,
+                "photoLike": false,
+                "motion": 0.053
+              },
+              {
+                "t": 48,
+                "edge": 0.506,
+                "colors": 624,
+                "flat": 0.196,
+                "contrast": 0.466,
+                "photoLike": true,
+                "motion": 0.01
+              },
+              {
+                "t": 50.51,
+                "edge": 0.322,
+                "colors": 288,
+                "flat": 0.248,
+                "contrast": 0.311,
+                "photoLike": true,
+                "motion": null
+              }
+            ],
+            "strongestFrame": "冒頭（赤い背景に並ぶ破魔矢）",
+            "weakestFrame": "満月の場面",
+            "strengths": [
+              "冒頭0秒から、授与所に並ぶ破魔矢の実物の写真",
+              "向き・場所・期間を、神棚・床の間の実写と自作の絵で1つずつ見せる"
+            ],
+            "weaknesses": [
+              "後半は自作の絵が続く",
+              "満月の場面はやや暗い"
+            ],
+            "visualImpactAssessment": "実物の写真が主役で、紫と金の色でまとまっている"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.39,
+        "diagramRatio": 0.57,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 0,
+          "measured": 22,
+          "maxDiff": 0.053
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 2,
+            "to": 3,
+            "frames": 2
+          },
+          {
+            "from": 13,
+            "to": 15.5,
+            "frames": 2
+          },
+          {
+            "from": 20.5,
+            "to": 23,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.444,
+            "colors": 508,
+            "flat": 0.233,
+            "contrast": 0.464,
+            "photoLike": true,
+            "motion": 0.036
+          },
+          {
+            "t": 1,
+            "edge": 0.463,
+            "colors": 584,
+            "flat": 0.232,
+            "contrast": 0.474,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 2,
+            "edge": 0.136,
+            "colors": 263,
+            "flat": 0.648,
+            "contrast": 0.341,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 3,
+            "edge": 0.139,
+            "colors": 275,
+            "flat": 0.641,
+            "contrast": 0.342,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 5,
+            "edge": 0.317,
+            "colors": 442,
+            "flat": 0.21,
+            "contrast": 0.329,
+            "photoLike": true,
+            "motion": 0.026
+          },
+          {
+            "t": 8,
+            "edge": 0.121,
+            "colors": 260,
+            "flat": 0.671,
+            "contrast": 0.349,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 10.5,
+            "edge": 0.308,
+            "colors": 433,
+            "flat": 0.19,
+            "contrast": 0.323,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 13,
+            "edge": 0.173,
+            "colors": 300,
+            "flat": 0.555,
+            "contrast": 0.353,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 15.5,
+            "edge": 0.176,
+            "colors": 288,
+            "flat": 0.573,
+            "contrast": 0.374,
+            "photoLike": false,
+            "motion": 0.004
+          },
+          {
+            "t": 18,
+            "edge": 0.191,
+            "colors": 305,
+            "flat": 0.546,
+            "contrast": 0.37,
+            "photoLike": true,
+            "motion": 0.003
+          },
+          {
+            "t": 20.5,
+            "edge": 0.201,
+            "colors": 217,
+            "flat": 0.571,
+            "contrast": 0.383,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 23,
+            "edge": 0.163,
+            "colors": 221,
+            "flat": 0.596,
+            "contrast": 0.364,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 25.5,
+            "edge": 0.123,
+            "colors": 225,
+            "flat": 0.611,
+            "contrast": 0.378,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 28,
+            "edge": 0.201,
+            "colors": 252,
+            "flat": 0.29,
+            "contrast": 0.429,
+            "photoLike": true,
+            "motion": 0.015
+          },
+          {
+            "t": 30.5,
+            "edge": 0.133,
+            "colors": 222,
+            "flat": 0.593,
+            "contrast": 0.371,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 33,
+            "edge": 0.174,
+            "colors": 168,
+            "flat": 0.643,
+            "contrast": 0.592,
+            "photoLike": false,
+            "motion": 0.012
+          },
+          {
+            "t": 35.5,
+            "edge": 0.112,
+            "colors": 246,
+            "flat": 0.671,
+            "contrast": 0.308,
+            "photoLike": false,
+            "motion": 0.003
+          },
+          {
+            "t": 38,
+            "edge": 0.054,
+            "colors": 55,
+            "flat": 0.831,
+            "contrast": 0.194,
+            "photoLike": false,
+            "motion": 0.036
+          },
+          {
+            "t": 40.5,
+            "edge": 0.219,
+            "colors": 286,
+            "flat": 0.569,
+            "contrast": 0.387,
+            "photoLike": false,
+            "motion": 0.006
+          },
+          {
+            "t": 43,
+            "edge": 0.534,
+            "colors": 742,
+            "flat": 0.09,
+            "contrast": 0.46,
+            "photoLike": true,
+            "motion": 0.012
+          },
+          {
+            "t": 45.5,
+            "edge": 0.224,
+            "colors": 274,
+            "flat": 0.658,
+            "contrast": 0.449,
+            "photoLike": false,
+            "motion": 0.053
+          },
+          {
+            "t": 48,
+            "edge": 0.506,
+            "colors": 624,
+            "flat": 0.196,
+            "contrast": 0.466,
+            "photoLike": true,
+            "motion": 0.01
+          },
+          {
+            "t": 50.51,
+            "edge": 0.322,
+            "colors": 288,
+            "flat": 0.248,
+            "contrast": 0.311,
+            "photoLike": true,
+            "motion": null
+          }
+        ],
+        "strongestFrame": "冒頭（赤い背景に並ぶ破魔矢）",
+        "weakestFrame": "満月の場面",
+        "strengths": [
+          "冒頭0秒から、授与所に並ぶ破魔矢の実物の写真",
+          "向き・場所・期間を、神棚・床の間の実写と自作の絵で1つずつ見せる"
+        ],
+        "weaknesses": [
+          "後半は自作の絵が続く",
+          "満月の場面はやや暗い"
+        ],
+        "visualImpactAssessment": "実物の写真が主役で、紫と金の色でまとまっている"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 78,
+    "scores": {
+      "hookQuality": 100,
+      "visualPacing": 100,
+      "visualVariety": 94,
+      "onScreenTextLoad": 100,
+      "subtitleReadability": 97,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "informationDensity": 90,
+      "visualStrength": 55,
+      "retentionRisk": 100
+    },
+    "escalation": null
+  }
+}

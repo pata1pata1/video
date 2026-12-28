@@ -1,0 +1,100 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "call.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "固定電話で話す女性（Pexels、横長の映像を切り抜き、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "relax.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スマホを見てほほえむ女性（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c1.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "スマホと電話のイラストに Hello（自作）",
+      "onScreenText": [
+        "Hello"
+      ]
+    },
+    {
+      "file": "hand.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スマホを使う手元（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "rest.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "夜の飲食店（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c2a.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "会話が文字になるイメージ（自作。実際の画面ではない）",
+      "onScreenText": [
+        "（イメージ）"
+      ]
+    },
+    {
+      "file": "c2.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "通話の文字のイメージ（自作。実際の画面ではない）",
+      "onScreenText": [
+        "個室も聞いて",
+        "（イメージ）"
+      ]
+    },
+    {
+      "file": "phone.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スマホを操作する男性（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "worry.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スマホを見て考える男性（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "c3.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "録音のマーク（自作）",
+      "onScreenText": [
+        "通話を録音"
+      ]
+    }
+  ]
+}

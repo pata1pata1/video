@@ -1,0 +1,22 @@
+{
+  "mp4Sha256": "aa552b99490456ea49cfe8ec7121e10fffad150d81480e5b51b9047fcdcbe2bb",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-28T22:27:37.658Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭から受話器で話す人の大きな画で、電話の話と分かる",
+    "会話の文字→「個室も聞いて」の順に出て、機能が分かる。録音の赤いマークで注意点が一目で伝わる"
+  ],
+  "weaknesses": [
+    "実際の Hello の画面はなく、すべてイメージ映像と自作の図"
+  ],
+  "strongestFrame": "冒頭（受話器で話す女性）",
+  "weakestFrame": "スマホを見る男性の寄り",
+  "visualImpactAssessment": "人物の実写が中心で、アプリの説明だけを図にしている"
+}
