@@ -1,0 +1,215 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-29T09:25:57.078Z",
+      "rulesVersion": "clip-v1",
+      "gate": "pass",
+      "overallQuality": 100,
+      "scores": {
+        "rights": 100,
+        "credit": 100,
+        "titleHook": 100,
+        "narrationShare": 98,
+        "subtitleReadability": 100,
+        "duration": 100,
+        "audioQuality": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "rights": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "credit": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "titleHook": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationShare": {
+          "score": 98,
+          "findings": [
+            "ナレーションが全体の 76%（75% まで。元の音を残す）"
+          ],
+          "fixes": [
+            "ナレーションは要所だけにし、映像の見どころでは元の音を聞かせる"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "元の63秒から見どころ5か所をつないで34秒。最後は同じ場面のスロー再生",
+        "歩行者の顔がはっきり映る46秒前後は使っていない。映る2人は後ろ姿",
+        "場所・グループ名・素性・違反は言わない。2024年11月の投稿と画面に表示"
+      ],
+      "visualEvidence": null,
+      "humanComparison": null,
+      "rules": {
+        "version": "clip-v1",
+        "duration": {
+          "ideal": [
+            15,
+            60
+          ],
+          "max": 90
+        },
+        "titleAtMax": 1,
+        "narrationShare": {
+          "min": 0.1,
+          "max": 0.6,
+          "dangerMax": 0.75
+        },
+        "subtitle": {
+          "maxChars": 16
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      }
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-29T09:32:33.359Z",
+      "rulesVersion": "clip-v1",
+      "gate": "pass",
+      "overallQuality": 100,
+      "scores": {
+        "rights": 100,
+        "credit": 100,
+        "titleHook": 100,
+        "narrationShare": 99,
+        "subtitleReadability": 100,
+        "duration": 100,
+        "audioQuality": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "rights": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "credit": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "titleHook": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationShare": {
+          "score": 99,
+          "findings": [
+            "ナレーションが全体の 75%（75% まで。元の音を残す）"
+          ],
+          "fixes": [
+            "ナレーションは要所だけにし、映像の見どころでは元の音を聞かせる"
+          ]
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "元の63秒から見どころ6か所をつないで22.8秒。バイクを追うように切り出した",
+        "Codex の指摘で冒頭を差し替え、後半の重複を短くした",
+        "歩行者の顔がはっきり映る46秒前後は使っていない",
+        "場所・グループ名・素性・違反は言わない。2024年11月の投稿と画面に表示"
+      ],
+      "visualEvidence": null,
+      "humanComparison": null,
+      "rules": {
+        "version": "clip-v1",
+        "duration": {
+          "ideal": [
+            15,
+            60
+          ],
+          "max": 90
+        },
+        "titleAtMax": 1,
+        "narrationShare": {
+          "min": 0.1,
+          "max": 0.6,
+          "dangerMax": 0.75
+        },
+        "subtitle": {
+          "maxChars": 16
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 100,
+    "scores": {
+      "rights": 100,
+      "credit": 100,
+      "titleHook": 100,
+      "narrationShare": 99,
+      "subtitleReadability": 100,
+      "duration": 100,
+      "audioQuality": 100
+    },
+    "escalation": null
+  }
+}

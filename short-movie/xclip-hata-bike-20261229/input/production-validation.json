@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-29T09:29:05.806Z",
+  "requestId": "pr-xclip-hata-bike-20261229-main-202612290919",
+  "scriptSha256": "b3040f87180005ce6288b18e6c1cf1a2c766f6937b55608cd9cad75c5753dbee",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}
