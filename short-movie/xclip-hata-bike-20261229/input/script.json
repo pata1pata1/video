@@ -10,7 +10,7 @@
  "clip": {
   "file": "source.mp4",
   "start": 0,
-  "end": 22.8,
+  "end": 48,
   "width": 1080,
   "height": 1920
  },
@@ -21,14 +21,11 @@
   "captionY": 1330
  },
  "voice": {
-  "speaker": 13,
-  "name": "雪代 香乃",
-  "engine": "sbv2",
-  "model": "Kano-Yukishiro",
-  "speakerName": "雪代 香乃",
-  "length": 0.85,
-  "credit": "",
-  "speedScale": 1.25
+  "speaker": 10,
+  "name": "雨晴はう",
+  "speakerName": "雨晴はう",
+  "speedScale": 1.2,
+  "credit": "VOICEVOX:雨晴はう"
  },
  "pronunciation": {
   "2人乗り": "ふたりのり",
@@ -41,13 +38,31 @@
    "style": "title",
    "cards": [
     {
-     "text": "パトカーの前を何度も走る、旗のバイク！",
-     "caption": "パトカーの前を\n何度も走る旗のバイク"
+     "text": "パトカーを挑発する、暴走族！",
+     "caption": "パトカーを\n挑発する暴走族"
     }
    ]
   },
   {
-   "at": 7.3,
+   "at": 6,
+   "cards": [
+    {
+     "text": "でも、これで終わりません。",
+     "caption": "でも\nこれで終わりません"
+    }
+   ]
+  },
+  {
+   "at": 13.6,
+   "cards": [
+    {
+     "text": "パトカーの前を、また通ります。",
+     "caption": "パトカーの前を\nまた通ります"
+    }
+   ]
+  },
+  {
+   "at": 21.8,
    "cards": [
     {
      "text": "すぐ横を、車が走っています。",
@@ -60,20 +75,25 @@
    ]
   },
   {
-   "at": 12.6,
+   "at": 31.2,
    "cards": [
     {
-     "text": "何台ものパトカーを前に、",
-     "caption": "何台もの\nパトカーを前に"
-    },
-    {
-     "text": "まだ回っています。",
-     "caption": "まだ回っています"
+     "text": "まだ、やめません。",
+     "caption": "まだやめません"
     }
    ]
   },
   {
-   "at": 18.5,
+   "at": 39.2,
+   "cards": [
+    {
+     "text": "ついに、目の前まで来ました！",
+     "caption": "ついに\n目の前まで来ました！"
+    }
+   ]
+  },
+  {
+   "at": 44.1,
    "cards": [
     {
      "text": "ぶつかったら大事故です。",
@@ -87,5 +107,5 @@
   }
  ],
  "lines": [],
- "credit": "出典：X @zGgJ4OhCDo4UaGG（2024年11月の投稿）"
+ "credit": "出典：X @zGgJ4OhCDo4UaGG（2024年11月の投稿）／VOICEVOX:雨晴はう"
 }
