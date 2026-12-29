@@ -1,0 +1,25 @@
+{
+  "mp4Sha256": "45efdfe08fa41fa939566b3596eb5bc896bc209d53a40c96bc77b8f388d1f9e6",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-29T13:06:57.540Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭から ChatGPT の文字とスマホを使う人で、何の話か分かる",
+    "白書の『約4割』を大きく見せ、打つ言葉と答えの例を吹き出しで真似できる"
+  ],
+  "weaknesses": [
+    "実際の ChatGPT の画面はなく、自作の例と表示している。吹き出しの場面が約9秒続く"
+  ],
+  "strongestFrame": "打つ言葉の吹き出し（上司に送るていねいな文にして）",
+  "weakestFrame": "暗い背景のスマホの手元",
+  "visualImpactAssessment": "実写と吹き出しが交互に出て単調ではない。強い驚きのある画はなく、役立つ情報で見せる動画",
+  "improvements": [
+    "次は許可のある実際の画面を使う"
+  ]
+}

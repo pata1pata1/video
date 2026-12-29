@@ -1,0 +1,206 @@
+{
+  "maxAttempts": 3,
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 91,
+    "scores": {
+      "visualStrength": 81,
+      "hookQuality": 100,
+      "visualPacing": 100,
+      "onScreenTextLoad": 100,
+      "duration": 100,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "structure": 100
+    },
+    "escalation": null
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-29T12:34:01.946Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 92,
+      "scores": {
+        "visualStrength": 84,
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "structure": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 84,
+          "findings": [
+            "目視：冒頭0秒から『ChatGPT 何を聞けばいい？』で結論の約束が分かる",
+            "目視：打つ言葉の吹き出しが大きく、一時停止して写せる",
+            "目視：会話は例で、実際の画面ではないと表示",
+            "目視：人物・飲食店・仕事の実写を間に入れている",
+            "目視：実際の ChatGPT の画面はない。紺の文字カードが多め"
+          ],
+          "fixes": [
+            "この出来事そのものの映像・公式素材・報道写真（権利と出典を確認）を探す。イメージ映像と図だけで構成しない"
+          ],
+          "evidence": {
+            "judgmentSource": "measured+claude-review",
+            "realFootageRatio": 1,
+            "eventRatio": 0.6729660275011348,
+            "movingRatio": 0.32703397249886523
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "冒頭0秒から『ChatGPT 何を聞けばいい？』で結論の約束が分かる",
+        "打つ言葉の吹き出しが大きく、一時停止して写せる",
+        "会話は例で、実際の画面ではないと表示",
+        "人物・飲食店・仕事の実写を間に入れている",
+        "実際の ChatGPT の画面はない。紺の文字カードが多め"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "measured+claude-review",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "e557114c206359bbaa9dce3b8a88a0f3dc522dc1f0e59b1ebe3c86b9ddc116bf",
+      "escalation": null
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-29T13:00:26.031Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 91,
+      "scores": {
+        "visualStrength": 81,
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "structure": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 81,
+          "findings": [
+            "動く映像 23%",
+            "目視：冒頭0秒から『ChatGPT 何を聞けばいい？』で結論の約束が分かる",
+            "目視：打つ言葉の吹き出しが大きく、一時停止して写せる",
+            "目視：会話は例で、実際の画面ではないと表示",
+            "目視：頼む前と後、英語と日本語を並べた比較の図で変化が一目で分かる",
+            "目視：実際の ChatGPT の画面はない。紺の文字カードが多め"
+          ],
+          "fixes": [
+            "この出来事そのものの映像・公式素材・報道写真（権利と出典を確認）を探す。イメージ映像と図だけで構成しない"
+          ],
+          "evidence": {
+            "judgmentSource": "measured+claude-review",
+            "realFootageRatio": 1,
+            "eventRatio": 0.7683945369132493,
+            "movingRatio": 0.23160546308675056
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "冒頭0秒から『ChatGPT 何を聞けばいい？』で結論の約束が分かる",
+        "打つ言葉の吹き出しが大きく、一時停止して写せる",
+        "会話は例で、実際の画面ではないと表示",
+        "頼む前と後、英語と日本語を並べた比較の図で変化が一目で分かる",
+        "実際の ChatGPT の画面はない。紺の文字カードが多め"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "measured+claude-review",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "838bf28fef112f71055e0df8b7dc38ed4a271db1fc6e45ed256bec523a91ddc3",
+      "escalation": null
+    }
+  ]
+}

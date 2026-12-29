@@ -1,0 +1,218 @@
+{
+  "id": "nagicho-chatgpt-trailer-20261229",
+  "voice": {
+    "speaker": 11,
+    "name": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "speakerName": "JVNV 男性1",
+    "length": 0.77,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+    "speedScale": 1.25
+  },
+  "frame": "full",
+  "sentenceGap": 0.22,
+  "captionColor": "#1d4ed8",
+  "captionAccent": "#4de3ff",
+  "headingColor": "#0b5cff",
+  "warnColor": "#4de3ff",
+  "bgm": {
+    "file": "_shared/bgm/nagicho-calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+  "pronunciation": {
+    "ChatGPT": "チャットジーピーティー",
+    "AI": "エーアイ",
+    "明日": "あした",
+    "何を": "なにを",
+    "2つ": "ふたつ",
+    "伺え": "うかがえ",
+    "何度": "なんど",
+    "約4割": "やくよんわり",
+    "無料": "むりょう"
+  },
+  "footage": {
+    "think": {
+      "query": "woman thinking smartphone"
+    },
+    "type": {
+      "query": "typing smartphone close up hands"
+    },
+    "office": {
+      "query": "office worker looking at smartphone worried"
+    },
+    "smile": {
+      "query": "woman smiling smartphone cafe"
+    },
+    "relax": {
+      "query": "man relieved smartphone"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ChatGPT、最初に、",
+          "caption": "{ChatGPT}\n最初に",
+          "image": "think.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "何を聞けばいい？",
+          "caption": "何を聞けばいい？"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "why"
+      ],
+      "attribution": [
+        "総務省"
+      ],
+      "cards": [
+        {
+          "text": "総務省の白書では、",
+          "caption": "総務省の白書では",
+          "image": "c4.jpg"
+        },
+        {
+          "text": "使わない人の約4割が、",
+          "caption": "使わない人の\n{約4割}が"
+        },
+        {
+          "text": "使い方がわからない、",
+          "caption": "{使い方が\nわからない}"
+        },
+        {
+          "text": "と回答。",
+          "caption": "と回答"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "たとえば、明日は行けません、を、",
+          "caption": "たとえば\n「明日は行けません」を",
+          "image": "c2.jpg"
+        },
+        {
+          "text": "上司に送る、",
+          "caption": "上司に送る"
+        },
+        {
+          "text": "ていねいな文にして、と打ちます。",
+          "caption": "{ていねいな文}にして\nと打ちます"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "急なご連絡で申し訳ありません。",
+          "caption": "急なご連絡で\n申し訳ありません",
+          "image": "c3.jpg"
+        },
+        {
+          "text": "明日は都合がつかず、伺えません。",
+          "caption": "明日は都合がつかず\n伺えません"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "free"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "無料のままで、",
+          "caption": "{無料}のままで",
+          "image": "type.mp4"
+        },
+        {
+          "text": "何度でも直せます。",
+          "caption": "何度でも\n直せます",
+          "image": "relax.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "photo",
+        "plus"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "プラスのマークを押せば、",
+          "caption": "{プラスのマーク}を\n押せば",
+          "image": "c5.jpg"
+        },
+        {
+          "text": "英語のメニューの、",
+          "caption": "英語の{メニュー}の",
+          "image": "menu.mp4"
+        },
+        {
+          "text": "写真も見せられます。",
+          "caption": "{写真}も\n見せられます",
+          "image": "photo.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "wrong"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "ただし、間違えることもあります。",
+          "caption": "ただし\n{間違えること}もあります",
+          "image": "office.mp4"
+        },
+        {
+          "text": "送る前に、確かめましょう。",
+          "caption": "送る前に\n確かめましょう"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "言葉の意味の聞き方は、",
+          "caption": "{言葉の意味}の\n聞き方は",
+          "image": "think.mp4"
+        },
+        {
+          "text": "本編で。",
+          "caption": "{本編}で"
+        },
+        {
+          "text": "あなたなら、何を聞きますか？",
+          "caption": "あなたなら\n{何を聞きますか？}",
+          "image": "smile.mp4"
+        }
+      ]
+    }
+  ]
+}
