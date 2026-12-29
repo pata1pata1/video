@@ -1,0 +1,235 @@
+{
+  "id": "yuta-cat-orange-20261229",
+  "voice": {
+    "speaker": 3,
+    "name": "ずんだもん（ノーマル）",
+    "speedScale": 1.2
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#d9600b",
+  "captionAccent": "#ffd400",
+  "headingColor": "#d9600b",
+  "warnColor": "#ffd400",
+  "bgm": {
+    "file": "_shared/bgm/hidamari-no-niwa.mp3",
+    "gainDb": -12
+  },
+  "endCredit": "VOICEVOX:ずんだもん",
+  "pronunciation": {
+    "茶トラ": "ちゃとら",
+    "1本": "いっぽん",
+    "2本": "にほん",
+    "X染色体": "エックスせんしょくたい",
+    "九州大学": "きゅうしゅうだいがく",
+    "DNA": "ディーエヌエー",
+    "5000文字分": "ごせん文字ぶん",
+    "三毛猫": "みけねこ",
+    "さび猫": "さびねこ",
+    "毛": "け"
+  },
+  "footage": {
+    "hook": {
+      "query": "orange tabby cat face close up"
+    },
+    "walk": {
+      "query": "orange cat walking"
+    },
+    "sit": {
+      "query": "ginger cat looking"
+    },
+    "calico": {
+      "query": "calico cat"
+    },
+    "tortie": {
+      "query": "tortoiseshell cat"
+    },
+    "kitten": {
+      "query": "orange kitten playing"
+    },
+    "sleep": {
+      "query": "ginger cat sleeping"
+    },
+    "two": {
+      "query": "two cats together orange"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "male"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "茶トラの猫は、",
+          "caption": "{茶トラ}の猫は",
+          "image": "hook.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "オスが多いのだ。",
+          "caption": "{オスが多い}のだ"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "どうしてなのだ？",
+          "caption": "どうしてなのだ？",
+          "image": "sit.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "x"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "オレンジの毛を決める遺伝子が、",
+          "caption": "オレンジの毛を\n決める遺伝子が",
+          "image": "walk.mp4"
+        },
+        {
+          "text": "X染色体にあるからなのだ。",
+          "caption": "{X染色体}に\nあるからなのだ"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "one"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "オスは、X染色体が1本。",
+          "caption": "オスは\nX染色体が{1本}",
+          "image": "d1.jpg"
+        },
+        {
+          "text": "その1本がオレンジなら、",
+          "caption": "その1本が\nオレンジなら"
+        },
+        {
+          "text": "オレンジの毛になるのだ。",
+          "caption": "{オレンジの毛}に\nなるのだ",
+          "image": "sleep.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "two"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "メスは、2本。",
+          "caption": "メスは{2本}",
+          "image": "d2.jpg"
+        },
+        {
+          "text": "両方がオレンジでないと、",
+          "caption": "{両方}が\nオレンジでないと"
+        },
+        {
+          "text": "茶トラになりにくいのだ。",
+          "caption": "茶トラに\nなりにくいのだ",
+          "image": "walk.mp4"
+        },
+        {
+          "text": "片方だけだと、",
+          "caption": "片方だけだと",
+          "image": "d3.jpg"
+        },
+        {
+          "text": "さび猫や、",
+          "caption": "{さび猫}や",
+          "image": "tortie.jpg"
+        },
+        {
+          "text": "三毛猫になるのだ。",
+          "caption": "{三毛猫}に\nなるのだ",
+          "image": "calico.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "found"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2025年に、九州大学などが、",
+          "caption": "2025年に\n九州大学などが",
+          "image": "kitten.mp4"
+        },
+        {
+          "text": "その遺伝子を突き止めたのだ。",
+          "caption": "その遺伝子を\n{突き止めた}のだ"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "del"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "オレンジの猫は、",
+          "caption": "オレンジの猫は",
+          "image": "two.mp4"
+        },
+        {
+          "text": "DNAが約5000文字分、",
+          "caption": "DNAが\n{約5000文字分}",
+          "image": "d4.jpg"
+        },
+        {
+          "text": "欠けていたのだ。",
+          "caption": "欠けていたのだ"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "だから、メスの茶トラは、",
+          "caption": "だから\nメスの茶トラは",
+          "image": "sit.mp4"
+        },
+        {
+          "text": "ちょっと珍しいのだ。",
+          "caption": "ちょっと{珍しい}のだ"
+        },
+        {
+          "text": "あなたの家の茶トラは、",
+          "caption": "あなたの家の\n茶トラは",
+          "image": "hook.mp4"
+        },
+        {
+          "text": "オス？メス？",
+          "caption": "{オス？メス？}"
+        }
+      ]
+    }
+  ]
+}

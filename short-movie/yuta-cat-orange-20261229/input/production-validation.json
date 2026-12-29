@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-29T08:18:02.970Z",
+  "requestId": "pr-yuta-cat-orange-20261229-main-202612290750",
+  "scriptSha256": "ef46c9048a01ef01fba5db009984aae5d38eeb084f27199cf175de2967fac998",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

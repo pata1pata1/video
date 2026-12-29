@@ -1,0 +1,23 @@
+{
+  "mp4Sha256": "4b3084ae72dbaeec0950c0c2e6f8c5b6aa713ec8183d0ad63d5dcdf173dab36f",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-29T08:29:59.943Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "冒頭0秒から水しぶきを飛ばす本物のブルブルと「7割」",
+    "犬とネズミの回数の差が波線の数で分かる"
+  ],
+  "weaknesses": [
+    "センサーの図は静止した2枚",
+    "水辺の映像は白っぽい"
+  ],
+  "strongestFrame": "冒頭（水を飛ばす犬）",
+  "weakestFrame": "センサーの図",
+  "visualImpactAssessment": "題材そのものの動きを実写で見せられている"
+}

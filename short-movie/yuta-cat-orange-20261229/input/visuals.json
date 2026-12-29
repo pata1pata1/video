@@ -1,0 +1,117 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "hook.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "目を見開いた茶トラの猫の顔（Pexels）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "sit.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "窓ぎわの茶トラの猫（Pexels）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "walk.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "外にすわる茶トラの猫（Pexels）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "d1.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "オスのXとY、オレンジの猫（自作の図）",
+      "onScreenText": [
+        "オス"
+      ]
+    },
+    {
+      "file": "sleep.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "あごをのせて眠る茶トラ白の猫（Pexels）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "d2.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "メスのX2本が両方オレンジ、オレンジの猫（自作の図）",
+      "onScreenText": [
+        "メス"
+      ]
+    },
+    {
+      "file": "d3.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "メスのXが片方だけオレンジ、まだらの猫（自作の図）",
+      "onScreenText": [
+        "メス"
+      ]
+    },
+    {
+      "file": "tortie.jpg",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "さび猫（Pexels）",
+      "onScreenText": []
+    },
+    {
+      "file": "calico.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "三毛猫（Pexels）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "kitten.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "壁に背のびするオレンジの子猫（Pexels）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "two.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "オレンジの猫2匹（Pexels）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "d4.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "DNAの一部が欠けているイメージ（自作の図）",
+      "onScreenText": [
+        "ほかの猫",
+        "オレンジの猫"
+      ]
+    }
+  ]
+}

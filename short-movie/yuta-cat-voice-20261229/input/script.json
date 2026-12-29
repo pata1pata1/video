@@ -1,0 +1,200 @@
+{
+  "id": "yuta-cat-voice-20261229",
+  "voice": {
+    "speaker": 3,
+    "name": "ずんだもん（ノーマル）",
+    "speedScale": 1.2
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#d9600b",
+  "captionAccent": "#ffd400",
+  "headingColor": "#d9600b",
+  "warnColor": "#ffd400",
+  "bgm": {
+    "file": "_shared/bgm/hidamari-no-niwa.mp3",
+    "gainDb": -12
+  },
+  "endCredit": "VOICEVOX:ずんだもん",
+  "pronunciation": {
+    "1匹": "いっぴき",
+    "5回": "ごかい",
+    "京都大学": "きょうとだいがく",
+    "外": "そと",
+    "中": "なか",
+    "声": "こえ",
+    "居場所": "いばしょ"
+  },
+  "footage": {
+    "hook": {
+      "query": "cat ears turning looking"
+    },
+    "room": {
+      "query": "cat alone in room"
+    },
+    "door": {
+      "query": "cat looking at door"
+    },
+    "surprise": {
+      "query": "surprised cat wide eyes"
+    },
+    "turn": {
+      "query": "cat turning head"
+    },
+    "meow": {
+      "query": "cat meowing"
+    },
+    "ignore": {
+      "query": "cat ignoring lying"
+    },
+    "call": {
+      "query": "woman petting cat"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "map"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "猫は、声を聞いて、",
+          "caption": "猫は{声}を聞いて",
+          "image": "hook.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "見えない飼い主の場所を、",
+          "caption": "{見えない}\n飼い主の場所を"
+        },
+        {
+          "text": "思い描いているらしいのだ。",
+          "caption": "思い描いて\nいるらしいのだ"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "setup"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "京都大学などの実験では、",
+          "caption": "京都大学などの\n実験では",
+          "image": "room.mp4"
+        },
+        {
+          "text": "猫を部屋に1匹にして、",
+          "caption": "猫を部屋に\n1匹にして"
+        },
+        {
+          "text": "外のスピーカーから、",
+          "caption": "{外}の\nスピーカーから",
+          "image": "d1.jpg"
+        },
+        {
+          "text": "名前を呼ぶ飼い主の声を、",
+          "caption": "名前を呼ぶ\n飼い主の声を"
+        },
+        {
+          "text": "5回流したのだ。",
+          "caption": "{5回}流したのだ",
+          "image": "door.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "inside"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "次に、部屋の中の、",
+          "caption": "次に{部屋の中}の",
+          "image": "d2.jpg"
+        },
+        {
+          "text": "別のスピーカーから流すと、",
+          "caption": "別のスピーカー\nから流すと"
+        },
+        {
+          "text": "猫は、一番驚いたのだ。",
+          "caption": "猫は\n{一番驚いた}のだ",
+          "image": "surprise.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "teleport"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "外にいるはずの飼い主が、",
+          "caption": "外にいるはずの\n飼い主が",
+          "image": "d3.jpg"
+        },
+        {
+          "text": "急に中に現れたと、",
+          "caption": "急に中に\n現れたと"
+        },
+        {
+          "text": "感じたのかもしれないのだ。",
+          "caption": "感じたのかも\nしれないのだ",
+          "image": "turn.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "cats"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "猫の鳴き声や、ほかの音では、",
+          "caption": "猫の鳴き声や\nほかの音では",
+          "image": "meow.mp4"
+        },
+        {
+          "text": "同じ反応は出なかったのだ。",
+          "caption": "同じ反応は\n{出なかった}のだ"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "知らん顔に見えても、",
+          "caption": "知らん顔に\n見えても",
+          "image": "ignore.mp4"
+        },
+        {
+          "text": "声は聞いているのかもなのだ。",
+          "caption": "声は{聞いている}\nのかもなのだ"
+        },
+        {
+          "text": "あなたの家の子は、",
+          "caption": "あなたの家の子は",
+          "image": "call.mp4"
+        },
+        {
+          "text": "呼んだら来てくれる？",
+          "caption": "呼んだら\n来てくれる？"
+        }
+      ]
+    }
+  ]
+}
