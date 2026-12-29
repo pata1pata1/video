@@ -1,0 +1,32 @@
+{
+  "mp4Sha256": "de60bbf0115dd7d6faf1990c8f2c090e6c5ed5b9a0f9cfdc15a1b088fec8a391",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-29T11:24:08.540Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false,
+    "strongHook": true
+  },
+  "strongestFrame": "0〜2秒と39〜42秒：旗を広げたバイクが目の前を横切る",
+  "weakestFrame": "17〜20秒：バイクが遠くて小さい",
+  "strengths": [
+    "0秒から旗とバイクが大きく見える実写",
+    "2〜5秒でパトカーのすぐ前を通る",
+    "22〜24秒で黒い車のすぐ横を走る",
+    "39〜42秒でいちばん近くまで来る"
+  ],
+  "weaknesses": [
+    "夜の撮影を拡大しているので画質は粗め",
+    "同じ交差点を回る映像の繰り返し"
+  ],
+  "visualImpactAssessment": "パトカーの前で旗を振って走るという、ひと目で分かる異様な光景",
+  "notes": [
+    "元の2本（63秒と14秒）の両方を使い、48秒に組み直した",
+    "ナレーションはユーザーの文と短いツッコミを8か所。間は映像と現場の音",
+    "タイトルの「挑発する暴走族」はユーザーの指定",
+    "場所・グループ名・素性は言わない。2024年11月の投稿と画面に表示"
+  ]
+}
