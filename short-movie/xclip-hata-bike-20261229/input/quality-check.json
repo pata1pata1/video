@@ -387,12 +387,106 @@
         },
         "maxAttempts": 3
       }
+    },
+    {
+      "attempt": 5,
+      "checkedAt": "2026-12-29T10:04:56.751Z",
+      "rulesVersion": "clip-v1",
+      "gate": "pass",
+      "overallQuality": 100,
+      "scores": {
+        "rights": 100,
+        "credit": 100,
+        "titleHook": 100,
+        "narrationShare": 100,
+        "subtitleReadability": 100,
+        "duration": 100,
+        "audioQuality": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "rights": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "credit": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "titleHook": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationShare": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "元の2本（63秒と14秒）の両方を使い、48秒に組み直した",
+        "ナレーションはユーザーの文を6か所だけ。間は映像と現場の音",
+        "タイトルの「挑発する暴走族」はユーザーの指定",
+        "場所・グループ名・素性は言わない。2024年11月の投稿と画面に表示"
+      ],
+      "visualEvidence": null,
+      "humanComparison": null,
+      "rules": {
+        "version": "clip-v1",
+        "duration": {
+          "ideal": [
+            15,
+            60
+          ],
+          "max": 90
+        },
+        "titleAtMax": 1,
+        "narrationShare": {
+          "min": 0.1,
+          "max": 0.6,
+          "dangerMax": 0.75
+        },
+        "subtitle": {
+          "maxChars": 16
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      }
     }
   ],
   "latest": {
-    "attempt": 4,
+    "attempt": 5,
     "gate": "pass",
-    "overallQuality": 97,
+    "overallQuality": 100,
     "scores": {
       "rights": 100,
       "credit": 100,
@@ -400,7 +494,7 @@
       "narrationShare": 100,
       "subtitleReadability": 100,
       "duration": 100,
-      "audioQuality": 70
+      "audioQuality": 100
     },
     "escalation": null
   }
