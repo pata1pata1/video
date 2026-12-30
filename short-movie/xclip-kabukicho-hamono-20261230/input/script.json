@@ -1,0 +1,96 @@
+{
+ "id": "xclip-kabukicho-hamono-20261230",
+ "template": "x-clip-narration",
+ "source": {
+  "url": "https://x.com/emi04078/status/2138032267796562326",
+  "account": "@emi04078",
+  "postedAt": "2026-12-30"
+ },
+ "clip": {
+  "file": "source.mp4",
+  "start": 0,
+  "end": 29.7,
+  "width": 1080,
+  "height": 1920
+ },
+ "layout": {
+  "fit": "cover",
+  "titleY": 340,
+  "titleMaxFont": 92,
+  "captionY": 1330
+ },
+ "voice": {
+  "speaker": 10,
+  "name": "雨晴はう",
+  "speakerName": "雨晴はう",
+  "speedScale": 1.2,
+  "intonationScale": 1.2,
+  "credit": "VOICEVOX:雨晴はう"
+ },
+ "pronunciation": {
+  "3本": "さんぼん",
+  "経緯": "けいい"
+ },
+ "sentences": [
+  {
+   "at": 0.2,
+   "style": "title",
+   "cards": [
+    {
+     "text": "歌舞伎町に、刃物の男。",
+     "caption": "歌舞伎町に\n刃物の男"
+    }
+   ]
+  },
+  {
+   "at": 4.4,
+   "cards": [
+    {
+     "text": "コンビニで刃物を振り回す男がいると通報。",
+     "caption": "コンビニで刃物を\n振り回す男がいると通報"
+    }
+   ]
+  },
+  {
+   "at": 10.4,
+   "cards": [
+    {
+     "text": "刃物3本で暴れ、",
+     "caption": "刃物3本で暴れ"
+    },
+    {
+     "text": "公務執行妨害の疑いで逮捕。",
+     "caption": "公務執行妨害の\n疑いで逮捕"
+    }
+   ]
+  },
+  {
+   "at": 17.4,
+   "cards": [
+    {
+     "text": "映像の後、取り押さえる時に倒れ、",
+     "caption": "映像の後\n取り押さえる時に倒れ"
+    },
+    {
+     "text": "刃物が足に刺さったといいます。",
+     "caption": "刃物が足に\n刺さったといいます"
+    }
+   ]
+  },
+  {
+   "at": 24.4,
+   "cards": [
+    {
+     "text": "男は、死亡。",
+     "caption": "男は死亡"
+    },
+    {
+     "text": "警視庁が経緯を調べています。",
+     "caption": "警視庁が経緯を\n調べています"
+    }
+   ]
+  }
+ ],
+ "lines": [],
+ "credit": "出典：X @emi04078／TBS・ANNの報道（12月29日夜）／VOICEVOX:雨晴はう"
+}

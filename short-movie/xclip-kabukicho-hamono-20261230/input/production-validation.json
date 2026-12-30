@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-30T09:42:50.828Z",
+  "requestId": "pr-xclip-kabukicho-hamono-20261230-main-202612300923",
+  "scriptSha256": "5e46f80972cd82a97d5c0601323ea117147565698b1c76f7b96e0deff2ab1c15",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

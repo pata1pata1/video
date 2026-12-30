@@ -1,0 +1,31 @@
+{
+  "mp4Sha256": "d8f176c7ca3b7522def6deaf09519fc2906c3ea49acabf7087565265296746a1",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-30T09:45:42.757Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false,
+    "strongHook": true
+  },
+  "strongestFrame": "0〜2秒：刃物を持つ男と警察官が向き合う",
+  "weakestFrame": "10〜14秒：手前の人と柱で男が隠れる",
+  "strengths": [
+    "0秒から警察官と男の対峙が見える実写",
+    "4〜8秒で男が近い距離で動く",
+    "全編が実際の現場の映像"
+  ],
+  "weaknesses": [
+    "10〜14秒は柱と通行人で主役が見えない",
+    "夜の手持ち撮影でぶれがある"
+  ],
+  "visualImpactAssessment": "繁華街の路上で警察官と刃物を持つ男が向き合う、ひと目で分かる緊張した光景",
+  "notes": [
+    "24秒の素材の全体を使い、3か所だけ半分の速さにして約30秒",
+    "男と通行人の顔はぼかした",
+    "人が亡くなった件なので、茶化す言葉と問いかけの締めは入れていない",
+    "事実は TBS と ANN の報道で確認した範囲だけ"
+  ]
+}
