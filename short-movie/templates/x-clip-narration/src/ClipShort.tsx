@@ -21,6 +21,8 @@ type Script = {
     /** cover only: move the video up by this many px (set 06 live shorts, so the face sits above the bottom band; 2026-12-11) */
     videoOffsetY?: number;
     titleMaxFont?: number;
+    /** second at which the title disappears (default: it stays to the end) */
+    titleUntil?: number;
     /** dialogue (lines) look, optional (defaults: white, black outline, 84 px). Set 06 live shorts: white + dark-red outline, bigger (2026-12-11) */
     lineColor?: string;
     lineStroke?: string;
@@ -169,10 +171,11 @@ export const ClipShort: React.FC<ClipShortProps> = ({ script: raw, timeline }) =
   const script = raw as Script;
   if (!script.clip) return <AbsoluteFill style={{ backgroundColor: "#000" }} />;
   const total = totalFramesOf({ script: raw, timeline });
-  // the title stays on screen from its start to the end; narration / dialogue sit lower, over the video
+  // the title stays on screen from its start to the end (or to layout.titleUntil); narration / dialogue sit lower, over the video
   const titleY = script.layout?.titleY ?? 330;
   // a smaller title for clips whose video fills the top of the frame (default: the title style's 104)
   const titleMaxFont = script.layout?.titleMaxFont;
+  const titleEnd = script.layout?.titleUntil === undefined ? total : Math.min(f(script.layout.titleUntil), total);
   const y = script.layout?.captionY ?? 640;
   const cards = timeline.cards;
   // a dialogue line is hidden while a narration caption is on screen
@@ -188,7 +191,7 @@ export const ClipShort: React.FC<ClipShortProps> = ({ script: raw, timeline }) =
         </Sequence>
       ))}
       {cards.map((c, i) => (
-        <Sequence key={`c${i}`} from={f(c.start)} durationInFrames={Math.max(1, (isTitle(c) ? total : Math.min(f(c.end), total)) - f(c.start))}>
+        <Sequence key={`c${i}`} from={f(c.start)} durationInFrames={Math.max(1, (isTitle(c) ? titleEnd : Math.min(f(c.end), total)) - f(c.start))}>
           <Telop text={c.text} kind={isTitle(c) ? "title" : "narration"} y={isTitle(c) ? titleY : y} maxFont={isTitle(c) ? titleMaxFont : undefined} />
         </Sequence>
       ))}
