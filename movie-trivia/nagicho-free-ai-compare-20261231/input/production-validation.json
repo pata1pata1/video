@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-12-30T17:36:27.535Z",
+  "requestId": "pr-nagicho-free-ai-compare-20261231-main-202612301649",
+  "scriptSha256": "84b8a50b31592863ef03484b0cf6f7e830ebdbfd5e341df182cf6b96acc2308d",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

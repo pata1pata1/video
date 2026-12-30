@@ -1,0 +1,142 @@
+{
+ "id": "xclip-nk-tokushu-20261231",
+ "template": "x-clip-narration",
+ "source": {
+  "url": "https://x.com/geumpu95/status/2138154370948829450",
+  "account": "@geumpu95",
+  "postedAt": "2026-12-30"
+ },
+ "clip": {
+  "file": "source.mp4",
+  "start": 0,
+  "end": 45.6,
+  "width": 1080,
+  "height": 808
+ },
+ "layout": {
+  "fit": "contain",
+  "videoCenterY": 850,
+  "titleY": 300,
+  "titleMaxFont": 96,
+  "titleUntil": 4.4,
+  "captionY": 1370
+ },
+ "voice": {
+  "speaker": 10,
+  "name": "雨晴はう",
+  "speakerName": "雨晴はう",
+  "speedScale": 1.2,
+  "intonationScale": 1.35,
+  "credit": "VOICEVOX:雨晴はう"
+ },
+ "pronunciation": {
+  "斧": "おの",
+  "金正恩": "キムジョンウン",
+  "内外": "ないがい",
+  "今年": "ことし",
+  "3月": "さんがつ"
+ },
+ "sentences": [
+  {
+   "at": 0.2,
+   "style": "title",
+   "cards": [
+    {
+     "text": "北朝鮮の特殊部隊。この訓練、やばすぎます！",
+     "caption": "北朝鮮の特殊部隊\nこの訓練やばすぎます"
+    }
+   ]
+  },
+  {
+   "at": 4.7,
+   "cards": [
+    {
+     "text": "今年3月の放送です。",
+     "caption": "今年3月の放送です"
+    },
+    {
+     "text": "まだまだ、続きます。",
+     "caption": "まだまだ続きます"
+    }
+   ]
+  },
+  {
+   "at": 9,
+   "cards": [
+    {
+     "text": "斧を、腹筋で受け止めます。",
+     "caption": "斧を\n腹筋で受け止めます"
+    }
+   ]
+  },
+  {
+   "at": 13.2,
+   "cards": [
+    {
+     "text": "つるはしでも、倒れません。",
+     "caption": "つるはしでも\n倒れません"
+    }
+   ]
+  },
+  {
+   "at": 20,
+   "cards": [
+    {
+     "text": "腕には、棒を何度もたたきつけます。",
+     "caption": "腕には棒を何度も\nたたきつけます"
+    }
+   ]
+  },
+  {
+   "at": 28.4,
+   "cards": [
+    {
+     "text": "これを、ある人物が見ていました。",
+     "caption": "これを ある人物が\n見ていました"
+    }
+   ]
+  },
+  {
+   "at": 31.7,
+   "cards": [
+    {
+     "text": "見ていたのは、金正恩総書記。",
+     "caption": "見ていたのは\n金正恩総書記"
+    }
+   ]
+  },
+  {
+   "at": 35,
+   "cards": [
+    {
+     "text": "軍の強さを、",
+     "caption": "軍の強さを"
+    },
+    {
+     "text": "国の内外に見せる狙いがあるとみられます。",
+     "caption": "国の内外に見せる\n狙いがあるとみられます"
+    }
+   ]
+  },
+  {
+   "at": 40.2,
+   "cards": [
+    {
+     "text": "危険なので、まねしないでください。",
+     "caption": "危険なので\nまねしないでください"
+    }
+   ]
+  },
+  {
+   "at": 43,
+   "cards": [
+    {
+     "text": "この訓練、どう思いますか？",
+     "caption": "この訓練\nどう思いますか？"
+    }
+   ]
+  }
+ ],
+ "lines": [],
+ "credit": "出典：X @geumpu95／朝鮮中央テレビ／VOICEVOX:雨晴はう"
+}

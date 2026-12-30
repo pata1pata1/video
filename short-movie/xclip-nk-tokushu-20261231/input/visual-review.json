@@ -1,0 +1,30 @@
+{
+  "mp4Sha256": "cb03d917e125339b79cfb19ba30eedcdd494f99398368e4dd3274c0f87f68b6e",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-30T17:52:50.635Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false,
+    "strongHook": true
+  },
+  "strongestFrame": "0〜2秒：寝た兵士の腹に丸太を落とす",
+  "weakestFrame": "6〜9秒：斧の前のにらみ合い",
+  "strengths": [
+    "0秒から丸太の訓練で、見たことのない画",
+    "斧・つるはし・棒・投げ技と、場面が次々に変わる",
+    "最後に見どころをスローでもう一度見せる"
+  ],
+  "weaknesses": [
+    "横長の素材なので上下はぼかしの帯",
+    "放送の映像で画質は中くらい"
+  ],
+  "visualImpactAssessment": "上半身裸の兵士が体で丸太や斧を受ける、ひと目で驚く実際の映像",
+  "notes": [
+    "放送は2026年3月と語りで明示し、最近の出来事に見せていない",
+    "体制をほめず、まねをしないよう一言入れた",
+    "事実は AFPBB（KOREA WAVE）と韓国の複数媒体の報道で確認"
+  ]
+}

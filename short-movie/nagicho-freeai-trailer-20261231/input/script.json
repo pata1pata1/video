@@ -1,0 +1,197 @@
+{
+  "id": "nagicho-freeai-trailer-20261231",
+  "voice": {
+    "speaker": 11,
+    "name": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "speakerName": "JVNV 男性1",
+    "length": 0.77,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+    "speedScale": 1.25
+  },
+  "frame": "full",
+  "sentenceGap": 0.22,
+  "captionColor": "#1d4ed8",
+  "captionAccent": "#4de3ff",
+  "headingColor": "#0b5cff",
+  "warnColor": "#4de3ff",
+  "bgm": {
+    "file": "_shared/bgm/nagicho-calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）",
+  "pronunciation": {
+    "ChatGPT": "チャットジーピーティー",
+    "OpenAI": "オープンエーアイ",
+    "Anthropic": "アンソロピック",
+    "Claude": "クロード",
+    "Gemini": "ジェミニ",
+    "Google": "グーグル",
+    "Gmail": "ジーメール",
+    "AI": "エーアイ",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "3つ": "みっつ",
+    "1つ": "ひとつ",
+    "5時間": "ごじかん",
+    "1週間": "いっしゅうかん",
+    "12月31日": "じゅうにがつさんじゅういちにち",
+    "今日": "きょう",
+    "献立": "こんだて",
+    "町内会": "ちょうないかい",
+    "家計": "かけい",
+    "表": "ひょう"
+  },
+  "footage": {
+    "look": {
+      "query": "woman thinking looking at smartphone"
+    },
+    "chat": {
+      "query": "texting smartphone close up hands"
+    },
+    "paint": {
+      "query": "drawing tablet stylus colorful"
+    },
+    "laptop": {
+      "query": "woman laptop documents home"
+    },
+    "walk": {
+      "query": "woman walking smartphone city evening"
+    }
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "無料で使うAI、",
+          "caption": "無料で使う{AI}",
+          "image": "look.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "どれを選べばいい？",
+          "caption": "どれを\n選べばいい？"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "gpt-text"
+      ],
+      "attribution": [
+        "公式の説明"
+      ],
+      "cards": [
+        {
+          "text": "たくさん話すなら、",
+          "caption": "{たくさん話す}なら",
+          "image": "t1.jpg"
+        },
+        {
+          "text": "ChatGPT。",
+          "caption": "{ChatGPT}"
+        },
+        {
+          "text": "公式の説明では、",
+          "caption": "公式の説明では",
+          "image": "chat.mp4"
+        },
+        {
+          "text": "文字のやりとりに、",
+          "caption": "文字のやりとりに"
+        },
+        {
+          "text": "回数の上限がありません。",
+          "caption": "{回数の上限}が\nありません"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "gem-can"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "Googleをよく使うなら、",
+          "caption": "{Google}を\nよく使うなら",
+          "image": "t2.jpg"
+        },
+        {
+          "text": "Gemini。",
+          "caption": "{Gemini}"
+        },
+        {
+          "text": "無料でも、画像を作れます。",
+          "caption": "無料でも\n{画像}を作れます",
+          "image": "paint.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "gem-limit"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "使える量は、",
+          "caption": "使える量は",
+          "image": "t4.jpg"
+        },
+        {
+          "text": "5時間ごとに戻ります。",
+          "caption": "{5時間ごと}に\n戻ります"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "cl-docs"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "スライドや表を作るなら、",
+          "caption": "{スライドや表}を\n作るなら",
+          "image": "laptop.mp4"
+        },
+        {
+          "text": "Claude。",
+          "caption": "{Claude}",
+          "image": "t3.jpg"
+        },
+        {
+          "text": "これも、無料で使えます。",
+          "caption": "これも\n無料で使えます",
+          "image": "walk.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたは、どれから始めますか？",
+          "caption": "あなたは\nどれから始めますか？",
+          "image": "look.mp4"
+        },
+        {
+          "text": "3つの違いは、本編の表でどうぞ。",
+          "caption": "3つの違いは\n{本編の表}でどうぞ"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-30T17:36:26.858Z",
+  "requestId": "pr-xclip-nk-tokushu-20261231-main-202612301703",
+  "scriptSha256": "97cabcf18444696a1c5b35a6b1886a15760e29a685d7189733a1be299a6f273c",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

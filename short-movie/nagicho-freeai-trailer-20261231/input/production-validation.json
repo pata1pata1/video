@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-30T17:36:26.337Z",
+  "requestId": "pr-nagicho-free-ai-compare-20261231-trailer-202612301649",
+  "scriptSha256": "3d6049b97a4224c77b4c83b61373577dee888c88d73a197fe5a801648c2fa8a0",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：free・gpt-tools・gem-acc・gem-cost・cl-limit・change"
+    ],
+    "blockingWarnings": []
+  }
+}

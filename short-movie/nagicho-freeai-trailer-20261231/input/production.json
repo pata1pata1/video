@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "nagicho-free-ai-compare-20261231",
+  "key": "trailer",
+  "requestId": "pr-nagicho-free-ai-compare-20261231-trailer-202612301649",
+  "requestPath": "campaigns/nagicho-free-ai-compare-20261231/production/video-trailer.json",
+  "productionId": "nagicho-freeai-trailer-20261231",
+  "importedAt": "2026-12-30T16:50:30.642Z"
+}
