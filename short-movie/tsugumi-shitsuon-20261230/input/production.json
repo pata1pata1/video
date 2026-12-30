@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "tsugumi-shitsuon-20261230",
-  "key": "main",
-  "requestId": "pr-tsugumi-shitsuon-20261230-main-202612301222",
-  "requestPath": "campaigns/tsugumi-shitsuon-20261230/production/video-main.json",
-  "productionId": "tsugumi-shitsuon-20261230",
-  "importedAt": "2026-12-30T12:25:16.578Z"
-}
