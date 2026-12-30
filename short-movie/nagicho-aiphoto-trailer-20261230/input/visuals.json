@@ -1,0 +1,90 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "whale.jpg",
+      "category": "photo",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "海面から出たクジラの尾（Pexels の実際の写真）",
+      "onScreenText": []
+    },
+    {
+      "file": "scroll.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スマホで写真を見る手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "p2.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "スマホに写真を入れる図（自作イラスト）",
+      "onScreenText": [
+        "（図はイメージ）"
+      ]
+    },
+    {
+      "file": "p3.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "打つ言葉の吹き出し（自作イラスト）",
+      "onScreenText": [
+        "AIで生成されたもの？"
+      ]
+    },
+    {
+      "file": "p4.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "目に見えない印と虫めがね（自作イラスト）",
+      "onScreenText": [
+        "目に見えない印"
+      ]
+    },
+    {
+      "file": "think.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スマホを見て考える人（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "p5.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "印なし≠本物（自作イラスト）",
+      "onScreenText": [
+        "印なし",
+        "本物"
+      ]
+    },
+    {
+      "file": "look.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "スマホを持って迷う人（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "walk.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ネオンの前でスマホを見る人（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

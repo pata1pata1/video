@@ -1,0 +1,310 @@
+{
+  "id": "tsugumi-kanchu-20261230",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.93,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+  "pronunciation": {
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "3つ": "みっつ",
+    "寒中見舞い": "かんちゅうみまい",
+    "寒中お見舞い": "かんちゅうおみまい",
+    "余寒見舞い": "よかんみまい",
+    "立春": "りっしゅん",
+    "1月8日": "いちがつようか",
+    "2月3日": "にがつみっか",
+    "2月4日": "にがつよっか",
+    "16日": "じゅうろくにち",
+    "2027年": "にせんにじゅうななねん",
+    "ひと言": "ひとこと",
+    "前の日": "まえのひ",
+    "申し上げます": "もうしあげます",
+    "今": "いま"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "年賀状の返事、",
+          "caption": "{年賀状の返事}",
+          "style": "heading",
+          "image": "post.mp4"
+        },
+        {
+          "text": "もう遅いかなと、",
+          "caption": "{もう遅い}かなと"
+        },
+        {
+          "text": "あきらめていませんか？",
+          "caption": "あきらめて\nいませんか？",
+          "image": "n1.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "大丈夫です。",
+          "caption": "{大丈夫}です",
+          "image": "light.mp4"
+        },
+        {
+          "text": "寒中見舞いという、",
+          "caption": "{寒中見舞い}という",
+          "image": "n2.jpg"
+        },
+        {
+          "text": "お便りがあります。",
+          "caption": "お便りがあります"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "when"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1つ目。出す日。",
+          "caption": "{1つ目}\n出す日",
+          "image": "koyomi.mp4"
+        },
+        {
+          "text": "1月8日ごろから、",
+          "caption": "{1月8日}ごろから",
+          "image": "n3.jpg"
+        },
+        {
+          "text": "立春の前の日までに、",
+          "caption": "{立春}の\n前の日までに",
+          "image": "snow.mp4"
+        },
+        {
+          "text": "届くように出します。",
+          "caption": "{届く}ように\n出します"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "y27"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2027年なら、",
+          "caption": "2027年なら",
+          "image": "koyomi.mp4"
+        },
+        {
+          "text": "2月3日までです。",
+          "caption": "{2月3日}まで\nです",
+          "image": "n3.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "kansai"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "関西などでは、",
+          "caption": "{関西}などでは",
+          "image": "shrine.mp4"
+        },
+        {
+          "text": "16日からとされています。",
+          "caption": "{16日から}と\nされています"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "card"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2つ目。はがき。",
+          "caption": "{2つ目}\nはがき",
+          "image": "tegami.mp4"
+        },
+        {
+          "text": "あまった年賀はがきは使わず、",
+          "caption": "あまった年賀はがきは\n{使わず}",
+          "image": "n4.jpg"
+        },
+        {
+          "text": "ふつうのはがきで出します。",
+          "caption": "{ふつうのはがき}で\n出します",
+          "image": "hagaki.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "words"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "3つ目。言葉。",
+          "caption": "{3つ目}\n言葉",
+          "image": "write.mp4"
+        },
+        {
+          "text": "おめでとうなどの、",
+          "caption": "「おめでとう」などの",
+          "image": "n5.jpg"
+        },
+        {
+          "text": "お祝いの言葉は書きません。",
+          "caption": "{お祝いの言葉}は\n書きません"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "words"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "年賀状のお礼と、",
+          "caption": "年賀状の{お礼}と",
+          "image": "write.mp4"
+        },
+        {
+          "text": "遅れたお詫びを、ひと言。",
+          "caption": "遅れた{お詫び}を\nひと言"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "たとえば、こうです。",
+          "caption": "たとえば\nこうです",
+          "image": "n6.jpg"
+        },
+        {
+          "text": "年賀状をありがとうございました。",
+          "caption": "年賀状を\nありがとうございました"
+        },
+        {
+          "text": "お返事が遅くなり、",
+          "caption": "お返事が遅くなり"
+        },
+        {
+          "text": "失礼いたしました。",
+          "caption": "失礼いたしました"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "yokan"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2月4日からは、",
+          "caption": "{2月4日}からは",
+          "image": "plum.mp4"
+        },
+        {
+          "text": "余寒見舞いになります。",
+          "caption": "{余寒見舞い}に\nなります"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "今、返事をしたい人の、",
+          "caption": "今\n返事をしたい人の",
+          "image": "moon.mp4"
+        },
+        {
+          "text": "顔が浮かびましたか？",
+          "caption": "{顔}が\n浮かびましたか？"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "footage": {
+    "snow": {
+      "query": "snow falling night purple"
+    },
+    "write": {
+      "query": "hand writing letter desk warm light"
+    },
+    "moon": {
+      "query": "full moon night clouds"
+    },
+    "shrine": {
+      "query": "japanese shrine snow"
+    },
+    "light": {
+      "query": "golden light particles dark"
+    },
+    "plum": {
+      "query": "plum blossom japan"
+    },
+    "post": {
+      "query": "opening mailbox"
+    },
+    "hagaki": {
+      "query": "hand holding blank card"
+    },
+    "koyomi": {
+      "query": "planner page flip"
+    },
+    "tegami": {
+      "query": "hanging postcards"
+    }
+  }
+}

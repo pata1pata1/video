@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-kanchu-20261230",
+  "key": "main",
+  "requestId": "pr-tsugumi-kanchu-20261230-main-202612301216",
+  "requestPath": "campaigns/tsugumi-kanchu-20261230/production/video-main.json",
+  "productionId": "tsugumi-kanchu-20261230",
+  "importedAt": "2026-12-30T12:19:26.542Z"
+}

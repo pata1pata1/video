@@ -1,0 +1,205 @@
+{
+  "maxAttempts": 3,
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 92,
+    "scores": {
+      "visualStrength": 84,
+      "hookQuality": 100,
+      "visualPacing": 100,
+      "onScreenTextLoad": 100,
+      "duration": 100,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "structure": 100
+    },
+    "escalation": null
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-30T13:02:13.723Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 92,
+      "scores": {
+        "visualStrength": 84,
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "structure": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 84,
+          "findings": [
+            "目視：冒頭0秒から実際のクジラの写真と『本物？AI？』で、自分で考えたくなる",
+            "目視：虫めがねと印の図、何年も前のページの図で、何をするのかが一目で分かる",
+            "目視：印が見つからない≠本物 の大きな文字が見どころ",
+            "目視：会話と図は例と表示し、実際の画面ではないと分かる",
+            "目視：Gemini の実際の画面はない。紺の図が多め"
+          ],
+          "fixes": [
+            "この出来事そのものの映像・公式素材・報道写真（権利と出典を確認）を探す。イメージ映像と図だけで構成しない"
+          ],
+          "evidence": {
+            "judgmentSource": "measured+claude-review",
+            "realFootageRatio": 1,
+            "eventRatio": 0.5294199742650698,
+            "movingRatio": 0.47058002573493013
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "冒頭0秒から実際のクジラの写真と『本物？AI？』で、自分で考えたくなる",
+        "虫めがねと印の図、何年も前のページの図で、何をするのかが一目で分かる",
+        "印が見つからない≠本物 の大きな文字が見どころ",
+        "会話と図は例と表示し、実際の画面ではないと分かる",
+        "Gemini の実際の画面はない。紺の図が多め"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "measured+claude-review",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "5048c37dcccc5c975851283bfe128ed53f994f3fa1f1508f38d7c246c2b55ce6",
+      "escalation": null
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2026-12-30T13:11:44.412Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 92,
+      "scores": {
+        "visualStrength": 84,
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "structure": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 84,
+          "findings": [
+            "目視：冒頭0秒から実際のクジラの写真と『本物？AI？』で、自分で考えたくなる",
+            "目視：虫めがねと印の図、何年も前のページの図で、何をするのかが一目で分かる",
+            "目視：印が見つからない≠本物 の大きな文字が見どころ",
+            "目視：会話と図は例と表示し、実際の画面ではないと分かる",
+            "目視：Gemini の実際の画面はない。紺の図が多め"
+          ],
+          "fixes": [
+            "この出来事そのものの映像・公式素材・報道写真（権利と出典を確認）を探す。イメージ映像と図だけで構成しない"
+          ],
+          "evidence": {
+            "judgmentSource": "measured+claude-review",
+            "realFootageRatio": 1,
+            "eventRatio": 0.5294199742650698,
+            "movingRatio": 0.47058002573493013
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [
+        "冒頭0秒から実際のクジラの写真と『本物？AI？』で、自分で考えたくなる",
+        "虫めがねと印の図、何年も前のページの図で、何をするのかが一目で分かる",
+        "印が見つからない≠本物 の大きな文字が見どころ",
+        "会話と図は例と表示し、実際の画面ではないと分かる",
+        "Gemini の実際の画面はない。紺の図が多め"
+      ],
+      "visualEvidence": {
+        "judgmentSource": "measured+claude-review",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "06d8ec4dc201fcaf36c0c59a08eb53c44b667edcc65d164ee6924f425700a59d",
+      "escalation": null
+    }
+  ]
+}

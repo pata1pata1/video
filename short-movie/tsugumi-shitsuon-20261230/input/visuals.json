@@ -1,0 +1,130 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "k0.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "温度計と？（自作イラスト）",
+      "onScreenText": [
+        "？"
+      ]
+    },
+    {
+      "file": "k1.jpg",
+      "category": "number",
+      "layout": "number-closeup",
+      "realness": "diagram",
+      "description": "温度計と12.8℃（自作イラスト）",
+      "onScreenText": [
+        "12.8℃",
+        "冬の寝室の平均"
+      ]
+    },
+    {
+      "file": "frost.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雪の積もった窓の外（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "k2.jpg",
+      "category": "number",
+      "layout": "number-closeup",
+      "realness": "diagram",
+      "description": "12.8℃と18℃の温度計を並べた図（自作イラスト）",
+      "onScreenText": [
+        "12.8℃",
+        "18℃"
+      ]
+    },
+    {
+      "file": "k3.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "家の断面図と部屋ごとの温度（自作イラスト）",
+      "onScreenText": [
+        "居間 16.8℃",
+        "脱衣所 13.0℃"
+      ]
+    },
+    {
+      "file": "bed.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雪の日の窓辺（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "moon.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲と満月（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "curtain.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "カーテンごしの日ざし（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "k5.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "窓から入るすき間風（自作イラスト）",
+      "onScreenText": [
+        "ヒュー…"
+      ]
+    },
+    {
+      "file": "heater.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "あかりのついた寝室（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "room.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雪の見える窓辺と湯のみを持つ手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "ie.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雪の中の日本の家（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "yoru.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雪の夜の家の灯り（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

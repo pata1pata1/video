@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2026-12-30T12:37:52.365Z",
+  "requestId": "pr-tsugumi-kanchu-20261230-main-202612301216",
+  "scriptSha256": "2a03aa733a9b51adeb0231c15998821d7caa6d45922e8ccab45948618b6ba9ed",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

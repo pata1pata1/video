@@ -1,0 +1,26 @@
+{
+  "mp4Sha256": "e76ba48753931abc42f367763f3f1fddd42e583e9793d20319c070aeb8b1dfdf",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-30T13:07:39.766Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "雪の窓辺の実写から寝室の温度を問いかけ、すぐ12.8℃の答えが大きく出る",
+    "雪・月・紫の夜で世界観がそろい、家の図で部屋ごとの差が一目で分かる"
+  ],
+  "weaknesses": [
+    "寝室の映像が約9秒続き、海外の部屋である",
+    "脱衣所の実写がない"
+  ],
+  "strongestFrame": "12.8℃の温度計と月",
+  "weakestFrame": "赤い部屋の映像が続く場面",
+  "visualImpactAssessment": "雪景色の実写と数字の図が交互で単調ではない。強い驚きの画は少ない",
+  "improvements": [
+    "次は日本の寝室や脱衣所の素材を探す"
+  ]
+}

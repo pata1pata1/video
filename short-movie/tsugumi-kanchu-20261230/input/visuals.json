@@ -1,0 +1,159 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "n1.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "年賀はがきとお返事まだの文字（自作イラスト）",
+      "onScreenText": [
+        "年賀",
+        "お返事、まだ…"
+      ]
+    },
+    {
+      "file": "light.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "金色の光（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n2.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "椿の寒中見舞いのはがき（自作イラスト）",
+      "onScreenText": [
+        "寒中お見舞い申し上げます"
+      ]
+    },
+    {
+      "file": "n3.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "1月8日から2月3日までの帯（自作イラスト）",
+      "onScreenText": [
+        "1月8日から",
+        "2月3日まで"
+      ]
+    },
+    {
+      "file": "snow.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雪の降る夜の街（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "shrine.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雪の降る社殿（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n4.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "年賀はがきに×（自作イラスト）",
+      "onScreenText": [
+        "年賀はがき"
+      ]
+    },
+    {
+      "file": "write.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "紙に文字を書く手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "n5.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "お祝いの言葉に×（自作イラスト）",
+      "onScreenText": [
+        "おめでとう",
+        "賀正・迎春"
+      ]
+    },
+    {
+      "file": "n6.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "お礼とお詫びを書いた便り（自作イラスト）",
+      "onScreenText": [
+        "お礼",
+        "お詫び"
+      ]
+    },
+    {
+      "file": "plum.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "梅の花（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "moon.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲と満月（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "post.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "郵便受けを開ける手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "hagaki.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "白いはがきを持つ手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "koyomi.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "手帳の日付をめくる（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "tegami.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "つるされた手紙とはがき（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

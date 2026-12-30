@@ -1,0 +1,630 @@
+{
+  "maxAttempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-30T12:54:29.067Z",
+      "rulesVersion": "quality-v2-story",
+      "gate": "pass",
+      "overallQuality": 78,
+      "scores": {
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "visualVariety": 100,
+        "onScreenTextLoad": 100,
+        "subtitleReadability": 91,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "informationDensity": 75,
+        "visualStrength": 55,
+        "retentionRisk": 100
+      },
+      "blocking": [],
+      "metrics": {
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualVariety": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "subtitleReadability": {
+          "score": 91,
+          "findings": [
+            "3 枚の字幕が短時間で切り替わる・速すぎる"
+          ],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "informationDensity": {
+          "score": 75,
+          "findings": [
+            "前置き・つなぎ・締めの文が 3/11 文"
+          ],
+          "fixes": [
+            "つなぎ・前置きの文を減らし、1文1事実で進める"
+          ]
+        },
+        "visualStrength": {
+          "score": 55,
+          "findings": [
+            "実写の画面が画面時間の 30%（目安 60% 以上）",
+            "この出来事そのものの映像・公式素材がない（同じ型・一般的な画像だけ）",
+            "冒頭の画が実物ではない",
+            "図・カード・抽象画像が画面時間の 40%（50% 以上なので上限 55 点）",
+            "映像の強さで overallQuality を 78 点までに抑えた（重み付きの平均 91）"
+          ],
+          "fixes": [
+            "可能なら実物・公式素材・場所・物・車両・製品を見せる",
+            "公式の映像・会見・公表資料の実物など、その出来事の素材を探す",
+            "冒頭1〜3秒には一番強い画（実物・公式素材）を置く"
+          ],
+          "evidence": {
+            "judgmentSource": "claude-visual-review",
+            "realFootageRatio": 0.48,
+            "diagramRatio": 0.4,
+            "cardRatio": 0,
+            "motionEvidence": {
+              "movingFrames": 3,
+              "measured": 21,
+              "maxDiff": 0.127
+            },
+            "repeatedVisualPatterns": [
+              {
+                "from": 18,
+                "to": 20.5,
+                "frames": 2
+              },
+              {
+                "from": 35.5,
+                "to": 38,
+                "frames": 2
+              }
+            ],
+            "sampledFrames": [
+              {
+                "t": 0,
+                "edge": 0.187,
+                "colors": 311,
+                "flat": 0.32,
+                "contrast": 0.39,
+                "photoLike": true,
+                "motion": 0.039
+              },
+              {
+                "t": 1,
+                "edge": 0.194,
+                "colors": 284,
+                "flat": 0.379,
+                "contrast": 0.467,
+                "photoLike": true,
+                "motion": 0.085
+              },
+              {
+                "t": 2,
+                "edge": 0.174,
+                "colors": 287,
+                "flat": 0.345,
+                "contrast": 0.455,
+                "photoLike": true,
+                "motion": 0.007
+              },
+              {
+                "t": 3,
+                "edge": 0.185,
+                "colors": 277,
+                "flat": 0.59,
+                "contrast": 0.666,
+                "photoLike": false,
+                "motion": 0.009
+              },
+              {
+                "t": 5,
+                "edge": 0.161,
+                "colors": 181,
+                "flat": 0.874,
+                "contrast": 0.222,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 8,
+                "edge": 0.186,
+                "colors": 236,
+                "flat": 0.34,
+                "contrast": 0.397,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 10.5,
+                "edge": 0.208,
+                "colors": 221,
+                "flat": 0.564,
+                "contrast": 0.447,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 13,
+                "edge": 0.298,
+                "colors": 392,
+                "flat": 0.24,
+                "contrast": 0.384,
+                "photoLike": true,
+                "motion": 0.023
+              },
+              {
+                "t": 15.5,
+                "edge": 0.159,
+                "colors": 160,
+                "flat": 0.387,
+                "contrast": 0.288,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 18,
+                "edge": 0.351,
+                "colors": 174,
+                "flat": 0.592,
+                "contrast": 0.337,
+                "photoLike": false,
+                "motion": 0.071
+              },
+              {
+                "t": 20.5,
+                "edge": 0.374,
+                "colors": 195,
+                "flat": 0.581,
+                "contrast": 0.346,
+                "photoLike": false,
+                "motion": 0
+              },
+              {
+                "t": 23,
+                "edge": 0.192,
+                "colors": 257,
+                "flat": 0.612,
+                "contrast": 0.653,
+                "photoLike": false,
+                "motion": 0.009
+              },
+              {
+                "t": 25.5,
+                "edge": 0.174,
+                "colors": 227,
+                "flat": 0.466,
+                "contrast": 0.58,
+                "photoLike": true,
+                "motion": 0.127
+              },
+              {
+                "t": 28,
+                "edge": 0.196,
+                "colors": 298,
+                "flat": 0.608,
+                "contrast": 0.296,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 30.5,
+                "edge": 0.204,
+                "colors": 301,
+                "flat": 0.449,
+                "contrast": 0.302,
+                "photoLike": true,
+                "motion": 0
+              },
+              {
+                "t": 33,
+                "edge": 0.229,
+                "colors": 293,
+                "flat": 0.377,
+                "contrast": 0.569,
+                "photoLike": true,
+                "motion": 0.011
+              },
+              {
+                "t": 35.5,
+                "edge": 0.207,
+                "colors": 229,
+                "flat": 0.728,
+                "contrast": 0.704,
+                "photoLike": false,
+                "motion": 0.005
+              },
+              {
+                "t": 38,
+                "edge": 0.18,
+                "colors": 211,
+                "flat": 0.761,
+                "contrast": 0.721,
+                "photoLike": false,
+                "motion": 0.018
+              },
+              {
+                "t": 40.5,
+                "edge": 0.504,
+                "colors": 316,
+                "flat": 0.155,
+                "contrast": 0.343,
+                "photoLike": true,
+                "motion": 0.063
+              },
+              {
+                "t": 43,
+                "edge": 0.148,
+                "colors": 141,
+                "flat": 0.709,
+                "contrast": 0.349,
+                "photoLike": false,
+                "motion": 0.012
+              },
+              {
+                "t": 45.65,
+                "edge": 0.135,
+                "colors": 153,
+                "flat": 0.854,
+                "contrast": 0.319,
+                "photoLike": false,
+                "motion": 0
+              }
+            ],
+            "strongestFrame": "おめでとう・賀正に×の図",
+            "weakestFrame": "夜の街の映像",
+            "strengths": [
+              "郵便受けを開ける実写から『もう遅いかな』の不安が伝わる",
+              "×の図と日付の帯で、いつ・何を避けるかが音なしで分かる"
+            ],
+            "weaknesses": [
+              "文例のはがきの図が約6秒続く",
+              "郵便受けや手帳は海外のもの"
+            ],
+            "visualImpactAssessment": "手元の実写と図が交互で見やすい。強い驚きの画はなく、実用で見せる動画"
+          }
+        },
+        "retentionRisk": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "claude-visual-review",
+        "realFootageRatio": 0.48,
+        "diagramRatio": 0.4,
+        "cardRatio": 0,
+        "motionEvidence": {
+          "movingFrames": 3,
+          "measured": 21,
+          "maxDiff": 0.127
+        },
+        "repeatedVisualPatterns": [
+          {
+            "from": 18,
+            "to": 20.5,
+            "frames": 2
+          },
+          {
+            "from": 35.5,
+            "to": 38,
+            "frames": 2
+          }
+        ],
+        "sampledFrames": [
+          {
+            "t": 0,
+            "edge": 0.187,
+            "colors": 311,
+            "flat": 0.32,
+            "contrast": 0.39,
+            "photoLike": true,
+            "motion": 0.039
+          },
+          {
+            "t": 1,
+            "edge": 0.194,
+            "colors": 284,
+            "flat": 0.379,
+            "contrast": 0.467,
+            "photoLike": true,
+            "motion": 0.085
+          },
+          {
+            "t": 2,
+            "edge": 0.174,
+            "colors": 287,
+            "flat": 0.345,
+            "contrast": 0.455,
+            "photoLike": true,
+            "motion": 0.007
+          },
+          {
+            "t": 3,
+            "edge": 0.185,
+            "colors": 277,
+            "flat": 0.59,
+            "contrast": 0.666,
+            "photoLike": false,
+            "motion": 0.009
+          },
+          {
+            "t": 5,
+            "edge": 0.161,
+            "colors": 181,
+            "flat": 0.874,
+            "contrast": 0.222,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 8,
+            "edge": 0.186,
+            "colors": 236,
+            "flat": 0.34,
+            "contrast": 0.397,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 10.5,
+            "edge": 0.208,
+            "colors": 221,
+            "flat": 0.564,
+            "contrast": 0.447,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 13,
+            "edge": 0.298,
+            "colors": 392,
+            "flat": 0.24,
+            "contrast": 0.384,
+            "photoLike": true,
+            "motion": 0.023
+          },
+          {
+            "t": 15.5,
+            "edge": 0.159,
+            "colors": 160,
+            "flat": 0.387,
+            "contrast": 0.288,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 18,
+            "edge": 0.351,
+            "colors": 174,
+            "flat": 0.592,
+            "contrast": 0.337,
+            "photoLike": false,
+            "motion": 0.071
+          },
+          {
+            "t": 20.5,
+            "edge": 0.374,
+            "colors": 195,
+            "flat": 0.581,
+            "contrast": 0.346,
+            "photoLike": false,
+            "motion": 0
+          },
+          {
+            "t": 23,
+            "edge": 0.192,
+            "colors": 257,
+            "flat": 0.612,
+            "contrast": 0.653,
+            "photoLike": false,
+            "motion": 0.009
+          },
+          {
+            "t": 25.5,
+            "edge": 0.174,
+            "colors": 227,
+            "flat": 0.466,
+            "contrast": 0.58,
+            "photoLike": true,
+            "motion": 0.127
+          },
+          {
+            "t": 28,
+            "edge": 0.196,
+            "colors": 298,
+            "flat": 0.608,
+            "contrast": 0.296,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 30.5,
+            "edge": 0.204,
+            "colors": 301,
+            "flat": 0.449,
+            "contrast": 0.302,
+            "photoLike": true,
+            "motion": 0
+          },
+          {
+            "t": 33,
+            "edge": 0.229,
+            "colors": 293,
+            "flat": 0.377,
+            "contrast": 0.569,
+            "photoLike": true,
+            "motion": 0.011
+          },
+          {
+            "t": 35.5,
+            "edge": 0.207,
+            "colors": 229,
+            "flat": 0.728,
+            "contrast": 0.704,
+            "photoLike": false,
+            "motion": 0.005
+          },
+          {
+            "t": 38,
+            "edge": 0.18,
+            "colors": 211,
+            "flat": 0.761,
+            "contrast": 0.721,
+            "photoLike": false,
+            "motion": 0.018
+          },
+          {
+            "t": 40.5,
+            "edge": 0.504,
+            "colors": 316,
+            "flat": 0.155,
+            "contrast": 0.343,
+            "photoLike": true,
+            "motion": 0.063
+          },
+          {
+            "t": 43,
+            "edge": 0.148,
+            "colors": 141,
+            "flat": 0.709,
+            "contrast": 0.349,
+            "photoLike": false,
+            "motion": 0.012
+          },
+          {
+            "t": 45.65,
+            "edge": 0.135,
+            "colors": 153,
+            "flat": 0.854,
+            "contrast": 0.319,
+            "photoLike": false,
+            "motion": 0
+          }
+        ],
+        "strongestFrame": "おめでとう・賀正に×の図",
+        "weakestFrame": "夜の街の映像",
+        "strengths": [
+          "郵便受けを開ける実写から『もう遅いかな』の不安が伝わる",
+          "×の図と日付の帯で、いつ・何を避けるかが音なしで分かる"
+        ],
+        "weaknesses": [
+          "文例のはがきの図が約6秒続く",
+          "郵便受けや手帳は海外のもの"
+        ],
+        "visualImpactAssessment": "手元の実写と図が交互で見やすい。強い驚きの画はなく、実用で見せる動画"
+      },
+      "humanComparison": null,
+      "rules": {
+        "version": "quality-v2-story",
+        "duration": {
+          "ideal": [
+            35,
+            60
+          ],
+          "max": 65
+        },
+        "visual": {
+          "avgMax": 4,
+          "staticMax": 6,
+          "imagesPerMinuteMin": 12
+        },
+        "onScreenText": {
+          "maxCharsPerElement": 12,
+          "maxElementsPerScreen": 2,
+          "maxCharsPerScreen": 20
+        },
+        "subtitle": {
+          "maxChars": 16,
+          "minSec": 0.8,
+          "maxCharsPerSec": 9
+        },
+        "narration": {
+          "charsPerSec": [
+            5,
+            7.5
+          ]
+        },
+        "audio": {
+          "lufs": [
+            -16,
+            -12
+          ],
+          "truePeakMax": -1
+        },
+        "visualStrength": {
+          "realShareFull": 0.6,
+          "eventShareFull": 0.25,
+          "footageShareFull": 0.3,
+          "drawnCapShare": 0.5,
+          "drawnCap": 55,
+          "noRealCap": 35,
+          "sameDesignRunMax": 2,
+          "overallCapBase": 50,
+          "overallCapSlope": 0.5
+        },
+        "gate": {
+          "overall": 70,
+          "critical": 50,
+          "floor": 40
+        },
+        "maxAttempts": 3
+      },
+      "weights": {
+        "visualStrength": 20,
+        "hookQuality": 18,
+        "visualPacing": 14,
+        "visualVariety": 10,
+        "onScreenTextLoad": 16,
+        "subtitleReadability": 7,
+        "narrationPacing": 12,
+        "audioQuality": 5,
+        "informationDensity": 6,
+        "retentionRisk": 12
+      }
+    }
+  ],
+  "latest": {
+    "attempt": 1,
+    "gate": "pass",
+    "overallQuality": 78,
+    "scores": {
+      "hookQuality": 100,
+      "visualPacing": 100,
+      "visualVariety": 100,
+      "onScreenTextLoad": 100,
+      "subtitleReadability": 91,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "informationDensity": 75,
+      "visualStrength": 55,
+      "retentionRisk": 100
+    },
+    "escalation": null
+  }
+}

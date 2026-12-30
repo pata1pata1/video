@@ -1,0 +1,26 @@
+{
+  "mp4Sha256": "cae8bf6dd03875d38aa26f063bfcf193c345d3f04cb50f83d24d62160ce19ee2",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-30T12:54:11.869Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "郵便受けを開ける実写から『もう遅いかな』の不安が伝わる",
+    "×の図と日付の帯で、いつ・何を避けるかが音なしで分かる"
+  ],
+  "weaknesses": [
+    "文例のはがきの図が約6秒続く",
+    "郵便受けや手帳は海外のもの"
+  ],
+  "strongestFrame": "おめでとう・賀正に×の図",
+  "weakestFrame": "夜の街の映像",
+  "visualImpactAssessment": "手元の実写と図が交互で見やすい。強い驚きの画はなく、実用で見せる動画",
+  "improvements": [
+    "次は日本のはがきとポストの素材を探す"
+  ]
+}
