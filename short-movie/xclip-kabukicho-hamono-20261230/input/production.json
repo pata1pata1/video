@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "xclip-kabukicho-hamono-20261230",
-  "key": "main",
-  "requestId": "pr-xclip-kabukicho-hamono-20261230-main-202612300923",
-  "requestPath": "campaigns/xclip-kabukicho-hamono-20261230/production/video-main.json",
-  "productionId": "xclip-kabukicho-hamono-20261230",
-  "importedAt": "2026-12-30T09:25:27.912Z"
-}
