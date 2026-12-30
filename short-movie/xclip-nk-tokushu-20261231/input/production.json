@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "xclip-nk-tokushu-20261231",
-  "key": "main",
-  "requestId": "pr-xclip-nk-tokushu-20261231-main-202612301703",
-  "requestPath": "campaigns/xclip-nk-tokushu-20261231/production/video-main.json",
-  "productionId": "xclip-nk-tokushu-20261231",
-  "importedAt": "2026-12-30T17:14:48.003Z"
-}
