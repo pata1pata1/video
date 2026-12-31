@@ -1,9 +1,0 @@
-{
-  "contractVersion": "content-ops.production-request/1",
-  "campaignId": "space-shinkaigyo-20261231",
-  "key": "trailer",
-  "requestId": "pr-space-shinkaigyo-20261231-trailer-202612310050",
-  "requestPath": "campaigns/space-shinkaigyo-20261231/production/video-trailer.json",
-  "productionId": "space-shinkaigyo-trailer-20261231",
-  "importedAt": "2026-12-31T01:00:05.422Z"
-}
