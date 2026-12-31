@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-31T01:29:39.026Z",
+  "requestId": "pr-space-shinkaigyo-20261231-trailer-202612310050",
+  "scriptSha256": "637974927ba0f74c1093f5c4b83dba6ea5fa2411e45133d2d8f960eb7571c71a",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：body・record・tmao"
+    ],
+    "blockingWarnings": []
+  }
+}

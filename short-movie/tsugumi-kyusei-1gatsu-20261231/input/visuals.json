@@ -1,0 +1,112 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "n1.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "1月のカレンダーと、前の年の星の文字（自作イラスト）",
+      "onScreenText": [
+        "1月",
+        "前の年の星"
+      ]
+    },
+    {
+      "file": "n2.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "元日と立春を結ぶ線（自作イラスト）",
+      "onScreenText": [
+        "元日",
+        "立春"
+      ]
+    },
+    {
+      "file": "n3.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "九紫火星から一白水星への矢印（自作イラスト）",
+      "onScreenText": [
+        "九紫火星",
+        "一白水星"
+      ]
+    },
+    {
+      "file": "n5.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "昭和48年・57年の1月生まれも一白水星（自作イラスト）",
+      "onScreenText": [
+        "48年・57年",
+        "→ 一白水星"
+      ]
+    },
+    {
+      "file": "star.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "天の川と木（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "moon.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲間の満月（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "shrine.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "夜の神社に並ぶ提灯（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "plum.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "梅と寺社の屋根（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "calendar.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "日めくりの手帳（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "sunrise.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲海と朝日（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "candle.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ろうそくの明かり（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

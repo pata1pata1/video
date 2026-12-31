@@ -1,0 +1,69 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "cusk.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "水深5,600mを泳ぐ深海魚（NOAA の実写）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "rov.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "船から海へ下ろす水中ロボット（NOAA の実写）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "press.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "魚を四方から押す水圧の矢印（自作の図）",
+      "onScreenText": [
+        "押す力"
+      ]
+    },
+    {
+      "file": "batha.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "深海を泳ぐシンカイエソの仲間（NOAA の実写）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "dumbo.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "海底のダンボオクトパス（NOAA の実写）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "snail.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "スネイルフィッシュ（NOAA の実写）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "ghost.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "subject",
+      "description": "マリアナの白い深海魚（NOAA の実写）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}

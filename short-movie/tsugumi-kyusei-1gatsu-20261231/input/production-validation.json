@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-31T00:55:10.130Z",
+  "requestId": "pr-tsugumi-kyusei-1gatsu-20261231-main-202612310032",
+  "scriptSha256": "2e421a22141172e8fbee74713cf94b66317f799561197d506db3381c30e9321d",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：fushime"
+    ],
+    "blockingWarnings": []
+  }
+}

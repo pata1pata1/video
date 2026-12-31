@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-12-31T04:31:10.570Z",
+  "requestId": "pr-menkaku-suki-sign-20261231-main-202612310158",
+  "scriptSha256": "55d349f446602ff87667afa0d6f154b37152838d2e945fad21641451278755c5",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

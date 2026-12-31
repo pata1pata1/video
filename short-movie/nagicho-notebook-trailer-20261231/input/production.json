@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "nagicho-notebook-20261231",
+  "key": "trailer",
+  "requestId": "pr-nagicho-notebook-20261231-trailer-202612310124",
+  "requestPath": "campaigns/nagicho-notebook-20261231/production/video-trailer.json",
+  "productionId": "nagicho-notebook-trailer-20261231",
+  "importedAt": "2026-12-31T01:24:33.746Z"
+}

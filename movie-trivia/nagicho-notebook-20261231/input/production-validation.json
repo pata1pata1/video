@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-12-31T02:03:09.466Z",
+  "requestId": "pr-nagicho-notebook-20261231-main-202612310124",
+  "scriptSha256": "b3e8f846cbc39d8e975c16f5fc6e5b8151995a6e07365d109c1af92fd48e1268",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "maxAttempts": 3,
+  "latest": {
+    "attempt": 1,
+    "gate": "pass",
+    "overallQuality": 96,
+    "scores": {
+      "visualStrength": 100,
+      "hookQuality": 100,
+      "visualPacing": 100,
+      "onScreenTextLoad": 100,
+      "duration": 100,
+      "narrationPacing": 97,
+      "audioQuality": 100,
+      "structure": 60
+    },
+    "escalation": null
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2026-12-31T04:26:18.992Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 96,
+      "scores": {
+        "visualStrength": 100,
+        "hookQuality": 100,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 97,
+        "audioQuality": 100,
+        "structure": 60
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 100,
+          "findings": [],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "measured",
+            "realFootageRatio": 1,
+            "eventRatio": 0.4064788071904956,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 97,
+          "findings": [
+            "ナレーションが遅い（5.4 字/秒、5.5〜9）"
+          ],
+          "fixes": [
+            "文を短く区切る・pattern の voice.json の速さに合わせる"
+          ]
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 60,
+          "findings": [
+            "サムネイルがない（mt.mjs thumbnails）",
+            "タイトルが 34 字（32 字まで。結論か一番の驚きを先に）"
+          ],
+          "fixes": [
+            "pattern の構成（opening・chapter × N・ending）・注意書きの位置・タイトルの長さ・サムネイルをそろえる"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "measured",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "c16c6d6ce9991a408ac5df073f4eee54aa8a071ca0d35f3ed008196f73356483",
+      "escalation": null
+    }
+  ]
+}

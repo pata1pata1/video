@@ -1,0 +1,180 @@
+{
+  "id": "menkaku-suki-sign-trailer-20261231",
+  "frame": "full",
+  "caption": "top",
+  "voice": {
+    "engine": "sbv2",
+    "model": "hamuko",
+    "speakerName": "はむ子",
+    "length": 0.85,
+    "credit": "",
+    "speaker": 13,
+    "speedScale": 1.12
+  },
+  "sentenceGap": 0.22,
+  "captionColor": "#7a1631",
+  "captionAccent": "#f0c27a",
+  "headingColor": "#7a1631",
+  "warnColor": "#f0c27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/menkaku-bright-pad-01.wav",
+    "gainDb": -12
+  },
+  "pronunciation": {
+    "55歳": "ごじゅうごさい",
+    "3人": "さんにん",
+    "2人": "ふたり",
+    "二人": "ふたり",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "4つ目": "よっつめ",
+    "5つ目": "いつつめ",
+    "4つ": "よっつ",
+    "5つ": "いつつ",
+    "3つ": "みっつ",
+    "2時間": "にじかん",
+    "一つ": "ひとつ",
+    "一通": "いっつう",
+    "脈あり": "みゃくあり",
+    "脈なし": "みゃくなし",
+    "愚痴": "ぐち",
+    "一緒": "いっしょ",
+    "帰り際": "かえりぎわ",
+    "52歳": "ごじゅうにさい",
+    "1回": "いっかい",
+    "3回": "さんかい",
+    "一回": "いっかい",
+    "見落とし": "みおとし",
+    "罠": "わな",
+    "何度": "なんど",
+    "表情": "ひょうじょう",
+    "1つ": "ひとつ",
+    "お昼": "おひる",
+    "親しみ": "したしみ"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "その笑顔、",
+          "caption": "その{笑顔}",
+          "image": "smile3.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "脈あり？それとも勘違い？",
+          "caption": "{脈あり}？\nそれとも勘違い？"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "photo",
+        "mis"
+      ],
+      "attribution": [
+        "研究"
+      ],
+      "cards": [
+        {
+          "text": "ある研究で、男性は、",
+          "caption": "{ある研究}で男性は",
+          "image": "aya-up.jpg"
+        },
+        {
+          "text": "ただの親しみを、好意と間違えやすかった。",
+          "caption": "親しみを{好意}と\n間違えやすい",
+          "image": "manthink.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "miss"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "でも、もっと多かったのは、",
+          "caption": "もっと\n多かったのは",
+          "image": "aya-x.jpg"
+        },
+        {
+          "text": "好意の見落とし。",
+          "caption": "好意の{見落とし}",
+          "image": "xmiss.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "both"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "笑顔も、視線も、",
+          "caption": "笑顔も視線も",
+          "image": "womanlook.mp4"
+        },
+        {
+          "text": "ただの親しみのことがあるの。",
+          "caption": "ただの{親しみ}\nのことがあるの",
+          "image": "womanlook.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "fuzzy"
+      ],
+      "attribution": [
+        "研究"
+      ],
+      "cards": [
+        {
+          "text": "日本とドイツの研究でも、",
+          "caption": "日本とドイツの\n研究でも",
+          "image": "womanphone.mp4"
+        },
+        {
+          "text": "これが出たら好き、というしぐさは、",
+          "caption": "これが出たら{好き}",
+          "image": "womanphone.mp4"
+        },
+        {
+          "text": "見つからなかった。",
+          "caption": "しぐさは\n見つからなかった",
+          "image": "manthink.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "じゃあ、どこを見る？",
+          "caption": "じゃあ\n{どこを見る}？",
+          "image": "womanhappy.mp4"
+        },
+        {
+          "text": "サイン4つは、本編で教えるね。",
+          "caption": "サイン4つは\n{本編}で教えるね",
+          "image": "aya-ok.jpg"
+        }
+      ]
+    }
+  ],
+  "motion": {}
+}

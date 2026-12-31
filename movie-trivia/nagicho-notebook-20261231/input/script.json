@@ -1,0 +1,427 @@
+{
+  "id": "nagicho-notebook-20261231",
+  "pattern": "pattern-04",
+  "title": "分厚い説明書はAIに読ませる！探さず聞く3ステップ",
+  "titleTop": "分厚い説明書は",
+  "titleMain": "AIに読ませて聞く",
+  "titleSub": "Gemini Notebookの使い方",
+  "voice": {
+    "speaker": 11,
+    "speakerName": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "length": 0.77,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）"
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "bgm": {
+    "file": "bgm/nagicho-calm-pad-01.wav",
+    "belowVoiceDb": 12
+  },
+  "pronunciation": {
+    "Gemini Notebook": "ジェミニノートブック",
+    "NotebookLM": "ノートブックエルエム",
+    "Gemini": "ジェミニ",
+    "Google": "グーグル",
+    "Gmail": "ジーメール",
+    "YouTube": "ユーチューブ",
+    "PDF": "ピーディーエフ",
+    "AI": "エーアイ",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "3つ": "みっつ",
+    "1つ": "ひとつ",
+    "50個": "ごじゅっこ",
+    "2人": "ふたり",
+    "2026年7月": "にせんにじゅうろくねんしちがつ",
+    "分厚い": "ぶあつい",
+    "家電": "かでん",
+    "引用": "いんよう",
+    "保証": "ほしょう",
+    "番号": "ばんごう",
+    "元": "もと",
+    "何ページ": "なんページ",
+    "一緒": "いっしょ",
+    "資料": "しりょう",
+    "声": "こえ",
+    "押す": "おす"
+  },
+  "products": [
+    {
+      "id": "nb",
+      "maker": "Google",
+      "name": "Gemini Notebook",
+      "short": "Gemini Notebook",
+      "tag": "資料を読むAI",
+      "color": "#4DA3FF"
+    }
+  ],
+  "media": {
+    "manual": {
+      "query": "person reading instruction manual confused home"
+    },
+    "pages": {
+      "query": "flipping pages thick book close up"
+    },
+    "wash": {
+      "query": "washing machine control panel hand"
+    },
+    "laptop": {
+      "query": "woman using laptop at home table"
+    },
+    "papers": {
+      "query": "stack of documents paper desk"
+    },
+    "type": {
+      "query": "typing on laptop keyboard close up"
+    },
+    "magnify": {
+      "query": "reading document finger pointing text"
+    },
+    "ear": {
+      "query": "woman listening earphones walking"
+    },
+    "cook": {
+      "query": "listening music kitchen cooking earphones"
+    },
+    "think": {
+      "query": "woman thinking laptop"
+    },
+    "family": {
+      "query": "senior couple laptop home"
+    },
+    "smile": {
+      "query": "woman smiling laptop home"
+    },
+    "lock": {
+      "query": "confidential documents folder office"
+    },
+    "card_answer": {
+      "query": "（自作の図）"
+    },
+    "card_1": {
+      "query": "（自作の図）"
+    },
+    "card_2": {
+      "query": "（自作の図）"
+    },
+    "card_3": {
+      "query": "（自作の図）"
+    },
+    "card_cite": {
+      "query": "（自作の図）"
+    },
+    "card_audio": {
+      "query": "（自作の図）"
+    }
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "l1",
+          "kind": "hook",
+          "factIds": [],
+          "visual": {
+            "footage": "manual"
+          },
+          "text": "分厚い説明書は、AIに聞けば、答えも、書いてある場所も分かります。"
+        },
+        {
+          "id": "l2",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "pages"
+          },
+          "text": "知りたいのは1つだけなのに、ページをめくって探す。あの時間が、なくなるんです。"
+        },
+        {
+          "id": "l3",
+          "kind": "fact",
+          "factIds": [
+            "cite"
+          ],
+          "visual": {
+            "footage": "card_cite"
+          },
+          "text": "しくみは、これ。資料のどこをもとに答えたかまで、見せてくれます。"
+        },
+        {
+          "id": "l4",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "laptop",
+            "clear": true
+          },
+          "text": "やることは、3つだけ。初めての人向けに、順番に見ていきましょう。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "ノートを作る",
+      "lines": [
+        {
+          "id": "l5",
+          "kind": "fact",
+          "factIds": [
+            "what"
+          ],
+          "visual": {
+            "footage": "type",
+            "product": "nb",
+            "focus": "nb"
+          },
+          "text": "使うのは、Gemini Notebook。入れた資料をもとに答えてくれる、GoogleのAIです。"
+        },
+        {
+          "id": "l6",
+          "kind": "fact",
+          "factIds": [
+            "name"
+          ],
+          "visual": {
+            "footage": "think"
+          },
+          "text": "前の名前は、NotebookLMです。"
+        },
+        {
+          "id": "l7",
+          "kind": "fact",
+          "factIds": [
+            "free"
+          ],
+          "visual": {
+            "footage": "family"
+          },
+          "text": "Gmailのアカウントがあれば、無料で始められます。"
+        },
+        {
+          "id": "l8",
+          "kind": "fact",
+          "factIds": [
+            "steps"
+          ],
+          "visual": {
+            "footage": "card_1"
+          },
+          "text": "1つ目は、新しいノートブックを作ること。資料を入れる、空のノートです。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "資料を入れる",
+      "lines": [
+        {
+          "id": "l9",
+          "kind": "fact",
+          "factIds": [
+            "steps"
+          ],
+          "visual": {
+            "footage": "card_2"
+          },
+          "text": "2つ目は、そこに資料を入れること。「ソースを追加」から選びます。"
+        },
+        {
+          "id": "l10",
+          "kind": "fact",
+          "factIds": [
+            "source"
+          ],
+          "visual": {
+            "footage": "papers"
+          },
+          "text": "PDFのほか、ウェブサイトや、YouTubeの動画、音声も入れられます。"
+        },
+        {
+          "id": "l11",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "wash"
+          },
+          "text": "家電の説明書なら、メーカーのサイトにあるPDFを、使う方法もあります。"
+        },
+        {
+          "id": "l12",
+          "kind": "fact",
+          "factIds": [
+            "limit"
+          ],
+          "visual": {
+            "footage": "pages"
+          },
+          "text": "無料でも、1つのノートに、50個まで。まとめて聞けるんです。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "聞いて、元を確かめる",
+      "lines": [
+        {
+          "id": "l13",
+          "kind": "fact",
+          "factIds": [
+            "steps"
+          ],
+          "visual": {
+            "footage": "card_3"
+          },
+          "text": "3つ目は、ふつうの言葉で聞くこと。たとえば、フィルターの掃除は、どうすればいい？"
+        },
+        {
+          "id": "l14",
+          "kind": "fact",
+          "factIds": [
+            "cite"
+          ],
+          "visual": {
+            "footage": "card_cite"
+          },
+          "text": "答えには、引用の番号が付きます。ここが、いちばん大事なところ。"
+        },
+        {
+          "id": "l15",
+          "kind": "fact",
+          "factIds": [
+            "cite",
+            "wrong"
+          ],
+          "visual": {
+            "footage": "magnify"
+          },
+          "text": "番号から、もとの文章を確かめられます。AIは間違えることもあるので、大事なことは、必ず見てくださいね。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "読むのが苦手なら",
+      "lines": [
+        {
+          "id": "l16",
+          "kind": "fact",
+          "factIds": [
+            "audio"
+          ],
+          "visual": {
+            "footage": "card_audio"
+          },
+          "text": "読むのが苦手な人には、音声解説。2人のAIが、資料の中身を、話してくれます。"
+        },
+        {
+          "id": "l17",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "ear"
+          },
+          "text": "歩きながら、家事をしながら、耳で聞けます。"
+        },
+        {
+          "id": "l18",
+          "kind": "fact",
+          "factIds": [
+            "audio"
+          ],
+          "visual": {
+            "footage": "cook"
+          },
+          "text": "作るのに、数分かかることもあります。"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "chapter",
+      "number": 5,
+      "heading": "気をつけること",
+      "lines": [
+        {
+          "id": "l19",
+          "kind": "fact",
+          "factIds": [
+            "right"
+          ],
+          "visual": {
+            "footage": "lock"
+          },
+          "text": "最後に、注意です。アップロードする権利のない文書は、入れないこと。会社の資料は、先に確認しましょう。"
+        },
+        {
+          "id": "l20",
+          "kind": "fact",
+          "factIds": [
+            "train"
+          ],
+          "visual": {
+            "footage": "think"
+          },
+          "text": "公式の説明では、フィードバックを送らない限り、資料は学習に使われません。"
+        },
+        {
+          "id": "l21",
+          "kind": "fact",
+          "factIds": [
+            "limit"
+          ],
+          "visual": {
+            "footage": "type"
+          },
+          "text": "使える量の上限は、変わることがあります。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "l22",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "card_answer"
+          },
+          "text": "ノートを作る。資料を入れる。聞いて、元を確かめる。この3つです。"
+        },
+        {
+          "id": "l23",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "smile"
+          },
+          "text": "あなたなら、最初に何を読ませますか？コメントで教えてください。"
+        },
+        {
+          "id": "l24",
+          "kind": "closing",
+          "factIds": [],
+          "text": "チャンネル登録も、よろしくお願いします。"
+        }
+      ]
+    }
+  ],
+  "thumbnails": [],
+  "asOf": "2026年12月31日時点"
+}

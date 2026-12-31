@@ -1,0 +1,26 @@
+{
+  "mp4Sha256": "6382f6f6b300d95103ad2389398292f473675d241c4afab763484be7116022aa",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-31T01:44:23.441Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "水深5600mの本物の深海魚から始まり、すぐ問いが出る",
+    "ダンボオクトパス・スネイルフィッシュなど見たことのない実写が続く",
+    "最後の問いが本編への理由になる"
+  ],
+  "weaknesses": [
+    "暗い画面が多い"
+  ],
+  "strongestFrame": "スネイルフィッシュの正面",
+  "weakestFrame": "水圧の矢印の図（作り直しで字幕との重なりは解消）",
+  "visualImpactAssessment": "NOAA の本物の深海映像が主役で、画の強さは高い",
+  "improvements": [
+    "冒頭で魚の顔をもっと大きく見せる"
+  ]
+}

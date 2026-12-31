@@ -1,0 +1,176 @@
+{
+  "id": "space-shinkaigyo-trailer-20261231",
+  "voice": {
+    "speaker": 13,
+    "engine": "sbv2",
+    "model": "Kana-Giso",
+    "speakerName": "義奏 カナ",
+    "length": 0.83,
+    "credit": ""
+  },
+  "sentenceGap": 0.22,
+  "captionColor": "#c8102e",
+  "pronunciation": {
+    "深海魚": "しんかいぎょ",
+    "深海": "しんかい",
+    "水圧": "すいあつ",
+    "浮き袋": "うきぶくろ",
+    "5600m": "ごせんろっぴゃくメートル",
+    "10m": "じゅうメートル",
+    "1365m": "せんさんびゃくろくじゅうごメートル",
+    "8336m": "はっせんさんびゃくさんじゅうろくメートル",
+    "8200m": "はっせんにひゃくメートル",
+    "8400m": "はっせんよんひゃくメートル",
+    "約560倍": "やくごひゃくろくじゅうばい",
+    "1気圧": "いちきあつ",
+    "伊豆・小笠原海溝": "いず おがさわらかいこう",
+    "東京海洋大学": "とうきょうかいようだいがく",
+    "NOAA": "ノア",
+    "一番": "いちばん",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "4つ目": "よっつめ",
+    "地上": "ちじょう",
+    "2023年": "にせんにじゅうさんねん",
+    "骨": "ほね",
+    "体": "からだ",
+    "限り": "かぎり",
+    "1万m": "いちまんメートル",
+    "空気": "くうき"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [
+        "clip"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "水深5600m。",
+          "caption": "{水深5600m}",
+          "image": "cusk.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "この魚、",
+          "caption": "この魚"
+        },
+        {
+          "text": "なぜつぶれないの？",
+          "caption": "なぜ{つぶれない}の？"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "press"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "海は、10m深くなるごとに、",
+          "caption": "10m深くなるごとに",
+          "image": "rov.mp4"
+        },
+        {
+          "text": "約1気圧ずつ、",
+          "caption": "{約1気圧}ずつ",
+          "image": "press.jpg"
+        },
+        {
+          "text": "押す力が増えます。",
+          "caption": "押す力が増えます"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "clip"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "なのに、この魚は、",
+          "caption": "なのにこの魚は",
+          "image": "batha.mp4"
+        },
+        {
+          "text": "平気で泳いでいます。",
+          "caption": "{平気}で泳いでいます"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "air"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "カギは、",
+          "caption": "カギは",
+          "image": "dumbo.mp4"
+        },
+        {
+          "text": "体の中の空気でした。",
+          "caption": "体の中の{空気}でした"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "limit"
+      ],
+      "attribution": [
+        "考えられ"
+      ],
+      "cards": [
+        {
+          "text": "でも、そんな魚にも、",
+          "caption": "でもそんな魚にも",
+          "image": "snail.mp4"
+        },
+        {
+          "text": "行けない深さがあると、",
+          "caption": "{行けない深さ}があると"
+        },
+        {
+          "text": "考えられています。",
+          "caption": "考えられています",
+          "image": "ghost.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "どこまで行けるのか、",
+          "caption": "どこまで行けるのか",
+          "image": "cusk.mp4"
+        },
+        {
+          "text": "答えは本編で。",
+          "caption": "答えは{本編}で"
+        }
+      ]
+    }
+  ],
+  "frame": "full",
+  "bgm": {
+    "file": "_shared/bgm/space-calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "captionAccent": "#ffe6a3",
+  "headingColor": "#1b2a5e",
+  "warnColor": "#ffe6a3",
+  "footage": {}
+}

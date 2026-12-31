@@ -1,0 +1,17 @@
+{
+  "validatedAt": "2026-12-31T02:03:08.915Z",
+  "requestId": "pr-nagicho-notebook-20261231-trailer-202612310124",
+  "scriptSha256": "26c088421a92b916bbc52f4345dddc8cc97c139d3ff27f65a83546a784f89970",
+  "status": "warning",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "warning",
+    "problems": [],
+    "safeWarnings": [
+      "! 必須の事実が台本にない：name・limit・steps・cite・audio・train・wrong・right"
+    ],
+    "blockingWarnings": []
+  }
+}

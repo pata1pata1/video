@@ -1,0 +1,90 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "manual.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "床に広げた書類を読む人（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "pages.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "分厚い本のページをめくる（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "laptop.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ノートパソコンを使う女性（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "papers.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "積まれた書類（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "smile.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "パソコンの前で笑う女性（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "type.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "ノートパソコンを打つ手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "t1.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "説明書から矢印で『聞くだけ』（自作の図）",
+      "onScreenText": [
+        "聞くだけ"
+      ]
+    },
+    {
+      "file": "t2.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "質問と答えのふきだし（自作の図）",
+      "onScreenText": [
+        "フィルターの掃除は？",
+        "外して水洗い"
+      ]
+    },
+    {
+      "file": "t3.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "答えと資料の印（自作の図）",
+      "onScreenText": [
+        "答え？"
+      ]
+    }
+  ]
+}

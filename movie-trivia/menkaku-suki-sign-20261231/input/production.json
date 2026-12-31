@@ -1,0 +1,10 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "menkaku-suki-sign-20261231",
+  "key": "main",
+  "requestId": "pr-menkaku-suki-sign-20261231-main-202612310158",
+  "requestPath": "campaigns/menkaku-suki-sign-20261231/production/video-main.json",
+  "productionId": "menkaku-suki-sign-20261231",
+  "pattern": "pattern-05",
+  "importedAt": "2026-12-31T01:58:45.633Z"
+}

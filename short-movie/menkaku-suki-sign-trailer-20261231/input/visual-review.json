@@ -1,0 +1,25 @@
+{
+  "mp4Sha256": "78cc75052f4998be666700f2589f8da611332fa35153f7ea1ae8b60066d8e9b2",
+  "reviewedBy": "claude",
+  "reviewedAt": "2026-12-31T04:35:26.227Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "笑顔の実写と「脈あり？」の問いで始まる",
+    "顔が字幕の下に収まり、表情が見える"
+  ],
+  "weaknesses": [
+    "同じ人物の映像を2回使っている"
+  ],
+  "strongestFrame": "冒頭の笑う女性",
+  "weakestFrame": "横顔のアップ",
+  "visualImpactAssessment": "女性の表情が大きく、内容が字だけでも分かる",
+  "improvements": [
+    "2回目の男性の場面を別の映像にする"
+  ]
+}

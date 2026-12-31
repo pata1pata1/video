@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-kyusei-1gatsu-20261231",
+  "key": "main",
+  "requestId": "pr-tsugumi-kyusei-1gatsu-20261231-main-202612310032",
+  "requestPath": "campaigns/tsugumi-kyusei-1gatsu-20261231/production/video-main.json",
+  "productionId": "tsugumi-kyusei-1gatsu-20261231",
+  "importedAt": "2026-12-31T00:32:56.042Z"
+}

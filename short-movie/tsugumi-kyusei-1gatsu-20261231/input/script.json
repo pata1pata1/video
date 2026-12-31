@@ -1,0 +1,267 @@
+{
+  "id": "tsugumi-kyusei-1gatsu-20261231",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.93,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+  "pronunciation": {
+    "九星": "きゅうせい",
+    "九紫火星": "きゅうしかせい",
+    "一白水星": "いっぱくすいせい",
+    "立春": "りっしゅん",
+    "節分": "せつぶん",
+    "元日": "がんじつ",
+    "1年": "いちねん",
+    "9年": "きゅうねん",
+    "1月1日": "いちがつついたち",
+    "1月生まれ": "いちがつうまれ",
+    "2月4日": "にがつよっか",
+    "2027年": "にせんにじゅうななねん",
+    "昭和39年": "しょうわさんじゅうきゅうねん",
+    "昭和38年": "しょうわさんじゅうはちねん",
+    "昭和48年": "しょうわよんじゅうはちねん",
+    "欄": "らん",
+    "57年": "ごじゅうななねん",
+    "平成3年": "へいせいさんねん",
+    "真ん中": "まんなか",
+    "何月": "なんがつ",
+    "星": "ほし",
+    "流派": "りゅうは"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1月生まれの方、",
+          "caption": "{1月生まれ}の方",
+          "image": "star.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "自分の星を、",
+          "caption": "{自分の星}を"
+        },
+        {
+          "text": "間違えているかもしれません。",
+          "caption": "{間違えている}かも\nしれません"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "risshun"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "九星という占いでは、",
+          "caption": "{九星}という占いでは",
+          "image": "moon.mp4"
+        },
+        {
+          "text": "1年の始まりは、元日ではなく、",
+          "caption": "1年の始まりは\n元日ではなく",
+          "image": "calendar.mp4"
+        },
+        {
+          "text": "立春とされています。",
+          "caption": "{立春}と\nされています",
+          "image": "n2.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "mae"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "だから、1月1日から節分までに、",
+          "caption": "1月1日から\n節分までに",
+          "image": "plum.mp4"
+        },
+        {
+          "text": "生まれた人は、",
+          "caption": "生まれた人は"
+        },
+        {
+          "text": "前の年の星になるとされます。",
+          "caption": "{前の年の星}に\nなるとされます",
+          "image": "n1.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "rei"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "たとえば、昭和39年の1月生まれなら、",
+          "caption": "昭和39年の\n1月生まれなら",
+          "image": "n3.jpg"
+        },
+        {
+          "text": "九紫火星ではなく、",
+          "caption": "九紫火星ではなく"
+        },
+        {
+          "text": "前の年の、一白水星です。",
+          "caption": "前の年の\n{一白水星}です"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "umare",
+        "mae"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "昭和48年や57年の、",
+          "caption": "昭和48年や\n57年の",
+          "image": "n5.jpg"
+        },
+        {
+          "text": "1月生まれも、",
+          "caption": "{1月生まれ}も"
+        },
+        {
+          "text": "同じ、一白水星とされます。",
+          "caption": "同じ{一白水星}\nとされます"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "y27"
+      ],
+      "attribution": [
+        "とされ"
+      ],
+      "cards": [
+        {
+          "text": "2027年の運勢も、",
+          "caption": "{2027年}の運勢も",
+          "image": "sunrise.mp4"
+        },
+        {
+          "text": "2月4日の立春から、",
+          "caption": "{2月4日}の\n立春から"
+        },
+        {
+          "text": "切り替わるとされます。",
+          "caption": "切り替わると\nされます",
+          "image": "shrine.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "占いの本を見るときは、",
+          "caption": "占いの本を\n見るときは",
+          "image": "moon.mp4"
+        },
+        {
+          "text": "前の年の欄も、見てみてください。",
+          "caption": "{前の年}の欄も\n見てみてください"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "ryuha"
+      ],
+      "attribution": [
+        "占い"
+      ],
+      "cards": [
+        {
+          "text": "占いの考え方なので、",
+          "caption": "占いの考え方なので",
+          "image": "candle.mp4"
+        },
+        {
+          "text": "流派でも違います。",
+          "caption": "流派でも違います"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたは、何月生まれですか？",
+          "caption": "あなたは\n{何月生まれ}ですか？",
+          "image": "plum.mp4"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "footage": {
+    "star": {
+      "query": "starry night sky milky way timelapse"
+    },
+    "moon": {
+      "query": "full moon night clouds"
+    },
+    "shrine": {
+      "query": "japanese shrine lantern night"
+    },
+    "plum": {
+      "query": "plum blossom japan"
+    },
+    "calendar": {
+      "query": "calendar pages desk hand"
+    },
+    "sunrise": {
+      "query": "sunrise sea of clouds mountain"
+    },
+    "candle": {
+      "query": "candles dark warm light"
+    }
+  }
+}

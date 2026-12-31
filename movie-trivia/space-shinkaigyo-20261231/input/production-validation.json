@@ -1,0 +1,14 @@
+{
+  "validatedAt": "2026-12-31T01:29:39.580Z",
+  "requestId": "pr-space-shinkaigyo-20261231-main-202612310050",
+  "scriptSha256": "f5592c2bf04fbdfb0cffa4c7dc97ed7db24a207eeb3b1825ef4f12a0b9657835",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

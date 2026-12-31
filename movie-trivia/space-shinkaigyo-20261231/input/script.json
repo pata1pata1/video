@@ -1,0 +1,447 @@
+{
+  "id": "space-shinkaigyo-20261231",
+  "pattern": "pattern-02",
+  "title": "深海魚はなぜつぶれないのか？カギは体の中の空気",
+  "titleTop": "水深5600mの世界",
+  "titleMain": "深海魚はなぜつぶれない？",
+  "titleSub": "NOAAの本物の映像で見る",
+  "program": "スペースファミリー",
+  "asOf": "2026年12月31日時点",
+  "voice": {
+    "speaker": 31,
+    "speakerName": "義奏 カナ",
+    "engine": "sbv2",
+    "model": "Kana-Giso",
+    "length": 0.83,
+    "credit": ""
+  },
+  "bgm": {
+    "file": "bgm/space-calm-pad-01.wav",
+    "belowVoiceDb": 12
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "pronunciation": {
+    "深海魚": "しんかいぎょ",
+    "深海": "しんかい",
+    "水圧": "すいあつ",
+    "浮き袋": "うきぶくろ",
+    "5600m": "ごせんろっぴゃくメートル",
+    "10m": "じゅうメートル",
+    "1365m": "せんさんびゃくろくじゅうごメートル",
+    "8336m": "はっせんさんびゃくさんじゅうろくメートル",
+    "8200m": "はっせんにひゃくメートル",
+    "8400m": "はっせんよんひゃくメートル",
+    "約560倍": "やくごひゃくろくじゅうばい",
+    "1気圧": "いちきあつ",
+    "伊豆・小笠原海溝": "いず おがさわらかいこう",
+    "東京海洋大学": "とうきょうかいようだいがく",
+    "NOAA": "ノア",
+    "一番": "いちばん",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "4つ目": "よっつめ",
+    "地上": "ちじょう",
+    "2023年": "にせんにじゅうさんねん",
+    "骨": "ほね",
+    "体": "からだ",
+    "限り": "かぎり",
+    "1万m": "いちまんメートル",
+    "空気": "くうき"
+  },
+  "media": {
+    "cusk1": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "cusk2": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "snail_a": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "snail_b": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "head": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "body": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "ghost_a": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "ghost_b": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "batha1": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "dumbo1": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "jelly1": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "jelly2": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "robot": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "rov1": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "mid1": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "mid2": {
+      "query": "（NOAA Ocean Exploration）"
+    },
+    "card_press": {
+      "query": "（自作の図）"
+    },
+    "card_air": {
+      "query": "（自作の図）"
+    },
+    "card_record": {
+      "query": "（自作の図）"
+    },
+    "card_limit": {
+      "query": "（自作の図）"
+    }
+  },
+  "roster": [],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "l1",
+          "kind": "hook",
+          "factIds": [
+            "clip"
+          ],
+          "visual": {
+            "footage": "cusk1",
+            "headline": {
+              "title": "水深5600m なぜつぶれない？"
+            }
+          },
+          "text": "この魚、なぜ、つぶれないのでしょうか？"
+        },
+        {
+          "id": "l2",
+          "kind": "fact",
+          "factIds": [
+            "clip"
+          ],
+          "visual": {
+            "footage": "cusk2"
+          },
+          "text": "ここは、水深5600m。ものすごい水圧の、真っ暗な海の底です。"
+        },
+        {
+          "id": "l3",
+          "kind": "fact",
+          "factIds": [
+            "clip"
+          ],
+          "visual": {
+            "footage": "robot"
+          },
+          "text": "映像は、アメリカのNOAAが撮った、本物です。"
+        },
+        {
+          "id": "l4",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "jelly1"
+          },
+          "text": "答えは、とても簡単です。でも、その魚にも、行けない深さがあるんです。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "深海の水圧はどれくらい？",
+      "lines": [
+        {
+          "id": "l5",
+          "kind": "fact",
+          "factIds": [
+            "press"
+          ],
+          "visual": {
+            "footage": "rov1"
+          },
+          "text": "海は、10m深くなるごとに、約1気圧ずつ、押す力が増えていきます。"
+        },
+        {
+          "id": "l6",
+          "kind": "fact",
+          "factIds": [
+            "press"
+          ],
+          "visual": {
+            "footage": "card_press"
+          },
+          "text": "水深5600mなら、水の重さだけで、地上の空気の約560倍です。"
+        },
+        {
+          "id": "l7",
+          "kind": "fact",
+          "factIds": [
+            "press"
+          ],
+          "visual": {
+            "footage": "mid2"
+          },
+          "text": "人が、そのまま行ける世界ではありません。"
+        },
+        {
+          "id": "l8",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "batha1"
+          },
+          "text": "なのに、深海の魚は、平気な顔をしています。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "カギは体の中の空気",
+      "lines": [
+        {
+          "id": "l9",
+          "kind": "fact",
+          "factIds": [
+            "air"
+          ],
+          "visual": {
+            "footage": "dumbo1"
+          },
+          "text": "カギは、体の中の空気です。"
+        },
+        {
+          "id": "l10",
+          "kind": "fact",
+          "factIds": [
+            "air"
+          ],
+          "visual": {
+            "footage": "card_air"
+          },
+          "text": "空気は、押されると、ぎゅっと小さくなります。でも水は、ほとんど縮みません。"
+        },
+        {
+          "id": "l11",
+          "kind": "fact",
+          "factIds": [
+            "air"
+          ],
+          "visual": {
+            "footage": "jelly2"
+          },
+          "text": "深海の生き物の多くは、体がほとんど水。空気のすき間がなければ、水圧の影響は、思うより小さいんです。"
+        },
+        {
+          "id": "l12",
+          "kind": "fact",
+          "factIds": [
+            "body",
+            "clip"
+          ],
+          "visual": {
+            "footage": "snail_a",
+            "headline": {
+              "title": "スネイルフィッシュの仲間（水深1365m）"
+            }
+          },
+          "text": "たとえば、この魚。スネイルフィッシュの仲間です。"
+        },
+        {
+          "id": "l13",
+          "kind": "fact",
+          "factIds": [
+            "body"
+          ],
+          "visual": {
+            "footage": "snail_b"
+          },
+          "text": "深海にいる種類は、空気の入る浮き袋がなく、骨はやわらかく、体はゼリーのようです。"
+        },
+        {
+          "id": "l14",
+          "kind": "fact",
+          "factIds": [
+            "body"
+          ],
+          "visual": {
+            "footage": "dumbo1"
+          },
+          "text": "固いよろいで、耐えているわけではないんですね。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "いちばん深い魚は日本の近く",
+      "lines": [
+        {
+          "id": "l15",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "mid1"
+          },
+          "text": "では、いちばん深い所で見つかった魚は、どこにいたのでしょう？"
+        },
+        {
+          "id": "l16",
+          "kind": "fact",
+          "factIds": [
+            "record"
+          ],
+          "visual": {
+            "footage": "card_record"
+          },
+          "text": "答えは、日本の南。伊豆・小笠原海溝の、水深8336mです。"
+        },
+        {
+          "id": "l17",
+          "kind": "fact",
+          "factIds": [
+            "record"
+          ],
+          "visual": {
+            "footage": "snail_b",
+            "headline": {
+              "title": "同じ仲間の参考映像"
+            }
+          },
+          "text": "カメラに写ったのは、やはりスネイルフィッシュの仲間でした。"
+        },
+        {
+          "id": "l18",
+          "kind": "fact",
+          "factIds": [
+            "record"
+          ],
+          "visual": {
+            "footage": "rov1"
+          },
+          "text": "西オーストラリア大学と、東京海洋大学のチームが、2023年に発表しました。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "なぜ一番深い所へ行けない？",
+      "lines": [
+        {
+          "id": "l19",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "ghost_a"
+          },
+          "text": "でも、海のいちばん深い所は、まだずっと下です。そこで魚は、見つかっていません。"
+        },
+        {
+          "id": "l20",
+          "kind": "fact",
+          "factIds": [
+            "limit"
+          ],
+          "visual": {
+            "footage": "card_limit",
+            "headline": {
+              "title": "魚が生きられる限界（推定）"
+            }
+          },
+          "text": "魚が生きられるのは、8200mから8400mくらいまでと考えられています。"
+        },
+        {
+          "id": "l21",
+          "kind": "fact",
+          "factIds": [
+            "tmao"
+          ],
+          "visual": {
+            "footage": "ghost_b"
+          },
+          "text": "深い所の魚ほど、体を水圧から守ると考えられている成分を、たくさん持っています。"
+        },
+        {
+          "id": "l22",
+          "kind": "fact",
+          "factIds": [
+            "tmao",
+            "limit"
+          ],
+          "visual": {
+            "footage": "cusk2"
+          },
+          "text": "でも、増やせる量には限りがある。それが、魚の行ける限界だと考えられています。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "l23",
+          "kind": "fact",
+          "factIds": [
+            "air"
+          ],
+          "visual": {
+            "footage": "body",
+            "headline": {
+              "title": "空気のすき間がないから"
+            }
+          },
+          "text": "つぶれないのは、体の中に、空気のすき間がないから。"
+        },
+        {
+          "id": "l24",
+          "kind": "fact",
+          "factIds": [
+            "limit"
+          ],
+          "visual": {
+            "footage": "cusk1"
+          },
+          "text": "それでも、魚には、越えられない深さがあると考えられています。"
+        },
+        {
+          "id": "l25",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "dumbo1"
+          },
+          "text": "あなたが会ってみたい深海の生き物は、何ですか？コメントで教えてください。"
+        }
+      ]
+    }
+  ],
+  "thumbnails": []
+}
