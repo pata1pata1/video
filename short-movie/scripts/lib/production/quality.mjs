@@ -54,11 +54,26 @@ export const STORY_SHORT_RULES = {
   duration: { ideal: [35, 60], max: 65 },
   narration: { charsPerSec: [5.0, 7.5] },
 };
+/**
+ * イラスト短編の Shorts（story-drama、2027-01-01 ユーザー承認。セット04 メンズ覚醒クラブの「1話1場面のイラスト短編」だけ）の評価設定。
+ * 語りのショート（story-short）と違うのは次の3項目だけ。合格点（gate）・重み・冒頭・テンポ・字幕・音・締めの基準は同じ：
+ *   - visualVariety：写真・地図・図の有無ではなく、違う絵の枚数と、1枚の絵に頼りすぎていないか
+ *   - visualStrength：実写の割合ではなく、違う絵の枚数と目視の判断（人物・場面のつながり sameStory を含む）。
+ *     静止画なので上限 maxScore 点。目視の判断がなければ noReviewCap 点まで（＝不合格）。イラストが画面時間の minIllustrationShare 未満なら story-short の採点に戻す
+ *   - informationDensity：事実の数ではなく、話が進む文（新しい絵を伴う文）の数
+ */
+export const STORY_DRAMA_RULES = {
+  ...STORY_SHORT_RULES,
+  version: "quality-v2-drama",
+  drama: { workspaces: ["menkaku"], secPerPicture: 5, maxPictureShare: 0.3, minIllustrationShare: 0.9, maxScore: 85, noReviewCap: 45, beatsPerMinuteMin: 8 },
+};
 /** 評価設定の名前 → 基準。制作の種類（content-ops の productionType）か、台本の qualityProfile で選ぶ。 */
-export const QUALITY_PROFILES = { "news-short": QUALITY_RULES, "story-short": STORY_SHORT_RULES };
+export const QUALITY_PROFILES = { "news-short": QUALITY_RULES, "story-short": STORY_SHORT_RULES, "story-drama": STORY_DRAMA_RULES };
 /** 台本・制作依頼から評価設定を選ぶ（依頼の productionType が優先。依頼のない動画は script.json の qualityProfile）。 @param {any} script @param {any} [request] */
 export function qualityProfileOf(script, request) {
   const t = request?.productionType ?? script?.qualityProfile ?? "news-short";
+  // イラスト短編は、台本の指定に加えて依頼の workspace が対象のセットのときだけ（ほかのセットは台本に書いても story-short）
+  if (script?.qualityProfile === "story-drama" && (request ? t === "story-short" && STORY_DRAMA_RULES.drama.workspaces.includes(request.workspaceId) : true)) return "story-drama";
   return t === "story-short" ? "story-short" : "news-short";
 }
 
@@ -133,12 +148,12 @@ export function measureAudio(mp4) {
 /**
  * 採点。入力：script（kind・factIds つき）・timeline（audio/timeline.json）・visuals（images[].onScreenText 必須）・audio（measureAudio）。
  * review（任意）：目視の判断 { visual: { thumbStopping, visualSurprise, understandableWithoutAudio, diagramsLookCheap } }。
- * profile（任意）：評価設定（news-short＝既定・story-short）。qualityProfileOf で選ぶ。
- * @param {{ script: any, timeline: any, visuals: any, audio: { lufs: number|null, truePeak: number|null, longSilences: number } | null, review?: any, visualReview?: any, frames?: any, profile?: "news-short" | "story-short" }} i
+ * profile（任意）：評価設定（news-short＝既定・story-short・story-drama）。qualityProfileOf で選ぶ。
+ * @param {{ script: any, timeline: any, visuals: any, audio: { lufs: number|null, truePeak: number|null, longSilences: number } | null, review?: any, visualReview?: any, frames?: any, profile?: "news-short" | "story-short" | "story-drama" }} i
  */
 export function scoreQuality(i) {
-  const story = i.profile === "story-short";
-  const R = story ? STORY_SHORT_RULES : QUALITY_RULES;
+  const story = i.profile === "story-short" || i.profile === "story-drama";
+  const R = i.profile === "story-drama" ? STORY_DRAMA_RULES : story ? STORY_SHORT_RULES : QUALITY_RULES;
   const t = i.timeline;
   const dur = t.duration;
   const seg = imageSegments(t);
@@ -358,6 +373,8 @@ export function scoreQuality(i) {
     m.retentionRisk = { score: clamp(s), findings: f, fixes: x };
   }
 
+  if (i.profile === "story-drama") Object.assign(m, dramaMetrics(i, seg, dur, m));
+
   const w = /** @type {Record<string, number>} */ (QUALITY_WEIGHTS);
   const weighted = clamp(Object.keys(w).reduce((a, k) => a + w[k] * m[k].score, 0) / Object.values(w).reduce((a, b) => a + b, 0));
   // 映像が弱い動画は、文字・尺・字幕・テンポが良くても高得点にしない（90点台には visualStrength 80 以上が要る）
@@ -372,6 +389,69 @@ export function scoreQuality(i) {
   for (const k of CRITICAL) if (m[k].score < G.critical) blocking.push(`${k} ${m[k].score} < ${G.critical}（重要項目）`);
   for (const [k, v] of Object.entries(m)) if (v.score < G.floor && !CRITICAL.includes(k)) blocking.push(`${k} ${v.score} < ${G.floor}`);
   return { rulesVersion: R.version, scores: Object.fromEntries(Object.entries(m).map(([k, v]) => [k, v.score])), overallQuality: overall, weightedQuality: weighted, overallCap: cap, gate: blocking.length ? "fail" : "pass", blocking, metrics: m, rules: R, weights: QUALITY_WEIGHTS };
+}
+
+/**
+ * イラスト短編だけの3項目（STORY_DRAMA_RULES の説明を参照）。イラスト中心でなければ空を返し、story-short の採点のままにする。
+ * @param {any} i @param {{ image: string, start: number, end: number }[]} seg @param {number} dur @param {Record<string, any>} base story-short の採点
+ */
+function dramaMetrics(i, seg, dur, base) {
+  const D = STORY_DRAMA_RULES.drama;
+  const byFile = new Map((i.visuals?.images ?? []).map((/** @type {any} */ v) => [v.file, v]));
+  /** @type {Map<string, number>} */
+  const shown = new Map();
+  for (const g of seg) shown.set(g.image, (shown.get(g.image) ?? 0) + g.end - g.start);
+  const total = Math.max(0.1, [...shown.values()].reduce((a, b) => a + b, 0));
+  const illustrated = [...shown].filter(([file]) => byFile.get(file)?.category === "illustration").reduce((a, [, sec]) => a + sec, 0) / total;
+  if (illustrated < D.minIllustrationShare) return {};
+  const need = Math.max(3, Math.ceil(dur / D.secPerPicture));
+  const enough = Math.min(1, shown.size / need);
+  const [topFile, topSec] = [...shown].sort((a, b) => b[1] - a[1])[0];
+  const topShare = topSec / total;
+  const few = `違う絵が ${shown.size} 枚（${dur.toFixed(0)} 秒なら ${need} 枚以上）`;
+
+  const vf = [], vx = [];
+  let variety = 100;
+  if (enough < 1) (variety -= (1 - enough) * 100), vf.push(few), vx.push("場面の違う絵を足す（同じ絵の使い回しを減らす）");
+  if (topShare > D.maxPictureShare) (variety -= (topShare - D.maxPictureShare) * 200), vf.push(`1枚の絵（${topFile}）が画面時間の ${Math.round(topShare * 100)}%（目安 ${D.maxPictureShare * 100}% 以内）`), vx.push("長く出ている絵の途中に、別の人物・表情の絵を挟む");
+
+  const sf = [], sx = [];
+  let strength = 25 * enough;
+  if (enough < 1) sf.push(few);
+  const j = i.visualReview?.judgments;
+  if (j) {
+    const add = (/** @type {boolean} */ ok, /** @type {number} */ p, /** @type {string} */ no) => { if (ok) strength += p; else sf.push(`${no}（Claude の目視）`); };
+    add(j.thumbStopping === true, 15, "止まって見たくなる絵がない");
+    add(j.visualImpact === true, 15, "表情・場面のインパクトがない");
+    add(j.understandableWithoutAudio === true, 15, "音声なしでは何の話か分からない");
+    add(j.sameStory === true, 15, "同じ人物・同じ話としてつながって見えない（judgments.sameStory）");
+    if (j.looksLikeSlidesOrCheapDiagram) (strength -= 20), sf.push("スライド資料に見える（Claude の目視）");
+    if (j.looksAiGeneric) (strength -= 25), sf.push("AI が作っただけの無機質な絵に見える（Claude の目視）");
+  } else (strength = Math.min(strength, D.noReviewCap)), sf.push(`Claude の目視がない（上限 ${D.noReviewCap} 点。visual-review.json を書く）`);
+  strength = Math.min(strength, D.maxScore);
+  if (sf.length) sx.push("表情のはっきりした絵・場面の違う絵に替える。同じ人物の見た目をそろえる");
+
+  const nf = [], nx = [];
+  const ss = i.script.sentences;
+  const text = (/** @type {any} */ s) => s.cards.map((/** @type {any} */ c) => c.text).join("");
+  const framing = ss.filter((/** @type {any} */ s) => s.kind === "closing" || META.test(text(s))).length;
+  let prev = "", beats = 0;
+  for (const s of ss) {
+    const images = s.cards.map((/** @type {any} */ c) => c.image).filter(Boolean);
+    if (images.some((/** @type {string} */ f) => f !== prev) && s.kind !== "closing") beats++;
+    prev = images[images.length - 1] ?? prev;
+  }
+  const beatsPerMin = beats / (dur / 60);
+  const density = 100 - Math.max(0, framing / ss.length - 0.2) * 200 - Math.max(0, D.beatsPerMinuteMin - beatsPerMin) * 10;
+  if (framing / ss.length > 0.2) nf.push(`前置き・締めの文が ${framing}/${ss.length} 文`);
+  if (beatsPerMin < D.beatsPerMinuteMin) nf.push(`話が進む文が1分あたり ${beatsPerMin.toFixed(1)} 文（目安 ${D.beatsPerMinuteMin} 文以上）`);
+  if (nf.length) nx.push("前置きを減らし、1文ごとに場面か気持ちを1つ進める");
+
+  return {
+    visualVariety: { score: clamp(variety), findings: vf, fixes: vx },
+    visualStrength: { score: clamp(strength), findings: sf, fixes: sx, evidence: { ...base.visualStrength.evidence, judgmentSource: j ? "claude-visual-review" : "none", distinctPictures: shown.size, topPictureShare: Math.round(topShare * 100) / 100, storyShortScore: base.visualStrength.score } },
+    informationDensity: { score: clamp(density), findings: nf, fixes: nx },
+  };
 }
 
 /** 画面の文字の決まり（画像を作る前・検証で使う）。 @param {any} visuals */

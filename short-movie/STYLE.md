@@ -122,6 +122,7 @@
 - 素材：パブリックドメインの浮世絵・古典資料、ライセンスが明確な写真（ウィキメディア・コモンズ。概要欄にクレジット）。現代の写真をイメージとして使うときは「イメージ」と分かるように
 - BGM：`node scripts/make-bgm.mjs` で作る自作の音源（`_shared/bgm/calm-pad-01.wav`。外部の曲を使わないので著作権の問題がない。音声ファイルは Git 管理外なので、ない PC では作り直す）。台本に `"bgm": { "file": "_shared/bgm/calm-pad-01.wav", "gainDb": -20 }`。声の下で自動的に下がり（ダッキング）、最後はフェードアウトする（共通 remotion の short-movie encode）。声が聞き取りにくければ gainDb を下げる
 - 品質ゲート：評価設定 story-short（quality-v2-story。制作依頼の種類で自動。依頼のない動画は script.json の `"qualityProfile": "story-short"`）。語りの速さ 5.0〜7.5 字/秒・尺 35〜60 秒、「〜とされる」を伝聞として数えない、問いでない冒頭の意外性も引きとして数える、題材の主役の実物（神話の古典の絵・暦の資料・神社など）は visuals.json の `"realness": "subject"`。合格点はニュースと同じ
+- イラスト短編（セット04 だけ、2027-01-01 ユーザー承認）：script.json に `"qualityProfile": "story-drama"`（quality-v2-drama）。映像は実写の割合ではなく、違う絵の枚数（5秒に1枚以上・1枚は画面時間の30%まで）と目視の判断（visual-review.json の judgments に `sameStory`：同じ人物・同じ話としてつながって見えるか）で採点し、上限85点。目視の判断がなければ不合格。合格点・ほかの項目は story-short と同じ。visuals.json の category は `illustration`。ほかのセットの依頼では台本に書いても使われない
 - 表現：占い・スピリチュアルは娯楽・文化として（「〜とされる」「占いでは」）、健康は公的機関などの根拠の範囲だけ（治る・効く・予防できるを言わない）、神話・伝説は「〜に伝わる」と伝承として語る
 
 ## X動画＋ナレーション（@news_mt型）

@@ -481,3 +481,40 @@ test("E：人の --review は採点に使わず、機械（Claude の目視・�
   assert.equal(quality.compareHumanReview(q, { visualVerdict: "strong" }, visualReview).verdictAgrees, false, "ズレも残す");
   assert.equal(quality.compareHumanReview(q, null, visualReview), null, "人の評価がなければ比較しない");
 });
+
+// ── イラスト短編（story-drama、2027-01-01） ──
+const dramaCase = (/** @type {string[]} */ files, /** @type {any} */ judgments, category = "illustration") => {
+  const sentences = files.map((image, k) => ({ kind: k === 0 ? "hook" : k === files.length - 1 ? "closing" : "transition", factIds: [], cards: [{ text: k === 0 ? "これ、誘っていいの？" : k === files.length - 1 ? "あなたなら、何と返しますか？" : "彼女は、少しさみしそうに笑いました。", image }] }));
+  const cards = files.map((image, k) => ({ text: sentences[k].cards[0].text, image, sentence: k, start: k * 3, end: k * 3 + 3 }));
+  const visuals = { images: [...new Set(files)].map((file) => ({ file, category, layout: "full-bleed", realness: "drawn", onScreenText: [] })) };
+  return { script: { sentences }, timeline: { duration: files.length * 3, cards }, visuals, audio: { lufs: -14, truePeak: -2, longSilences: 0 }, visualReview: judgments ? { judgments } : null };
+};
+const GOOD_DRAMA = { thumbStopping: true, visualImpact: true, understandableWithoutAudio: true, sameStory: true, looksLikeSlidesOrCheapDiagram: false, looksAiGeneric: false };
+const TEN = ["a", "b", "c", "d", "e", "f", "g", "h", "a", "b"].map((x) => `${x}.jpg`);
+
+test("イラスト短編：台本の指定と、対象のセットの依頼がそろったときだけ選ばれる", () => {
+  const s = { qualityProfile: "story-drama" };
+  assert.equal(quality.qualityProfileOf(s, { productionType: "story-short", workspaceId: "menkaku" }), "story-drama");
+  assert.equal(quality.qualityProfileOf(s, { productionType: "story-short", workspaceId: "tsugumi-kaiun" }), "story-short");
+  assert.equal(quality.qualityProfileOf(s, { productionType: "news-short", workspaceId: "menkaku" }), "news-short");
+  assert.equal(quality.qualityProfileOf({ qualityProfile: "story-short" }, { productionType: "story-short", workspaceId: "menkaku" }), "story-short");
+});
+
+test("イラスト短編：違う絵が続き目視も良ければ pass。同じ動画が story-short では fail のまま", () => {
+  const c = dramaCase(TEN, GOOD_DRAMA);
+  const q = quality.scoreQuality({ ...c, profile: "story-drama" });
+  assert.equal(q.gate, "pass", q.blocking.join("・"));
+  assert.ok(q.scores.visualStrength <= 85);
+  assert.equal(quality.scoreQuality({ ...c, profile: "story-short" }).gate, "fail");
+});
+
+test("イラスト短編：目視なし・絵の使い回し・無機質な絵は fail", () => {
+  assert.equal(quality.scoreQuality({ ...dramaCase(TEN, null), profile: "story-drama" }).gate, "fail");
+  assert.equal(quality.scoreQuality({ ...dramaCase(["a.jpg", "b.jpg", "a.jpg", "b.jpg", "a.jpg", "b.jpg", "a.jpg", "b.jpg", "a.jpg", "b.jpg"], GOOD_DRAMA), profile: "story-drama" }).gate, "fail");
+  assert.equal(quality.scoreQuality({ ...dramaCase(TEN, { ...GOOD_DRAMA, visualImpact: false, looksAiGeneric: true }), profile: "story-drama" }).gate, "fail");
+});
+
+test("イラスト短編：イラスト中心でなければ story-short の採点に戻る", () => {
+  const c = dramaCase(TEN, GOOD_DRAMA, "text-card");
+  assert.deepEqual(quality.scoreQuality({ ...c, profile: "story-drama" }).scores, quality.scoreQuality({ ...c, profile: "story-short" }).scores);
+});
