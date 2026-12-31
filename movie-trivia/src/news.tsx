@@ -358,7 +358,7 @@ const weight = (text: string) => [...text].reduce((w, ch) => w + (/[ゃゅょぁ
  * timed by reading length.
  */
 const subtitlePages = captionCues.flatMap((cue) => {
-  const sentences = cue.caption.split(/(?<=[。？])/u).map((p) => p.trim().replace(/。$/u, "")).filter(Boolean);
+  const sentences = cue.caption.split(/(?<=[。？][」』]?)(?![」』])/u).map((p) => p.trim().replace(/。$/u, "")).filter(Boolean);
   const pages: string[][] = [];
   for (const s of sentences) {
     const rows = splitRows(s);
