@@ -197,7 +197,15 @@ if (cmd === "cut") {
     bandImageRel = `video/band${ext}`;
   }
   const segs = readJson(P.transcript).segments;
-  const chunks = readJson(P.captions);
+  // 決まった表記（_shared/live-caption-words.json）に自動で直し、live-captions.json にも書き戻す（2026-12-31 ユーザー「何回も同じ漢字を指示するのめんどくさい」）
+  const words = readJson(path.join(ROOT, "_shared", "live-caption-words.json")).words.map((/** @type {any} */ w) => ({ re: new RegExp(w.from, "g"), to: w.to }));
+  const fixWords = (/** @type {string} */ t) => words.reduce((/** @type {string} */ a, /** @type {any} */ w) => a.replace(w.re, w.to), t);
+  const rawChunks = readJson(P.captions);
+  const chunks = Array.isArray(rawChunks) ? rawChunks.map((/** @type {string[]} */ cs) => cs.map(fixWords)) : rawChunks;
+  if (JSON.stringify(chunks) !== JSON.stringify(rawChunks)) {
+    writeJson(P.captions, chunks);
+    console.log("決まった表記に直しました（_shared/live-caption-words.json）");
+  }
   if (!Array.isArray(chunks) || chunks.length !== segs.length) throw new Error(`live-captions.json の文の数 ${chunks?.length} が文字起こしの ${segs.length} と違います（transcribe の表示に合わせる）`);
   const dur = duration(P.source);
   const norm = (/** @type {string} */ s) => s.replace(/[\s、。？！?!,，]/g, "");
@@ -222,7 +230,7 @@ if (cmd === "cut") {
     const src = [];
     for (const r of runs) {
       // かたまりの中は読む長さで割り振る：数字は1文字が長い（「89120」＝はちまんきゅうせんひゃくにじゅう）ので 2.4 文字分
-      const t = nz(r.text);
+      const t = nz(fixWords(r.text));
       const w = [...t].map((ch) => (/[0-9]/.test(ch) ? 2.4 : 1));
       const total = w.reduce((a, b) => a + b, 0) || 1;
       let acc = 0;
