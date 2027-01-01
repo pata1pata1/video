@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2027-01-01T23:29:30.213Z",
+  "requestId": "pr-tsugumi-setsubun-20270102-main-202701012246",
+  "scriptSha256": "33a2c36c56ee28351b75f5122f7c0f2121a8d9db818458cef6a5f43bea127295",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

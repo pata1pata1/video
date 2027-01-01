@@ -1,0 +1,15 @@
+{
+  "validatedAt": "2027-01-01T23:29:30.698Z",
+  "requestId": "pr-tsugumi-daikan-tamago-20270102-main-202701012234",
+  "scriptSha256": "47b8e44585bc4330f3723a0971fe0fef561b77816f3f722a2f64d5e69e1b289e",
+  "status": "pass",
+  "proceed": true,
+  "precheck": [],
+  "visuals": [],
+  "contentOps": {
+    "status": "pass",
+    "problems": [],
+    "safeWarnings": [],
+    "blockingWarnings": []
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-daikan-tamago-20270102",
+  "key": "main",
+  "requestId": "pr-tsugumi-daikan-tamago-20270102-main-202701012234",
+  "requestPath": "campaigns/tsugumi-daikan-tamago-20270102/production/video-main.json",
+  "productionId": "tsugumi-daikan-tamago-20270102",
+  "importedAt": "2027-01-01T22:34:17.499Z"
+}

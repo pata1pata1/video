@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "tsugumi-setsubun-20270102",
+  "key": "main",
+  "requestId": "pr-tsugumi-setsubun-20270102-main-202701012246",
+  "requestPath": "campaigns/tsugumi-setsubun-20270102/production/video-main.json",
+  "productionId": "tsugumi-setsubun-20270102",
+  "importedAt": "2027-01-01T22:46:37.316Z"
+}

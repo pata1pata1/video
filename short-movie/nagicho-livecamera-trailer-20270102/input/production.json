@@ -1,0 +1,9 @@
+{
+  "contractVersion": "content-ops.production-request/1",
+  "campaignId": "nagicho-live-camera-20270102",
+  "key": "trailer",
+  "requestId": "pr-nagicho-live-camera-20270102-trailer-202701012329",
+  "requestPath": "campaigns/nagicho-live-camera-20270102/production/video-trailer.json",
+  "productionId": "nagicho-livecamera-trailer-20270102",
+  "importedAt": "2027-01-01T23:29:25.699Z"
+}

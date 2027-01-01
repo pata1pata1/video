@@ -1,0 +1,27 @@
+{
+  "mp4Sha256": "7b6f69a859a167d13d84a05b3f7dd16cdc6f2849caf5a62dfaf60f9d2aa057a6",
+  "reviewedBy": "claude",
+  "reviewedAt": "2027-01-01T23:51:57.377Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "かごに卵を置く手の動きと、食べればいいと思っていませんかの問いで考えさせる",
+    "食べた日と産まれた日を並べた図で、間違えやすい点が音なしで伝わる",
+    "お店で聞くひと言まで示し、行動につながる"
+  ],
+  "weaknesses": [
+    "比較の図が約5秒続く",
+    "月の場面が暗い"
+  ],
+  "strongestFrame": "器に割った卵の黄身",
+  "weakestFrame": "雲にかくれていく月",
+  "visualImpactAssessment": "卵の実写が大きく分かりやすい。月の場面だけ暗い",
+  "improvements": [
+    "月の場面を短くする"
+  ]
+}

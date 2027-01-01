@@ -1,0 +1,27 @@
+{
+  "mp4Sha256": "6eb7ab78dea6b31f0d98b74bb67f1a3df9486d7bcd842c158115b475eb8abc24",
+  "reviewedBy": "claude",
+  "reviewedAt": "2027-01-01T23:51:36.776Z",
+  "judgments": {
+    "thumbStopping": true,
+    "visualImpact": true,
+    "understandableWithoutAudio": true,
+    "looksLikeSlidesOrCheapDiagram": false,
+    "looksAiGeneric": false
+  },
+  "strengths": [
+    "雲海の朝日とお正月に何もできなかった方への呼びかけで、すぐ自分ごとになる",
+    "できる事は3つと早めに予告し、豆を描いた江戸時代の版画で節分が具体的に伝わる",
+    "提灯・紅梅・赤い神社・雲海で神秘的な世界観がそろう"
+  ],
+  "weaknesses": [
+    "星空にテントが映り、昔の暦の話とは少し離れる",
+    "升の図は動きが少ない"
+  ],
+  "strongestFrame": "夜の神社に並ぶ提灯",
+  "weakestFrame": "升に入った豆の図",
+  "visualImpactAssessment": "実写が中心で落ち着いた美しさがある。強い動きは少ない",
+  "improvements": [
+    "星空を別の映像にする"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "tsugumi-daikan-tamago-20270102",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.93,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+  "pronunciation": {
+    "節分": "せつぶん",
+    "立春": "りっしゅん",
+    "大晦日": "おおみそか",
+    "一年": "いちねん",
+    "1年": "いちねん",
+    "3つ": "みっつ",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "1回": "いっかい",
+    "2月3日": "にがつみっか",
+    "1月20日": "いちがつはつか",
+    "大寒": "だいかん",
+    "縁起物": "えんぎもの",
+    "金運": "きんうん",
+    "産まれた": "うまれた",
+    "産みません": "うみません",
+    "病": "やまい",
+    "追い払う": "おいはらう",
+    "年の数": "としのかず",
+    "炒った": "いった",
+    "1か所": "いっかしょ",
+    "何もできなかった": "なにもできなかった",
+    "何に": "なにに",
+    "納める": "おさめる",
+    "産まれる": "うまれる"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "大寒たまごは、",
+          "caption": "{大寒たまご}は",
+          "image": "basket.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "1月20日に食べればいいと、",
+          "caption": "1月20日に\n{食べればいい}と"
+        },
+        {
+          "text": "思っていませんか？",
+          "caption": "思っていませんか？"
+        },
+        {
+          "text": "実は、選び方が違うんです。",
+          "caption": "実は{選び方}が\n違うんです",
+          "image": "hold.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "egg"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "大寒たまごは、1月20日に、",
+          "caption": "大寒たまごは\n1月20日に",
+          "image": "d2.jpg"
+        },
+        {
+          "text": "産まれた卵のことなんです。",
+          "caption": "{産まれた}卵の\nことなんです"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "date"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "昔から、縁起物とされています。",
+          "caption": "昔から{縁起物}と\nされています",
+          "image": "crack.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "rare"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "昔は、冬に産まれる卵が少なく、",
+          "caption": "昔は冬に産まれる\n卵が少なく",
+          "image": "hen.mp4"
+        },
+        {
+          "text": "とても貴重でした。",
+          "caption": "とても{貴重}でした"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "luck"
+      ],
+      "attribution": [
+        "言い伝え"
+      ],
+      "cards": [
+        {
+          "text": "食べると、",
+          "caption": "食べると",
+          "image": "moon.mp4"
+        },
+        {
+          "text": "1年健康に過ごせる。",
+          "caption": "1年{健康}に\n過ごせる"
+        },
+        {
+          "text": "金運を呼ぶ。",
+          "caption": "{金運}を呼ぶ"
+        },
+        {
+          "text": "そんな言い伝えがあります。",
+          "caption": "そんな{言い伝え}が\nあります"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "buy"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "この日に産まれた卵だけなので、",
+          "caption": "この日に産まれた\n卵だけなので",
+          "image": "nest.mp4"
+        },
+        {
+          "text": "数には、限りがあります。",
+          "caption": "数には{限り}が\nあります"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "買う前に、お店で、",
+          "caption": "買う前にお店で",
+          "image": "d3.jpg"
+        },
+        {
+          "text": "1月20日に、",
+          "caption": "「{1月20日}に"
+        },
+        {
+          "text": "産まれた卵ですかと、",
+          "caption": "産まれた卵ですか？」\nと"
+        },
+        {
+          "text": "聞いてみてくださいね。",
+          "caption": "聞いてみて\n下さいね"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたなら、",
+          "caption": "あなたなら",
+          "image": "rice.mp4"
+        },
+        {
+          "text": "何にして食べますか？",
+          "caption": "{何にして}\n食べますか？"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "footage": {
+    "basket": {
+      "query": "fresh eggs basket straw"
+    },
+    "nest": {
+      "query": "eggs in nest straw"
+    },
+    "hen": {
+      "query": "hen chicken farm"
+    },
+    "hold": {
+      "query": "hand holding egg"
+    },
+    "crack": {
+      "query": "cracking egg bowl"
+    },
+    "moon": {
+      "query": "full moon night clouds"
+    },
+    "rice": {
+      "query": "egg yolk rice bowl"
+    }
+  }
+}

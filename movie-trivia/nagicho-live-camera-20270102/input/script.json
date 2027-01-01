@@ -1,0 +1,447 @@
+{
+  "id": "nagicho-live-camera-20270102",
+  "pattern": "pattern-04",
+  "title": "名前が分からない物はAIに見せる！カメラで聞く3ステップ",
+  "titleTop": "名前が分からない物は",
+  "titleMain": "AIに見せて聞く",
+  "titleSub": "Gemini Liveの使い方",
+  "voice": {
+    "speaker": 11,
+    "speakerName": "JVNV 男性1",
+    "engine": "sbv2",
+    "model": "jvnv-M1-jp",
+    "length": 0.77,
+    "credit": "音声：Style-Bert-VITS2（JVNV コーパス jvnv-M1-jp、CC BY-SA 4.0）"
+  },
+  "subtitle": {
+    "rowsPerPage": 1,
+    "maxRowChars": 18
+  },
+  "bgm": {
+    "file": "bgm/nagicho-calm-pad-01.wav",
+    "belowVoiceDb": 12
+  },
+  "pronunciation": {
+    "USB": "ユーエスビー",
+    "タイプA": "タイプエー",
+    "四角い": "しかくい",
+    "Gemini Live": "ジェミニライブ",
+    "Gemini": "ジェミニ",
+    "Google": "グーグル",
+    "Android": "アンドロイド",
+    "iPhone": "アイフォーン",
+    "Live": "ライブ",
+    "AI": "エーアイ",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "3つ": "みっつ",
+    "1つ": "ひとつ",
+    "13歳": "じゅうさんさい",
+    "何て": "なんて",
+    "名前": "なまえ",
+    "映す": "うつす",
+    "映した": "うつした",
+    "映して": "うつして",
+    "映る": "うつる",
+    "声": "こえ",
+    "端子": "たんし",
+    "通知": "つうち",
+    "何に": "なにに",
+    "家電": "かでん",
+    "差す": "さす",
+    "人の顔": "ひとのかお",
+    "切れます": "きれます",
+    "開き": "ひらき",
+    "開く": "ひらく"
+  },
+  "products": [
+    {
+      "id": "gl",
+      "maker": "Google",
+      "name": "Gemini Live",
+      "short": "Gemini Live",
+      "tag": "声で話せるAI",
+      "color": "#4DA3FF"
+    }
+  ],
+  "media": {
+    "cable": {
+      "query": "usb cables tangled hand holding connector"
+    },
+    "search": {
+      "query": "confused woman smartphone typing"
+    },
+    "phone": {
+      "query": "hand holding smartphone taking photo object"
+    },
+    "app": {
+      "query": "finger tapping smartphone screen close up"
+    },
+    "talk": {
+      "query": "woman talking to smartphone voice assistant home"
+    },
+    "remote": {
+      "query": "remote control buttons hand close up"
+    },
+    "plant": {
+      "query": "houseplant leaves smartphone"
+    },
+    "screen": {
+      "query": "scrolling smartphone screen couch"
+    },
+    "lockp": {
+      "query": "putting smartphone down on table"
+    },
+    "pill": {
+      "query": "medicine pills hand table"
+    },
+    "letter": {
+      "query": "envelope mail documents table"
+    },
+    "senior": {
+      "query": "senior woman smartphone smiling home"
+    },
+    "smile": {
+      "query": "woman smiling smartphone living room"
+    },
+    "card_ask": {
+      "query": "（自作の図）"
+    },
+    "card_1": {
+      "query": "（自作の図）"
+    },
+    "card_2": {
+      "query": "（自作の図）"
+    },
+    "card_3": {
+      "query": "（自作の図）"
+    },
+    "card_screen": {
+      "query": "（自作の図）"
+    },
+    "card_answer": {
+      "query": "（自作の図）"
+    },
+    "card_next": {
+      "query": "（自作の図）"
+    }
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "opening",
+      "lines": [
+        {
+          "id": "l1",
+          "kind": "hook",
+          "factIds": [],
+          "visual": {
+            "footage": "cable"
+          },
+          "text": "このケーブルの先。何て名前か、言えますか？"
+        },
+        {
+          "id": "l2",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "search"
+          },
+          "text": "名前が分からないと、検索もできませんよね。"
+        },
+        {
+          "id": "l3",
+          "kind": "fact",
+          "factIds": [
+            "camera"
+          ],
+          "visual": {
+            "footage": "card_ask"
+          },
+          "text": "そんな時は、スマホで映して、声で聞けばいいんです。「これ、何て名前？」と。"
+        },
+        {
+          "id": "l4",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "phone",
+            "clear": true
+          },
+          "text": "文字は、打たなくて大丈夫。やることは、3つだけです。"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "kind": "chapter",
+      "number": 1,
+      "heading": "Liveを開く",
+      "lines": [
+        {
+          "id": "l5",
+          "kind": "fact",
+          "factIds": [
+            "start"
+          ],
+          "visual": {
+            "footage": "talk",
+            "product": "gl",
+            "focus": "gl"
+          },
+          "text": "使うのは、Gemini Live。GoogleのAI、Geminiと、声で話せる機能です。"
+        },
+        {
+          "id": "l6",
+          "kind": "fact",
+          "factIds": [
+            "free"
+          ],
+          "visual": {
+            "footage": "senior"
+          },
+          "text": "AndroidでもiPhoneでも、無料で使えます。"
+        },
+        {
+          "id": "l7",
+          "kind": "fact",
+          "factIds": [
+            "age"
+          ],
+          "visual": {
+            "footage": "app"
+          },
+          "text": "対象は13歳以上。順番に届いている機能なので、まだ出ていない人もいます。"
+        },
+        {
+          "id": "l8",
+          "kind": "fact",
+          "factIds": [
+            "start"
+          ],
+          "visual": {
+            "footage": "card_1"
+          },
+          "text": "1つ目は、Geminiのアプリを開いて、Liveのマークを押すこと。"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "kind": "chapter",
+      "number": 2,
+      "heading": "カメラで見せる",
+      "lines": [
+        {
+          "id": "l9",
+          "kind": "fact",
+          "factIds": [
+            "camera"
+          ],
+          "visual": {
+            "footage": "card_2"
+          },
+          "text": "2つ目は、カメラのマークを押して、知りたい物を映すこと。"
+        },
+        {
+          "id": "l10",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "remote"
+          },
+          "text": "何に使うのか分からないボタン。英語だけの、家電の表示。"
+        },
+        {
+          "id": "l11",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "plant"
+          },
+          "text": "もらった花の名前。言葉にしにくい物ほど、見せるほうが早いんです。"
+        },
+        {
+          "id": "l12",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "cable"
+          },
+          "text": "裏側や、書いてある文字も見せると、手がかりが増えます。"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "kind": "chapter",
+      "number": 3,
+      "heading": "声で聞く",
+      "lines": [
+        {
+          "id": "l13",
+          "kind": "fact",
+          "factIds": [
+            "camera"
+          ],
+          "visual": {
+            "footage": "card_3"
+          },
+          "text": "3つ目は、そのまま声で聞くこと。「これ、何に使うの？」で、十分です。"
+        },
+        {
+          "id": "l14",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "card_next"
+          },
+          "text": "ケーブルなら、「どこに差すの？」「同じ物を買う時は、何て探せばいい？」と、続けて聞いてみましょう。"
+        },
+        {
+          "id": "l15",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "talk"
+          },
+          "text": "分かりにくければ、「もっと簡単に言って」と、聞き直しましょう。"
+        },
+        {
+          "id": "l16",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "phone"
+          },
+          "text": "うまく伝わらない時は、明るい所で、近くから映してみてください。"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "kind": "chapter",
+      "number": 4,
+      "heading": "スマホの画面も見せられる",
+      "lines": [
+        {
+          "id": "l17",
+          "kind": "fact",
+          "factIds": [
+            "screen"
+          ],
+          "visual": {
+            "footage": "card_screen"
+          },
+          "text": "実は、スマホの画面も見せられます。設定で迷った時に、「次は、どこを押すの？」と聞けます。"
+        },
+        {
+          "id": "l18",
+          "kind": "fact",
+          "factIds": [
+            "screen"
+          ],
+          "visual": {
+            "footage": "screen"
+          },
+          "text": "ただし、見えるのは、画面の全部。届いた通知まで、映ることがあります。"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "kind": "chapter",
+      "number": 5,
+      "heading": "気をつけること",
+      "lines": [
+        {
+          "id": "l19",
+          "kind": "fact",
+          "factIds": [
+            "wrong"
+          ],
+          "visual": {
+            "footage": "pill"
+          },
+          "text": "AIは、間違えることがあります。薬や、電気の工事は、AIの答えだけで決めないでください。"
+        },
+        {
+          "id": "l20",
+          "kind": "transition",
+          "factIds": [],
+          "visual": {
+            "footage": "remote"
+          },
+          "text": "大事なことは、説明書や、メーカーの案内でも、確かめましょう。"
+        },
+        {
+          "id": "l21",
+          "kind": "fact",
+          "factIds": [
+            "private",
+            "history"
+          ],
+          "visual": {
+            "footage": "letter"
+          },
+          "text": "映した内容は、会話の履歴にも残ります。住所の書いた手紙や、人の顔は、映さないようにしましょう。"
+        },
+        {
+          "id": "l22",
+          "kind": "fact",
+          "factIds": [
+            "lock"
+          ],
+          "visual": {
+            "footage": "lockp"
+          },
+          "text": "終わったら、画面をロック。カメラは、自動で切れます。"
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "kind": "ending",
+      "lines": [
+        {
+          "id": "l23",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "card_answer"
+          },
+          "text": "Liveを開く。カメラで見せる。声で聞く。この3つです。"
+        },
+        {
+          "id": "l24",
+          "kind": "fact",
+          "factIds": [
+            "usba"
+          ],
+          "visual": {
+            "footage": "cable"
+          },
+          "text": "そして、最初のケーブル。この四角い端子の名前は、USBのタイプAです。"
+        },
+        {
+          "id": "l25",
+          "kind": "closing",
+          "factIds": [],
+          "visual": {
+            "footage": "smile"
+          },
+          "text": "あなたの家にある、名前の分からない物は、何ですか？コメントで教えてください。"
+        },
+        {
+          "id": "l26",
+          "kind": "closing",
+          "factIds": [],
+          "text": "チャンネル登録も、よろしくお願いします。"
+        }
+      ]
+    }
+  ],
+  "thumbnails": [],
+  "asOf": "2027年1月2日時点"
+}

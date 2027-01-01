@@ -1,0 +1,259 @@
+{
+  "id": "tsugumi-setsubun-20270102",
+  "voice": {
+    "speaker": 31,
+    "name": "あみたろ",
+    "engine": "sbv2",
+    "model": "amitaro",
+    "speakerName": "あみたろ",
+    "length": 0.93,
+    "credit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+    "speedScale": 1.38
+  },
+  "frame": "full",
+  "sentenceGap": 0.25,
+  "captionColor": "#6b3fa0",
+  "captionAccent": "#f3d27a",
+  "headingColor": "#4b2a78",
+  "warnColor": "#f3d27a",
+  "qualityProfile": "story-short",
+  "bgm": {
+    "file": "_shared/bgm/calm-pad-01.wav",
+    "gainDb": -12
+  },
+  "endCredit": "音声：あみたろの声素材工房（https://amitaro.net/）の声を元にした音声合成モデル（Style-Bert-VITS2）",
+  "pronunciation": {
+    "節分": "せつぶん",
+    "立春": "りっしゅん",
+    "大晦日": "おおみそか",
+    "一年": "いちねん",
+    "1年": "いちねん",
+    "3つ": "みっつ",
+    "1つ目": "ひとつめ",
+    "2つ目": "ふたつめ",
+    "3つ目": "みっつめ",
+    "1回": "いっかい",
+    "2月3日": "にがつみっか",
+    "1月20日": "いちがつはつか",
+    "大寒": "だいかん",
+    "縁起物": "えんぎもの",
+    "金運": "きんうん",
+    "産まれた": "うまれた",
+    "産みません": "うみません",
+    "病": "やまい",
+    "追い払う": "おいはらう",
+    "年の数": "としのかず",
+    "炒った": "いった",
+    "1か所": "いっかしょ",
+    "何もできなかった": "なにもできなかった",
+    "何に": "なにに",
+    "納める": "おさめる"
+  },
+  "sentences": [
+    {
+      "kind": "hook",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "お正月に、何もできなかった方へ。",
+          "caption": "お正月に何も\n{できなかった方}へ",
+          "image": "sunrise.mp4",
+          "style": "heading"
+        },
+        {
+          "text": "年越しは、もう1回あります。",
+          "caption": "年越しは\n{もう1回}あります"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "date"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "それは、2月3日の節分。",
+          "caption": "それは{2月3日}の\n{節分}",
+          "image": "m1.jpg"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "この日までに、できることは3つ。",
+          "caption": "この日までに\nできる事は{3つ}",
+          "image": "plum.mp4"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "risshun",
+        "toshikoshi"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "昔の暦では、立春が、",
+          "caption": "昔の暦では{立春}が",
+          "image": "stars.mp4"
+        },
+        {
+          "text": "一年の始まりとされていました。",
+          "caption": "{一年の始まり}と\nされていました"
+        },
+        {
+          "text": "その前の日だから、",
+          "caption": "その前の日だから",
+          "image": "m2.jpg"
+        },
+        {
+          "text": "節分は年越しなんです。",
+          "caption": "節分は\n{年越し}なんです"
+        }
+      ]
+    },
+    {
+      "kind": "transition",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "1つ目。",
+          "caption": "1つ目",
+          "image": "wipe.mp4",
+          "style": "number"
+        },
+        {
+          "text": "やり残した掃除を、1か所だけ。",
+          "caption": "やり残した掃除を\n{1か所だけ}"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "mame"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "2つ目。",
+          "caption": "2つ目",
+          "image": "mame.jpg",
+          "style": "number"
+        },
+        {
+          "text": "年の数だけ、",
+          "caption": "{年の数だけ}"
+        },
+        {
+          "text": "炒った豆をいただき、",
+          "caption": "炒った豆を\nいただき"
+        },
+        {
+          "text": "1年の無事を願います。",
+          "caption": "1年の無事を\n願います"
+        },
+        {
+          "text": "多いときは、",
+          "caption": "多い時は",
+          "image": "m3.jpg"
+        },
+        {
+          "text": "無理をしないでくださいね。",
+          "caption": "{無理をしないで}\n下さいね"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "tsuina"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "大晦日に、病の鬼を、",
+          "caption": "大晦日に\n{病の鬼}を",
+          "image": "lantern.mp4"
+        },
+        {
+          "text": "追い払う行事があり、",
+          "caption": "追い払う行事があり"
+        },
+        {
+          "text": "それが、豆まきと結びつきました。",
+          "caption": "それが{豆まき}と\n結びつきました"
+        }
+      ]
+    },
+    {
+      "kind": "fact",
+      "factIds": [
+        "jisha"
+      ],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "3つ目。",
+          "caption": "3つ目",
+          "image": "shrine.mp4",
+          "style": "number"
+        },
+        {
+          "text": "神社やお寺へ。",
+          "caption": "{神社やお寺}へ"
+        },
+        {
+          "text": "豆を納める風習も、各地にあります。",
+          "caption": "豆を納める風習も\n各地にあります"
+        }
+      ]
+    },
+    {
+      "kind": "closing",
+      "factIds": [],
+      "attribution": [],
+      "cards": [
+        {
+          "text": "あなたは、何から始めますか？",
+          "caption": "あなたは\n{何から}始めますか？",
+          "image": "sunrise2.mp4"
+        }
+      ]
+    }
+  ],
+  "motion": {},
+  "footage": {
+    "sunrise2": {
+      "query": "sunrise sea of clouds"
+    },
+    "sunrise": {
+      "query": "sunrise mountain mist japan"
+    },
+    "lantern": {
+      "query": "japanese lanterns night shrine"
+    },
+    "stars": {
+      "query": "starry night sky timelapse"
+    },
+    "wipe": {
+      "query": "wiping wooden table cloth hand"
+    },
+    "shrine": {
+      "query": "japanese shrine woman praying"
+    },
+    "plum": {
+      "query": "plum blossom branch"
+    }
+  }
+}

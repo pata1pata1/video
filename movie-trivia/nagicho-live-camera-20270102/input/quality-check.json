@@ -1,0 +1,193 @@
+{
+  "maxAttempts": 3,
+  "latest": {
+    "attempt": 2,
+    "gate": "pass",
+    "overallQuality": 92,
+    "scores": {
+      "visualStrength": 100,
+      "hookQuality": 70,
+      "visualPacing": 100,
+      "onScreenTextLoad": 100,
+      "duration": 100,
+      "narrationPacing": 100,
+      "audioQuality": 100,
+      "structure": 70
+    },
+    "escalation": null
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "checkedAt": "2027-01-01T23:22:47.447Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 92,
+      "scores": {
+        "visualStrength": 100,
+        "hookQuality": 70,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "structure": 70
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 70,
+          "findings": [
+            "最初の画がイメージ映像（cable・Pexels）。題材そのものの映像・写真で始める"
+          ],
+          "fixes": [
+            "冒頭 3 秒はこの出来事の一番強い映像・写真と結論の1文。タイトル画面・イメージ映像・「今回は〜」で始めない"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 100,
+          "findings": [],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "measured",
+            "realFootageRatio": 1,
+            "eventRatio": 0.3175140678959384,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 70,
+          "findings": [
+            "サムネイルがない（mt.mjs thumbnails）"
+          ],
+          "fixes": [
+            "pattern の構成（opening・chapter × N・ending）・注意書きの位置・タイトルの長さ・サムネイルをそろえる"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "measured",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "9372d35fdd9073f1ad146493d5bc44a6a797d0cfe705ecd224a59b60d5b6a6d9",
+      "escalation": null
+    },
+    {
+      "attempt": 2,
+      "checkedAt": "2027-01-01T23:52:28.408Z",
+      "rulesVersion": "long-v2",
+      "gate": "pass",
+      "overallQuality": 92,
+      "scores": {
+        "visualStrength": 100,
+        "hookQuality": 70,
+        "visualPacing": 100,
+        "onScreenTextLoad": 100,
+        "duration": 100,
+        "narrationPacing": 100,
+        "audioQuality": 100,
+        "structure": 70
+      },
+      "blocking": [],
+      "metrics": {
+        "duration": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "hookQuality": {
+          "score": 70,
+          "findings": [
+            "最初の画がイメージ映像（cable・Pexels）。題材そのものの映像・写真で始める"
+          ],
+          "fixes": [
+            "冒頭 3 秒はこの出来事の一番強い映像・写真と結論の1文。タイトル画面・イメージ映像・「今回は〜」で始めない"
+          ]
+        },
+        "visualPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "visualStrength": {
+          "score": 100,
+          "findings": [],
+          "fixes": [],
+          "evidence": {
+            "judgmentSource": "measured",
+            "realFootageRatio": 1,
+            "eventRatio": 0.30237770742553116,
+            "movingRatio": 1
+          }
+        },
+        "onScreenTextLoad": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "narrationPacing": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "audioQuality": {
+          "score": 100,
+          "findings": [],
+          "fixes": []
+        },
+        "structure": {
+          "score": 70,
+          "findings": [
+            "サムネイルがない（mt.mjs thumbnails）"
+          ],
+          "fixes": [
+            "pattern の構成（opening・chapter × N・ending）・注意書きの位置・タイトルの長さ・サムネイルをそろえる"
+          ]
+        }
+      },
+      "reviewNotes": [],
+      "visualEvidence": {
+        "judgmentSource": "measured",
+        "realFootageRatio": 1,
+        "diagramRatio": null,
+        "cardRatio": null,
+        "motionEvidence": null,
+        "strongestFrame": null,
+        "weakestFrame": null
+      },
+      "mp4Sha256": "d68e3f3580a133fea360d0f3008d772df6c47750abd2f875362d47cdaebb67a0",
+      "escalation": null
+    }
+  ]
+}

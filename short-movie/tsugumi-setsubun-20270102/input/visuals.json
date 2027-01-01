@@ -1,0 +1,105 @@
+{
+  "policy": "story-safe/1",
+  "images": [
+    {
+      "file": "m1.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "2月3日のカレンダーと満月（自作イラスト）",
+      "onScreenText": [
+        "2月3日"
+      ]
+    },
+    {
+      "file": "m2.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "節分と立春を結ぶ線（自作イラスト）",
+      "onScreenText": [
+        "節分",
+        "立春"
+      ]
+    },
+    {
+      "file": "m3.jpg",
+      "category": "diagram",
+      "layout": "diagram",
+      "realness": "diagram",
+      "description": "升に入った炒り豆（自作イラスト）",
+      "onScreenText": []
+    },
+    {
+      "file": "mame.jpg",
+      "category": "artifact",
+      "layout": "full-bleed",
+      "realness": "real-object",
+      "description": "節分の豆を描いた江戸時代の版画（久保俊満、メトロポリタン美術館、CC0）",
+      "onScreenText": []
+    },
+    {
+      "file": "sunrise.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "雲海と朝日（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "sunrise2.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "朝焼けの雲海（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "stars.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "山の上の星空（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "lantern.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "夜の神社に並ぶ提灯（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "plum.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "満開の紅梅（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "wipe.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "布で木の机を拭く手（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    },
+    {
+      "file": "shrine.mp4",
+      "category": "footage",
+      "layout": "full-bleed",
+      "realness": "generic-real",
+      "description": "赤い神社（Pexels、イメージ）",
+      "onScreenText": [],
+      "motion": true
+    }
+  ]
+}
